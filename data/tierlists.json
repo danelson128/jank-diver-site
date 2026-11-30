@@ -113,5 +113,10 @@
     "file": "dimir-guild-cards.json",
     "youtube": "https://www.youtube.com/watch?v=yBBzZj8_pVw",
     "timestamps": true
+  },
+  {
+    "file": "blue-noncreature-permanents.json",
+    "youtube": "https://www.youtube.com/watch?v=ODLYj42FU20",
+    "timestamps": true
   }
 ]

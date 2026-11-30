@@ -1,0 +1,548 @@
+{
+  "title": "Blue Noncreature Permanents",
+  "subtitle": "Jank Tank Tier Lists",
+  "exported": "2026-11-24T01:31:45.275Z",
+  "count": 54,
+  "cards": [
+    {
+      "name": "Crystal Shard",
+      "cubes": 23,
+      "collector_number": "159",
+      "rarity": "uncommon",
+      "order": 0,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−"
+    },
+    {
+      "name": "Fall from Favor",
+      "cubes": 4,
+      "collector_number": "68",
+      "rarity": "common",
+      "order": 1,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C"
+    },
+    {
+      "name": "Assassin Gauntlet",
+      "cubes": 3,
+      "collector_number": "12",
+      "rarity": "uncommon",
+      "order": 2,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C"
+    },
+    {
+      "name": "Seal of Removal",
+      "cubes": 3,
+      "collector_number": "42",
+      "rarity": "common",
+      "order": 3,
+      "tier": "B",
+      "mod": -1,
+      "grade": "B−"
+    },
+    {
+      "name": "Invasion Submersible",
+      "cubes": 26,
+      "collector_number": "57",
+      "rarity": "uncommon",
+      "order": 4,
+      "tier": "S",
+      "mod": 0,
+      "grade": "S"
+    },
+    {
+      "name": "Bespoke Bō",
+      "cubes": 1,
+      "collector_number": "31",
+      "rarity": "uncommon",
+      "order": 5,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D"
+    },
+    {
+      "name": "Aether Spellbomb",
+      "cubes": 8,
+      "collector_number": "141",
+      "rarity": "common",
+      "order": 6,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−"
+    },
+    {
+      "name": "Cryogen Relic",
+      "cubes": 43,
+      "collector_number": "52",
+      "rarity": "common",
+      "order": 7,
+      "tier": "S",
+      "mod": 0,
+      "grade": "S"
+    },
+    {
+      "name": "Sewer-veillance Cam",
+      "cubes": 6,
+      "collector_number": "53",
+      "rarity": "common",
+      "order": 8,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+"
+    },
+    {
+      "name": "Lodestone Needle // Guidestone Compass",
+      "cubes": 4,
+      "collector_number": "62",
+      "rarity": "uncommon",
+      "order": 9,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+"
+    },
+    {
+      "name": "Futurist Forge",
+      "cubes": 2,
+      "collector_number": "55",
+      "rarity": "common",
+      "order": 10,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−"
+    },
+    {
+      "name": "Inverted Iceberg // Iceberg Titan",
+      "cubes": 1,
+      "collector_number": "60",
+      "rarity": "common",
+      "order": 11,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+"
+    },
+    {
+      "name": "Witching Well",
+      "cubes": 3,
+      "collector_number": "74",
+      "rarity": "common",
+      "order": 12,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+"
+    },
+    {
+      "name": "Omen of the Sea",
+      "cubes": 1,
+      "collector_number": "58",
+      "rarity": "common",
+      "order": 13,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D"
+    },
+    {
+      "name": "Illvoi Light Jammer",
+      "cubes": 4,
+      "collector_number": "60",
+      "rarity": "common",
+      "order": 14,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D"
+    },
+    {
+      "name": "Falcon's Wing Harness",
+      "cubes": 1,
+      "collector_number": "53",
+      "rarity": "uncommon",
+      "order": 15,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+"
+    },
+    {
+      "name": "Rune of Flight",
+      "cubes": 1,
+      "collector_number": "75",
+      "rarity": "uncommon",
+      "order": 16,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+"
+    },
+    {
+      "name": "Zoetic Glyph",
+      "cubes": 21,
+      "collector_number": "86",
+      "rarity": "uncommon",
+      "order": 17,
+      "tier": "B",
+      "mod": 0,
+      "grade": "B"
+    },
+    {
+      "name": "Case of the Filched Falcon",
+      "cubes": 17,
+      "collector_number": "44",
+      "rarity": "uncommon",
+      "order": 18,
+      "tier": "A",
+      "mod": -1,
+      "grade": "A−"
+    },
+    {
+      "name": "Ensoul Artifact",
+      "cubes": 10,
+      "collector_number": "54",
+      "rarity": "uncommon",
+      "order": 19,
+      "tier": "B",
+      "mod": 0,
+      "grade": "B"
+    },
+    {
+      "name": "Behold the Unspeakable // Vision of the Unspeakable",
+      "cubes": 26,
+      "collector_number": "48",
+      "rarity": "uncommon",
+      "order": 20,
+      "tier": "B",
+      "mod": -1,
+      "grade": "B−"
+    },
+    {
+      "name": "The Bath Song",
+      "cubes": 19,
+      "collector_number": "40",
+      "rarity": "uncommon",
+      "order": 21,
+      "tier": "B",
+      "mod": 1,
+      "grade": "B+"
+    },
+    {
+      "name": "The Modern Age // Vector Glider",
+      "cubes": 20,
+      "collector_number": "66",
+      "rarity": "common",
+      "order": 22,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+"
+    },
+    {
+      "name": "Bottomless Pool // Locker Room",
+      "cubes": 11,
+      "collector_number": "43",
+      "rarity": "uncommon",
+      "order": 23,
+      "tier": "A",
+      "mod": 0,
+      "grade": "A"
+    },
+    {
+      "name": "Tamiyo Meets the Story Circle",
+      "cubes": 5,
+      "collector_number": "72",
+      "rarity": "uncommon",
+      "order": 24,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D"
+    },
+    {
+      "name": "Kozilek's Unsealing",
+      "cubes": 3,
+      "collector_number": "65",
+      "rarity": "uncommon",
+      "order": 25,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D"
+    },
+    {
+      "name": "Anthropological Mission",
+      "cubes": 3,
+      "collector_number": "46",
+      "rarity": "uncommon",
+      "order": 26,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+"
+    },
+    {
+      "name": "Hatching Plans",
+      "cubes": 1,
+      "collector_number": "27",
+      "rarity": "rare",
+      "order": 27,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−"
+    },
+    {
+      "name": "Sidequest: Card Collection // Magicked Card",
+      "cubes": 0,
+      "collector_number": "73",
+      "rarity": "uncommon",
+      "order": 28,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C"
+    },
+    {
+      "name": "Narset, Parter of Veils",
+      "cubes": 14,
+      "collector_number": "61",
+      "rarity": "uncommon",
+      "order": 29,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D"
+    },
+    {
+      "name": "Curious Obsession",
+      "cubes": 5,
+      "collector_number": "35",
+      "rarity": "uncommon",
+      "order": 30,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C"
+    },
+    {
+      "name": "Curiosity",
+      "cubes": 3,
+      "collector_number": "29",
+      "rarity": "uncommon",
+      "order": 31,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D"
+    },
+    {
+      "name": "Unable to Scream",
+      "cubes": 15,
+      "collector_number": "78",
+      "rarity": "common",
+      "order": 32,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−"
+    },
+    {
+      "name": "Sleep Magic",
+      "cubes": 12,
+      "collector_number": "74",
+      "rarity": "uncommon",
+      "order": 33,
+      "tier": "B",
+      "mod": -1,
+      "grade": "B−"
+    },
+    {
+      "name": "Fresh Start",
+      "cubes": 6,
+      "collector_number": "46",
+      "rarity": "uncommon",
+      "order": 34,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C"
+    },
+    {
+      "name": "Plan for All Outcomes",
+      "cubes": 6,
+      "collector_number": "35",
+      "rarity": "uncommon",
+      "order": 35,
+      "tier": "B",
+      "mod": -1,
+      "grade": "B−"
+    },
+    {
+      "name": "Moonsnare Prototype",
+      "cubes": 2,
+      "collector_number": "69",
+      "rarity": "common",
+      "order": 36,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−"
+    },
+    {
+      "name": "Bitter Chill",
+      "cubes": 5,
+      "collector_number": "44",
+      "rarity": "uncommon",
+      "order": 37,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D"
+    },
+    {
+      "name": "Control Magic",
+      "cubes": 43,
+      "collector_number": "52",
+      "rarity": "uncommon",
+      "order": 38,
+      "tier": "B",
+      "mod": -1,
+      "grade": "B−"
+    },
+    {
+      "name": "Confiscate",
+      "cubes": 6,
+      "collector_number": "66",
+      "rarity": "uncommon",
+      "order": 39,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D"
+    },
+    {
+      "name": "Lay Claim",
+      "cubes": 0,
+      "collector_number": "61",
+      "rarity": "uncommon",
+      "order": 40,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+"
+    },
+    {
+      "name": "Time of Ice",
+      "cubes": 0,
+      "collector_number": "70",
+      "rarity": "uncommon",
+      "order": 41,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+"
+    },
+    {
+      "name": "Favorable Winds",
+      "cubes": 4,
+      "collector_number": "51",
+      "rarity": "uncommon",
+      "order": 42,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D"
+    },
+    {
+      "name": "Scuttletide",
+      "cubes": 1,
+      "collector_number": "61",
+      "rarity": "uncommon",
+      "order": 43,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+"
+    },
+    {
+      "name": "Riddleform",
+      "cubes": 2,
+      "collector_number": "43",
+      "rarity": "uncommon",
+      "order": 44,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D"
+    },
+    {
+      "name": "Noggle the Mind",
+      "cubes": 1,
+      "collector_number": "60",
+      "rarity": "uncommon",
+      "order": 45,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D"
+    },
+    {
+      "name": "Rangers' Refueler",
+      "cubes": 0,
+      "collector_number": "55",
+      "rarity": "uncommon",
+      "order": 46,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D"
+    },
+    {
+      "name": "Ominous Seas",
+      "cubes": 5,
+      "collector_number": "61",
+      "rarity": "uncommon",
+      "order": 47,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−"
+    },
+    {
+      "name": "Gossip's Talent",
+      "cubes": 1,
+      "collector_number": "51",
+      "rarity": "uncommon",
+      "order": 48,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D"
+    },
+    {
+      "name": "Essence Anchor",
+      "cubes": 1,
+      "collector_number": "44",
+      "rarity": "uncommon",
+      "order": 49,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D"
+    },
+    {
+      "name": "Bespoke Battlewagon",
+      "cubes": 1,
+      "collector_number": "52",
+      "rarity": "uncommon",
+      "order": 50,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D"
+    },
+    {
+      "name": "Super Intelligence",
+      "cubes": 1,
+      "collector_number": "77",
+      "rarity": "uncommon",
+      "order": 51,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D"
+    },
+    {
+      "name": "Sphinx's Tutelage",
+      "cubes": 6,
+      "collector_number": "76",
+      "rarity": "uncommon",
+      "order": 52,
+      "tier": "D",
+      "mod": -2,
+      "grade": "D⊘"
+    },
+    {
+      "name": "Teferi's Tutelage",
+      "cubes": 4,
+      "collector_number": "78",
+      "rarity": "uncommon",
+      "order": 53,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−"
+    }
+  ]
+}

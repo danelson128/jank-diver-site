@@ -286,6 +286,28 @@
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/mh3/18/aerie-auxiliary?utm_source=api"
  },
+ "aether spellbomb": {
+  "name": "Aether Spellbomb",
+  "wanted": "Aether Spellbomb",
+  "set": "mrd",
+  "set_name": "Mirrodin",
+  "collector_number": "141",
+  "released": "2003-10-02",
+  "rarity": "common",
+  "mana_cost": "{1}",
+  "cmc": 1.0,
+  "type_line": "Artifact",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/f/3/f3792e8b-4ad7-4e2d-994c-c4eaac0fa55f.jpg?1783944529",
+   "large": "https://cards.scryfall.io/large/front/f/3/f3792e8b-4ad7-4e2d-994c-c4eaac0fa55f.jpg?1783944529",
+   "small": "https://cards.scryfall.io/small/front/f/3/f3792e8b-4ad7-4e2d-994c-c4eaac0fa55f.jpg?1783944529"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/mrd/141/aether-spellbomb?utm_source=api"
+ },
  "aether swooper": {
   "name": "Aether Swooper",
   "wanted": "Aether Swooper",
@@ -954,6 +976,28 @@
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/msc/739/ant-man-reformed-rogue?utm_source=api"
  },
+ "anthropological mission": {
+  "name": "Anthropological Mission",
+  "wanted": "Anthropological Mission",
+  "set": "trk",
+  "set_name": "Star Trek",
+  "collector_number": "46",
+  "released": "2026-11-13",
+  "rarity": "uncommon",
+  "mana_cost": "{2}{U}",
+  "cmc": 3.0,
+  "type_line": "Enchantment",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/9/3/93b458aa-a928-48ef-b685-1306cc65ad06.jpg?1793012962",
+   "large": "https://cards.scryfall.io/large/front/9/3/93b458aa-a928-48ef-b685-1306cc65ad06.jpg?1793012962",
+   "small": "https://cards.scryfall.io/small/front/9/3/93b458aa-a928-48ef-b685-1306cc65ad06.jpg?1793012962"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/trk/46/anthropological-mission?utm_source=api"
+ },
  "appa, loyal sky bison": {
   "name": "Appa, Loyal Sky Bison",
   "wanted": "Appa, Loyal Sky Bison",
@@ -1332,6 +1376,28 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/war/228/ashiok-dream-render?utm_source=api"
+ },
+ "assassin gauntlet": {
+  "name": "Assassin Gauntlet",
+  "wanted": "Assassin Gauntlet",
+  "set": "acr",
+  "set_name": "Assassin's Creed",
+  "collector_number": "12",
+  "released": "2024-07-05",
+  "rarity": "uncommon",
+  "mana_cost": "{2}{U}",
+  "cmc": 3.0,
+  "type_line": "Artifact — Equipment",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/a/9/a9ebdd18-7f07-417c-8f30-470c1f14dfae.jpg?1783910986",
+   "large": "https://cards.scryfall.io/large/front/a/9/a9ebdd18-7f07-417c-8f30-470c1f14dfae.jpg?1783910986",
+   "small": "https://cards.scryfall.io/small/front/a/9/a9ebdd18-7f07-417c-8f30-470c1f14dfae.jpg?1783910986"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/acr/12/assassin-gauntlet?utm_source=api"
  },
  "augur of bolas": {
   "name": "Augur of Bolas",
@@ -1757,6 +1823,32 @@
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/ody/230/beast-attack?utm_source=api"
  },
+ "behold the unspeakable // vision of the unspeakable": {
+  "name": "Behold the Unspeakable // Vision of the Unspeakable",
+  "wanted": "Behold the Unspeakable // Vision of the Unspeakable",
+  "set": "neo",
+  "set_name": "Kamigawa: Neon Dynasty",
+  "collector_number": "48",
+  "released": "2022-02-18",
+  "rarity": "uncommon",
+  "mana_cost": "{3}{U}{U}",
+  "cmc": 5.0,
+  "type_line": "Enchantment — Saga // Enchantment Creature — Spirit",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/e/4/e4d52701-e0dc-474e-b08f-88147200d210.jpg?1783923912",
+   "large": "https://cards.scryfall.io/large/front/e/4/e4d52701-e0dc-474e-b08f-88147200d210.jpg?1783923912",
+   "small": "https://cards.scryfall.io/small/front/e/4/e4d52701-e0dc-474e-b08f-88147200d210.jpg?1783923912"
+  },
+  "back_image": {
+   "normal": "https://cards.scryfall.io/normal/back/e/4/e4d52701-e0dc-474e-b08f-88147200d210.jpg?1783923912",
+   "large": "https://cards.scryfall.io/large/back/e/4/e4d52701-e0dc-474e-b08f-88147200d210.jpg?1783923912",
+   "small": "https://cards.scryfall.io/small/back/e/4/e4d52701-e0dc-474e-b08f-88147200d210.jpg?1783923912"
+  },
+  "scryfall_uri": "https://scryfall.com/card/neo/48/behold-the-unspeakable-vision-of-the-unspeakable?utm_source=api"
+ },
  "benevolent bodyguard": {
   "name": "Benevolent Bodyguard",
   "wanted": "Benevolent Bodyguard",
@@ -1800,6 +1892,50 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/tla/45/benevolent-river-spirit?utm_source=api"
+ },
+ "bespoke battlewagon": {
+  "name": "Bespoke Battlewagon",
+  "wanted": "Bespoke Battlewagon",
+  "set": "mh3",
+  "set_name": "Modern Horizons 3",
+  "collector_number": "52",
+  "released": "2024-06-14",
+  "rarity": "uncommon",
+  "mana_cost": "{3}{U}",
+  "cmc": 4.0,
+  "type_line": "Artifact — Vehicle",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/3/f/3feccebc-c792-420d-b96c-51494b5c41db.jpg?1783911293",
+   "large": "https://cards.scryfall.io/large/front/3/f/3feccebc-c792-420d-b96c-51494b5c41db.jpg?1783911293",
+   "small": "https://cards.scryfall.io/small/front/3/f/3feccebc-c792-420d-b96c-51494b5c41db.jpg?1783911293"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/mh3/52/bespoke-battlewagon?utm_source=api"
+ },
+ "bespoke bo": {
+  "name": "Bespoke Bō",
+  "wanted": "Bespoke Bō",
+  "set": "tmt",
+  "set_name": "Teenage Mutant Ninja Turtles",
+  "collector_number": "31",
+  "released": "2026-03-06",
+  "rarity": "uncommon",
+  "mana_cost": "{2}{U}",
+  "cmc": 3.0,
+  "type_line": "Artifact — Equipment",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/6/c/6c517308-831b-4e41-a82c-02ddf6383a0c.jpg?1783904118",
+   "large": "https://cards.scryfall.io/large/front/6/c/6c517308-831b-4e41-a82c-02ddf6383a0c.jpg?1783904118",
+   "small": "https://cards.scryfall.io/small/front/6/c/6c517308-831b-4e41-a82c-02ddf6383a0c.jpg?1783904118"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/tmt/31/bespoke-b%C5%8D?utm_source=api"
  },
  "bestial incursion": {
   "name": "Bestial Incursion",
@@ -1932,6 +2068,28 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/ltr/3/bill-the-pony?utm_source=api"
+ },
+ "bitter chill": {
+  "name": "Bitter Chill",
+  "wanted": "Bitter Chill",
+  "set": "woe",
+  "set_name": "Wilds of Eldraine",
+  "collector_number": "44",
+  "released": "2023-09-08",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{U}",
+  "cmc": 2.0,
+  "type_line": "Enchantment — Aura",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/8/8/888e3c71-e21d-4e77-b1b6-09769f9cd3d6.jpg?1783915122",
+   "large": "https://cards.scryfall.io/large/front/8/8/888e3c71-e21d-4e77-b1b6-09769f9cd3d6.jpg?1783915122",
+   "small": "https://cards.scryfall.io/small/front/8/8/888e3c71-e21d-4e77-b1b6-09769f9cd3d6.jpg?1783915122"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/woe/44/bitter-chill?utm_source=api"
  },
  "bladehold war-whip": {
   "name": "Bladehold War-Whip",
@@ -2288,6 +2446,28 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/hob/89/bothersome-noisemaker?utm_source=api"
+ },
+ "bottomless pool // locker room": {
+  "name": "Bottomless Pool // Locker Room",
+  "wanted": "Bottomless Pool // Locker Room",
+  "set": "dsk",
+  "set_name": "Duskmourn: House of Horror",
+  "collector_number": "43",
+  "released": "2024-09-27",
+  "rarity": "uncommon",
+  "mana_cost": "{U} // {4}{U}",
+  "cmc": 6.0,
+  "type_line": "Enchantment — Room // Enchantment — Room",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/6/0/606fe87c-d17b-4fa7-8e82-e7002d8229ef.jpg?1783909499",
+   "large": "https://cards.scryfall.io/large/front/6/0/606fe87c-d17b-4fa7-8e82-e7002d8229ef.jpg?1783909499",
+   "small": "https://cards.scryfall.io/small/front/6/0/606fe87c-d17b-4fa7-8e82-e7002d8229ef.jpg?1783909499"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/dsk/43/bottomless-pool-locker-room?utm_source=api"
  },
  "brad boimler, eager ensign": {
   "name": "Brad Boimler, Eager Ensign",
@@ -2851,6 +3031,28 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/akh/7/cartouche-of-solidarity?utm_source=api"
+ },
+ "case of the filched falcon": {
+  "name": "Case of the Filched Falcon",
+  "wanted": "Case of the Filched Falcon",
+  "set": "mkm",
+  "set_name": "Murders at Karlov Manor",
+  "collector_number": "44",
+  "released": "2024-02-09",
+  "rarity": "uncommon",
+  "mana_cost": "{U}",
+  "cmc": 1.0,
+  "type_line": "Enchantment — Case",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/2/6/266be5bd-71ba-4511-8b71-d0b03885a28d.jpg?1783912914",
+   "large": "https://cards.scryfall.io/large/front/2/6/266be5bd-71ba-4511-8b71-d0b03885a28d.jpg?1783912914",
+   "small": "https://cards.scryfall.io/small/front/2/6/266be5bd-71ba-4511-8b71-d0b03885a28d.jpg?1783912914"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/mkm/44/case-of-the-filched-falcon?utm_source=api"
  },
  "case of the gateway express": {
   "name": "Case of the Gateway Express",
@@ -3701,6 +3903,28 @@
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/mh3/179/conduit-goblin?utm_source=api"
  },
+ "confiscate": {
+  "name": "Confiscate",
+  "wanted": "Confiscate",
+  "set": "usg",
+  "set_name": "Urza's Saga",
+  "collector_number": "66",
+  "released": "1998-10-12",
+  "rarity": "uncommon",
+  "mana_cost": "{4}{U}{U}",
+  "cmc": 6.0,
+  "type_line": "Enchantment — Aura",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/7/c/7cba6d4a-58d0-42d6-b49b-65c72b86007f.jpg?1783946362",
+   "large": "https://cards.scryfall.io/large/front/7/c/7cba6d4a-58d0-42d6-b49b-65c72b86007f.jpg?1783946362",
+   "small": "https://cards.scryfall.io/small/front/7/c/7cba6d4a-58d0-42d6-b49b-65c72b86007f.jpg?1783946362"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/usg/66/confiscate?utm_source=api"
+ },
  "confusticate and bebother": {
   "name": "Confusticate and Bebother",
   "wanted": "Confusticate and Bebother",
@@ -3835,6 +4059,28 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/mid/178/contortionist-troupe?utm_source=api"
+ },
+ "control magic": {
+  "name": "Control Magic",
+  "wanted": "Control Magic",
+  "set": "lea",
+  "set_name": "Limited Edition Alpha",
+  "collector_number": "52",
+  "released": "1993-08-05",
+  "rarity": "uncommon",
+  "mana_cost": "{2}{U}{U}",
+  "cmc": 4.0,
+  "type_line": "Enchantment — Aura",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/7/b/7b52f459-c703-4a0b-9114-ff69eec61287.jpg?1783948706",
+   "large": "https://cards.scryfall.io/large/front/7/b/7b52f459-c703-4a0b-9114-ff69eec61287.jpg?1783948706",
+   "small": "https://cards.scryfall.io/small/front/7/b/7b52f459-c703-4a0b-9114-ff69eec61287.jpg?1783948706"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/lea/52/control-magic?utm_source=api"
  },
  "coppercoat vanguard": {
   "name": "Coppercoat Vanguard",
@@ -4065,6 +4311,50 @@
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/war/188/cruel-celebrant?utm_source=api"
  },
+ "cryogen relic": {
+  "name": "Cryogen Relic",
+  "wanted": "Cryogen Relic",
+  "set": "eoe",
+  "set_name": "Edge of Eternities",
+  "collector_number": "52",
+  "released": "2025-08-01",
+  "rarity": "common",
+  "mana_cost": "{1}{U}",
+  "cmc": 2.0,
+  "type_line": "Artifact",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/7/b/7bfb33b6-e2bf-498f-8c58-ae21a840cf75.jpg?1783905984",
+   "large": "https://cards.scryfall.io/large/front/7/b/7bfb33b6-e2bf-498f-8c58-ae21a840cf75.jpg?1783905984",
+   "small": "https://cards.scryfall.io/small/front/7/b/7bfb33b6-e2bf-498f-8c58-ae21a840cf75.jpg?1783905984"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/eoe/52/cryogen-relic?utm_source=api"
+ },
+ "crystal shard": {
+  "name": "Crystal Shard",
+  "wanted": "Crystal Shard",
+  "set": "mrd",
+  "set_name": "Mirrodin",
+  "collector_number": "159",
+  "released": "2003-10-02",
+  "rarity": "uncommon",
+  "mana_cost": "{3}",
+  "cmc": 3.0,
+  "type_line": "Artifact",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/b/1/b1c1d05b-92be-40d7-859f-75293a531a84.jpg?1783944524",
+   "large": "https://cards.scryfall.io/large/front/b/1/b1c1d05b-92be-40d7-859f-75293a531a84.jpg?1783944524",
+   "small": "https://cards.scryfall.io/small/front/b/1/b1c1d05b-92be-40d7-859f-75293a531a84.jpg?1783944524"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/mrd/159/crystal-shard?utm_source=api"
+ },
  "cult conscript": {
   "name": "Cult Conscript",
   "wanted": "Cult Conscript",
@@ -4087,6 +4377,28 @@
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/dmu/88/cult-conscript?utm_source=api"
  },
+ "curiosity": {
+  "name": "Curiosity",
+  "wanted": "Curiosity",
+  "set": "exo",
+  "set_name": "Exodus",
+  "collector_number": "29",
+  "released": "1998-06-15",
+  "rarity": "uncommon",
+  "mana_cost": "{U}",
+  "cmc": 1.0,
+  "type_line": "Enchantment — Aura",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/f/e/fee17ef5-7e1a-42ae-b680-df81204df7dd.jpg?1783946527",
+   "large": "https://cards.scryfall.io/large/front/f/e/fee17ef5-7e1a-42ae-b680-df81204df7dd.jpg?1783946527",
+   "small": "https://cards.scryfall.io/small/front/f/e/fee17ef5-7e1a-42ae-b680-df81204df7dd.jpg?1783946527"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/exo/29/curiosity?utm_source=api"
+ },
  "curious farm animals": {
   "name": "Curious Farm Animals",
   "wanted": "Curious Farm Animals",
@@ -4108,6 +4420,28 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/tla/14/curious-farm-animals?utm_source=api"
+ },
+ "curious obsession": {
+  "name": "Curious Obsession",
+  "wanted": "Curious Obsession",
+  "set": "rix",
+  "set_name": "Rivals of Ixalan",
+  "collector_number": "35",
+  "released": "2018-01-19",
+  "rarity": "uncommon",
+  "mana_cost": "{U}",
+  "cmc": 1.0,
+  "type_line": "Enchantment — Aura",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/7/f/7f998c62-30c9-4fc3-a045-5becc04f9e3e.jpg?1783935327",
+   "large": "https://cards.scryfall.io/large/front/7/f/7f998c62-30c9-4fc3-a045-5becc04f9e3e.jpg?1783935327",
+   "small": "https://cards.scryfall.io/small/front/7/f/7f998c62-30c9-4fc3-a045-5becc04f9e3e.jpg?1783935327"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/rix/35/curious-obsession?utm_source=api"
  },
  "d'ghor bloodletter": {
   "name": "D'Ghor Bloodletter",
@@ -5919,6 +6253,28 @@
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/aer/80/enraged-giant?utm_source=api"
  },
+ "ensoul artifact": {
+  "name": "Ensoul Artifact",
+  "wanted": "Ensoul Artifact",
+  "set": "m15",
+  "set_name": "Magic 2015",
+  "collector_number": "54",
+  "released": "2014-07-18",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{U}",
+  "cmc": 2.0,
+  "type_line": "Enchantment — Aura",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/8/3/8351efc5-a392-4ec8-877f-15d5b3dc0929.jpg?1783939194",
+   "large": "https://cards.scryfall.io/large/front/8/3/8351efc5-a392-4ec8-877f-15d5b3dc0929.jpg?1783939194",
+   "small": "https://cards.scryfall.io/small/front/8/3/8351efc5-a392-4ec8-877f-15d5b3dc0929.jpg?1783939194"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/m15/54/ensoul-artifact?utm_source=api"
+ },
  "enter the avatar state": {
   "name": "Enter the Avatar State",
   "wanted": "Enter the Avatar State",
@@ -6007,6 +6363,28 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/mh1/7/ephemerate?utm_source=api"
+ },
+ "essence anchor": {
+  "name": "Essence Anchor",
+  "wanted": "Essence Anchor",
+  "set": "tdm",
+  "set_name": "Tarkir: Dragonstorm",
+  "collector_number": "44",
+  "released": "2025-04-11",
+  "rarity": "uncommon",
+  "mana_cost": "{2}{U}",
+  "cmc": 3.0,
+  "type_line": "Artifact",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/e/9/e91c4509-918e-44ba-aa13-1991199fee9f.jpg?1783907397",
+   "large": "https://cards.scryfall.io/large/front/e/9/e91c4509-918e-44ba-aa13-1991199fee9f.jpg?1783907397",
+   "small": "https://cards.scryfall.io/small/front/e/9/e91c4509-918e-44ba-aa13-1991199fee9f.jpg?1783907397"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/tdm/44/essence-anchor?utm_source=api"
  },
  "essence reliquary": {
   "name": "Essence Reliquary",
@@ -6495,6 +6873,28 @@
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/vow/156/falkenrath-celebrants?utm_source=api"
  },
+ "fall from favor": {
+  "name": "Fall from Favor",
+  "wanted": "Fall from Favor",
+  "set": "cmr",
+  "set_name": "Commander Legends",
+  "collector_number": "68",
+  "released": "2020-11-20",
+  "rarity": "common",
+  "mana_cost": "{2}{U}",
+  "cmc": 3.0,
+  "type_line": "Enchantment — Aura",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/e/7/e709a18f-b99d-4fa1-ae5c-7f22abd02c0a.jpg?1783928863",
+   "large": "https://cards.scryfall.io/large/front/e/7/e709a18f-b99d-4fa1-ae5c-7f22abd02c0a.jpg?1783928863",
+   "small": "https://cards.scryfall.io/small/front/e/7/e709a18f-b99d-4fa1-ae5c-7f22abd02c0a.jpg?1783928863"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/cmr/68/fall-from-favor?utm_source=api"
+ },
  "fallaji archaeologist": {
   "name": "Fallaji Archaeologist",
   "wanted": "Fallaji Archaeologist",
@@ -6652,6 +7052,28 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/fra/133/fatehold-chronologist-peer-review?utm_source=api"
+ },
+ "favorable winds": {
+  "name": "Favorable Winds",
+  "wanted": "Favorable Winds",
+  "set": "avr",
+  "set_name": "Avacyn Restored",
+  "collector_number": "51",
+  "released": "2012-05-04",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{U}",
+  "cmc": 2.0,
+  "type_line": "Enchantment",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/4/c/4cbd57f1-9883-40a4-9b52-1649cee83815.jpg?1783940722",
+   "large": "https://cards.scryfall.io/large/front/4/c/4cbd57f1-9883-40a4-9b52-1649cee83815.jpg?1783940722",
+   "small": "https://cards.scryfall.io/small/front/4/c/4cbd57f1-9883-40a4-9b52-1649cee83815.jpg?1783940722"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/avr/51/favorable-winds?utm_source=api"
  },
  "favored hoplite": {
   "name": "Favored Hoplite",
@@ -7474,6 +7896,28 @@
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/psal/I16/es/trasgo-fren%C3%A9tico-(frenzied-goblin)?utm_source=api"
  },
+ "fresh start": {
+  "name": "Fresh Start",
+  "wanted": "Fresh Start",
+  "set": "tdm",
+  "set_name": "Tarkir: Dragonstorm",
+  "collector_number": "46",
+  "released": "2025-04-11",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{U}",
+  "cmc": 2.0,
+  "type_line": "Enchantment — Aura",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/9/6/96f7af08-ac05-45d0-979f-282943130c61.jpg?1783907395",
+   "large": "https://cards.scryfall.io/large/front/9/6/96f7af08-ac05-45d0-979f-282943130c61.jpg?1783907395",
+   "small": "https://cards.scryfall.io/small/front/9/6/96f7af08-ac05-45d0-979f-282943130c61.jpg?1783907395"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/tdm/46/fresh-start?utm_source=api"
+ },
  "freya crescent": {
   "name": "Freya Crescent",
   "wanted": "Freya Crescent",
@@ -7673,6 +8117,28 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/one/133/furnace-strider?utm_source=api"
+ },
+ "futurist forge": {
+  "name": "Futurist Forge",
+  "wanted": "Futurist Forge",
+  "set": "msh",
+  "set_name": "Marvel Super Heroes",
+  "collector_number": "55",
+  "released": "2026-06-26",
+  "rarity": "common",
+  "mana_cost": "{1}{U}",
+  "cmc": 2.0,
+  "type_line": "Artifact",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/a/5/a50feebf-c660-43f1-9fae-75294703b346.jpg?1783902959",
+   "large": "https://cards.scryfall.io/large/front/a/5/a50feebf-c660-43f1-9fae-75294703b346.jpg?1783902959",
+   "small": "https://cards.scryfall.io/small/front/a/5/a50feebf-c660-43f1-9fae-75294703b346.jpg?1783902959"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/msh/55/futurist-forge?utm_source=api"
  },
  "g'raha tia": {
   "name": "G'raha Tia",
@@ -9097,6 +9563,28 @@
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/mic/20/gorex-the-tombshell?utm_source=api"
  },
+ "gossip's talent": {
+  "name": "Gossip's Talent",
+  "wanted": "Gossip's Talent",
+  "set": "blb",
+  "set_name": "Bloomburrow",
+  "collector_number": "51",
+  "released": "2024-08-02",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{U}",
+  "cmc": 2.0,
+  "type_line": "Enchantment — Class",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/b/2/b299889a-03d6-4659-b0e1-f0830842e40f.jpg?1783910850",
+   "large": "https://cards.scryfall.io/large/front/b/2/b299889a-03d6-4659-b0e1-f0830842e40f.jpg?1783910850",
+   "small": "https://cards.scryfall.io/small/front/b/2/b299889a-03d6-4659-b0e1-f0830842e40f.jpg?1783910850"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/blb/51/gossips-talent?utm_source=api"
+ },
  "graceful restoration": {
   "name": "Graceful Restoration",
   "wanted": "Graceful Restoration",
@@ -9739,6 +10227,28 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/otj/52/harrier-strix?utm_source=api"
+ },
+ "hatching plans": {
+  "name": "Hatching Plans",
+  "wanted": "Hatching Plans",
+  "set": "gpt",
+  "set_name": "Guildpact",
+  "collector_number": "27",
+  "released": "2006-02-03",
+  "rarity": "rare",
+  "mana_cost": "{1}{U}",
+  "cmc": 2.0,
+  "type_line": "Enchantment",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/e/f/ef327629-9831-4a0c-bd61-7542b0713ea8.jpg?1783943522",
+   "large": "https://cards.scryfall.io/large/front/e/f/ef327629-9831-4a0c-bd61-7542b0713ea8.jpg?1783943522",
+   "small": "https://cards.scryfall.io/small/front/e/f/ef327629-9831-4a0c-bd61-7542b0713ea8.jpg?1783943522"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/gpt/27/hatching-plans?utm_source=api"
  },
  "haunt the network": {
   "name": "Haunt the Network",
@@ -10828,6 +11338,28 @@
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/eoe/58/illvoi-galeblade?utm_source=api"
  },
+ "illvoi light jammer": {
+  "name": "Illvoi Light Jammer",
+  "wanted": "Illvoi Light Jammer",
+  "set": "eoe",
+  "set_name": "Edge of Eternities",
+  "collector_number": "60",
+  "released": "2025-08-01",
+  "rarity": "common",
+  "mana_cost": "{1}{U}",
+  "cmc": 2.0,
+  "type_line": "Artifact — Equipment",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/e/f/efb3d961-543c-4404-b4ed-1cb28ee411b3.jpg?1783905981",
+   "large": "https://cards.scryfall.io/large/front/e/f/efb3d961-543c-4404-b4ed-1cb28ee411b3.jpg?1783905981",
+   "small": "https://cards.scryfall.io/small/front/e/f/efb3d961-543c-4404-b4ed-1cb28ee411b3.jpg?1783905981"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/eoe/60/illvoi-light-jammer?utm_source=api"
+ },
  "imodane's recruiter // train troops": {
   "name": "Imodane's Recruiter // Train Troops",
   "wanted": "Imodane's Recruiter // Train Troops",
@@ -11256,6 +11788,28 @@
   },
   "scryfall_uri": "https://scryfall.com/card/mom/231/invasion-of-amonkhet-lazotep-convert?utm_source=api"
  },
+ "invasion submersible": {
+  "name": "Invasion Submersible",
+  "wanted": "Invasion Submersible",
+  "set": "tla",
+  "set_name": "Avatar: The Last Airbender",
+  "collector_number": "57",
+  "released": "2025-11-21",
+  "rarity": "uncommon",
+  "mana_cost": "{2}{U}",
+  "cmc": 3.0,
+  "type_line": "Artifact — Vehicle",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/a/f/af5299f5-1633-4c07-ade5-fd47e29ea4aa.jpg?1783904986",
+   "large": "https://cards.scryfall.io/large/front/a/f/af5299f5-1633-4c07-ade5-fd47e29ea4aa.jpg?1783904986",
+   "small": "https://cards.scryfall.io/small/front/a/f/af5299f5-1633-4c07-ade5-fd47e29ea4aa.jpg?1783904986"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/tla/57/invasion-submersible?utm_source=api"
+ },
  "inventor's apprentice": {
   "name": "Inventor's Apprentice",
   "wanted": "Inventor's Apprentice",
@@ -11277,6 +11831,32 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/kld/120/inventors-apprentice?utm_source=api"
+ },
+ "inverted iceberg // iceberg titan": {
+  "name": "Inverted Iceberg // Iceberg Titan",
+  "wanted": "Inverted Iceberg // Iceberg Titan",
+  "set": "lci",
+  "set_name": "The Lost Caverns of Ixalan",
+  "collector_number": "60",
+  "released": "2023-11-17",
+  "rarity": "common",
+  "mana_cost": "{1}{U}",
+  "cmc": 2.0,
+  "type_line": "Artifact // Artifact Creature — Golem",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/a/c/ac5e9a53-cc4f-4ced-8088-5a73d619eae3.jpg?1783913799",
+   "large": "https://cards.scryfall.io/large/front/a/c/ac5e9a53-cc4f-4ced-8088-5a73d619eae3.jpg?1783913799",
+   "small": "https://cards.scryfall.io/small/front/a/c/ac5e9a53-cc4f-4ced-8088-5a73d619eae3.jpg?1783913799"
+  },
+  "back_image": {
+   "normal": "https://cards.scryfall.io/normal/back/a/c/ac5e9a53-cc4f-4ced-8088-5a73d619eae3.jpg?1783913799",
+   "large": "https://cards.scryfall.io/large/back/a/c/ac5e9a53-cc4f-4ced-8088-5a73d619eae3.jpg?1783913799",
+   "small": "https://cards.scryfall.io/small/back/a/c/ac5e9a53-cc4f-4ced-8088-5a73d619eae3.jpg?1783913799"
+  },
+  "scryfall_uri": "https://scryfall.com/card/lci/60/inverted-iceberg-iceberg-titan?utm_source=api"
  },
  "invisible stalker": {
   "name": "Invisible Stalker",
@@ -12310,6 +12890,28 @@
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/zen/23/kor-skyfisher?utm_source=api"
  },
+ "kozilek's unsealing": {
+  "name": "Kozilek's Unsealing",
+  "wanted": "Kozilek's Unsealing",
+  "set": "mh3",
+  "set_name": "Modern Horizons 3",
+  "collector_number": "65",
+  "released": "2024-06-14",
+  "rarity": "uncommon",
+  "mana_cost": "{2}{U}",
+  "cmc": 3.0,
+  "type_line": "Enchantment",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/e/6/e6b44ffe-db9e-4db5-9806-098411c9ece0.jpg?1783911288",
+   "large": "https://cards.scryfall.io/large/front/e/6/e6b44ffe-db9e-4db5-9806-098411c9ece0.jpg?1783911288",
+   "small": "https://cards.scryfall.io/small/front/e/6/e6b44ffe-db9e-4db5-9806-098411c9ece0.jpg?1783911288"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/mh3/65/kozileks-unsealing?utm_source=api"
+ },
  "kraum, violent cacophony": {
   "name": "Kraum, Violent Cacophony",
   "wanted": "Kraum, Violent Cacophony",
@@ -12581,6 +13183,28 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/war/20/law-rune-enforcer?utm_source=api"
+ },
+ "lay claim": {
+  "name": "Lay Claim",
+  "wanted": "Lay Claim",
+  "set": "akh",
+  "set_name": "Amonkhet",
+  "collector_number": "61",
+  "released": "2017-04-28",
+  "rarity": "uncommon",
+  "mana_cost": "{5}{U}{U}",
+  "cmc": 7.0,
+  "type_line": "Enchantment — Aura",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/c/c/cc0e741f-0448-4a95-9178-074356e50426.jpg?1783936519",
+   "large": "https://cards.scryfall.io/large/front/c/c/cc0e741f-0448-4a95-9178-074356e50426.jpg?1783936519",
+   "small": "https://cards.scryfall.io/small/front/c/c/cc0e741f-0448-4a95-9178-074356e50426.jpg?1783936519"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/akh/61/lay-claim?utm_source=api"
  },
  "lazav, familiar stranger": {
   "name": "Lazav, Familiar Stranger",
@@ -12899,6 +13523,32 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/trk/245/locutus-the-one-who-speaks?utm_source=api"
+ },
+ "lodestone needle // guidestone compass": {
+  "name": "Lodestone Needle // Guidestone Compass",
+  "wanted": "Lodestone Needle // Guidestone Compass",
+  "set": "lci",
+  "set_name": "The Lost Caverns of Ixalan",
+  "collector_number": "62",
+  "released": "2023-11-17",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{U}",
+  "cmc": 2.0,
+  "type_line": "Artifact // Artifact",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/d/e/dedd7a22-92e2-41fd-aa80-944c69653a5e.jpg?1783913799",
+   "large": "https://cards.scryfall.io/large/front/d/e/dedd7a22-92e2-41fd-aa80-944c69653a5e.jpg?1783913799",
+   "small": "https://cards.scryfall.io/small/front/d/e/dedd7a22-92e2-41fd-aa80-944c69653a5e.jpg?1783913799"
+  },
+  "back_image": {
+   "normal": "https://cards.scryfall.io/normal/back/d/e/dedd7a22-92e2-41fd-aa80-944c69653a5e.jpg?1783913799",
+   "large": "https://cards.scryfall.io/large/back/d/e/dedd7a22-92e2-41fd-aa80-944c69653a5e.jpg?1783913799",
+   "small": "https://cards.scryfall.io/small/back/d/e/dedd7a22-92e2-41fd-aa80-944c69653a5e.jpg?1783913799"
+  },
+  "scryfall_uri": "https://scryfall.com/card/lci/62/lodestone-needle-guidestone-compass?utm_source=api"
  },
  "lone rider // it that rides as one": {
   "name": "Lone Rider // It That Rides as One",
@@ -14312,6 +14962,28 @@
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/neo/67/moon-circuit-hacker?utm_source=api"
  },
+ "moonsnare prototype": {
+  "name": "Moonsnare Prototype",
+  "wanted": "Moonsnare Prototype",
+  "set": "neo",
+  "set_name": "Kamigawa: Neon Dynasty",
+  "collector_number": "69",
+  "released": "2022-02-18",
+  "rarity": "common",
+  "mana_cost": "{U}",
+  "cmc": 1.0,
+  "type_line": "Artifact",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/9/d/9d8bc0e9-a536-4bca-92a6-8dca85e1e984.jpg?1783923897",
+   "large": "https://cards.scryfall.io/large/front/9/d/9d8bc0e9-a536-4bca-92a6-8dca85e1e984.jpg?1783923897",
+   "small": "https://cards.scryfall.io/small/front/9/d/9d8bc0e9-a536-4bca-92a6-8dca85e1e984.jpg?1783923897"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/neo/69/moonsnare-prototype?utm_source=api"
+ },
  "morbius the living vampire": {
   "name": "Morbius the Living Vampire",
   "wanted": "Morbius the Living Vampire",
@@ -14648,6 +15320,28 @@
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/aer/117/narnam-renegade?utm_source=api"
  },
+ "narset, parter of veils": {
+  "name": "Narset, Parter of Veils",
+  "wanted": "Narset, Parter of Veils",
+  "set": "war",
+  "set_name": "War of the Spark",
+  "collector_number": "61",
+  "released": "2019-05-03",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{U}{U}",
+  "cmc": 3.0,
+  "type_line": "Legendary Planeswalker — Narset",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/8/c/8c39f9b4-02b9-4d44-b8d6-4fd02ebbb0c5.jpg?1783933458",
+   "large": "https://cards.scryfall.io/large/front/8/c/8c39f9b4-02b9-4d44-b8d6-4fd02ebbb0c5.jpg?1783933458",
+   "small": "https://cards.scryfall.io/small/front/8/c/8c39f9b4-02b9-4d44-b8d6-4fd02ebbb0c5.jpg?1783933458"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/war/61/narset-parter-of-veils?utm_source=api"
+ },
  "nasty little rabbit": {
   "name": "Nasty Little Rabbit",
   "wanted": "Nasty Little Rabbit",
@@ -14823,6 +15517,28 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/fra/89/no-admittance?utm_source=api"
+ },
+ "noggle the mind": {
+  "name": "Noggle the Mind",
+  "wanted": "Noggle the Mind",
+  "set": "ecl",
+  "set_name": "Lorwyn Eclipsed",
+  "collector_number": "60",
+  "released": "2026-01-23",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{U}",
+  "cmc": 2.0,
+  "type_line": "Enchantment — Aura",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/0/7/076c0ac1-722e-49ef-b815-ace210069972.jpg?1783904487",
+   "large": "https://cards.scryfall.io/large/front/0/7/076c0ac1-722e-49ef-b815-ace210069972.jpg?1783904487",
+   "small": "https://cards.scryfall.io/small/front/0/7/076c0ac1-722e-49ef-b815-ace210069972.jpg?1783904487"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/ecl/60/noggle-the-mind?utm_source=api"
  },
  "noise marine": {
   "name": "Noise Marine",
@@ -15244,6 +15960,28 @@
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/mom/70/omen-hawker?utm_source=api"
  },
+ "omen of the sea": {
+  "name": "Omen of the Sea",
+  "wanted": "Omen of the Sea",
+  "set": "thb",
+  "set_name": "Theros Beyond Death",
+  "collector_number": "58",
+  "released": "2020-01-24",
+  "rarity": "common",
+  "mana_cost": "{1}{U}",
+  "cmc": 2.0,
+  "type_line": "Enchantment",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/a/5/a5f30ecd-d009-4d44-aef4-c926ed55a521.jpg?1783931582",
+   "large": "https://cards.scryfall.io/large/front/a/5/a5f30ecd-d009-4d44-aef4-c926ed55a521.jpg?1783931582",
+   "small": "https://cards.scryfall.io/small/front/a/5/a5f30ecd-d009-4d44-aef4-c926ed55a521.jpg?1783931582"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/thb/58/omen-of-the-sea?utm_source=api"
+ },
  "omenport vigilante": {
   "name": "Omenport Vigilante",
   "wanted": "Omenport Vigilante",
@@ -15265,6 +16003,28 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/otj/21/omenport-vigilante?utm_source=api"
+ },
+ "ominous seas": {
+  "name": "Ominous Seas",
+  "wanted": "Ominous Seas",
+  "set": "iko",
+  "set_name": "Ikoria: Lair of Behemoths",
+  "collector_number": "61",
+  "released": "2020-04-24",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{U}",
+  "cmc": 2.0,
+  "type_line": "Enchantment",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/c/e/ce8965f2-756a-4461-a643-db024a11c2de.jpg?1783931072",
+   "large": "https://cards.scryfall.io/large/front/c/e/ce8965f2-756a-4461-a643-db024a11c2de.jpg?1783931072",
+   "small": "https://cards.scryfall.io/small/front/c/e/ce8965f2-756a-4461-a643-db024a11c2de.jpg?1783931072"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/iko/61/ominous-seas?utm_source=api"
  },
  "omni-changeling": {
   "name": "Omni-Changeling",
@@ -17043,6 +17803,28 @@
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/isd/28/rally-the-peasants?utm_source=api"
  },
+ "rangers' refueler": {
+  "name": "Rangers' Refueler",
+  "wanted": "Rangers' Refueler",
+  "set": "dft",
+  "set_name": "Aetherdrift",
+  "collector_number": "55",
+  "released": "2025-02-14",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{U}",
+  "cmc": 2.0,
+  "type_line": "Artifact — Vehicle",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/6/7/67d2d713-8acb-4e3d-bd1d-0416fe9b9ef6.jpg?1783907906",
+   "large": "https://cards.scryfall.io/large/front/6/7/67d2d713-8acb-4e3d-bd1d-0416fe9b9ef6.jpg?1783907906",
+   "small": "https://cards.scryfall.io/small/front/6/7/67d2d713-8acb-4e3d-bd1d-0416fe9b9ef6.jpg?1783907906"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/dft/55/rangers-refueler?utm_source=api"
+ },
  "rapacious dragon": {
   "name": "Rapacious Dragon",
   "wanted": "Rapacious Dragon",
@@ -17689,6 +18471,28 @@
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/mh1/24/rhox-veteran?utm_source=api"
  },
+ "riddleform": {
+  "name": "Riddleform",
+  "wanted": "Riddleform",
+  "set": "hou",
+  "set_name": "Hour of Devastation",
+  "collector_number": "43",
+  "released": "2017-07-14",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{U}",
+  "cmc": 2.0,
+  "type_line": "Enchantment",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/8/e/8e54dc4a-3fd6-4895-8497-3a19e4e9a3d8.jpg?1783936049",
+   "large": "https://cards.scryfall.io/large/front/8/e/8e54dc4a-3fd6-4895-8497-3a19e4e9a3d8.jpg?1783936049",
+   "small": "https://cards.scryfall.io/small/front/8/e/8e54dc4a-3fd6-4895-8497-3a19e4e9a3d8.jpg?1783936049"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/hou/43/riddleform?utm_source=api"
+ },
  "ride down": {
   "name": "Ride Down",
   "wanted": "Ride Down",
@@ -18199,6 +19003,28 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/lci/33/ruin-lurker-bat?utm_source=api"
+ },
+ "rune of flight": {
+  "name": "Rune of Flight",
+  "wanted": "Rune of Flight",
+  "set": "khm",
+  "set_name": "Kaldheim",
+  "collector_number": "75",
+  "released": "2021-02-05",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{U}",
+  "cmc": 2.0,
+  "type_line": "Enchantment — Aura Rune",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/d/5/d5c1a271-2107-462a-9d4a-9c7fbcfa8d77.jpg?1783928257",
+   "large": "https://cards.scryfall.io/large/front/d/5/d5c1a271-2107-462a-9d4a-9c7fbcfa8d77.jpg?1783928257",
+   "small": "https://cards.scryfall.io/small/front/d/5/d5c1a271-2107-462a-9d4a-9c7fbcfa8d77.jpg?1783928257"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/khm/75/rune-of-flight?utm_source=api"
  },
  "rune of sustenance": {
   "name": "Rune of Sustenance",
@@ -18850,6 +19676,50 @@
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/mh3/203/scurry-of-gremlins?utm_source=api"
  },
+ "scuttletide": {
+  "name": "Scuttletide",
+  "wanted": "Scuttletide",
+  "set": "mh2",
+  "set_name": "Modern Horizons 2",
+  "collector_number": "61",
+  "released": "2021-06-18",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{U}",
+  "cmc": 2.0,
+  "type_line": "Enchantment",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/3/8/38e4ce27-aba2-4a3f-8de7-d442323d8be2.jpg?1783926871",
+   "large": "https://cards.scryfall.io/large/front/3/8/38e4ce27-aba2-4a3f-8de7-d442323d8be2.jpg?1783926871",
+   "small": "https://cards.scryfall.io/small/front/3/8/38e4ce27-aba2-4a3f-8de7-d442323d8be2.jpg?1783926871"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/mh2/61/scuttletide?utm_source=api"
+ },
+ "seal of removal": {
+  "name": "Seal of Removal",
+  "wanted": "Seal of Removal",
+  "set": "nem",
+  "set_name": "Nemesis",
+  "collector_number": "42",
+  "released": "2000-02-14",
+  "rarity": "common",
+  "mana_cost": "{U}",
+  "cmc": 1.0,
+  "type_line": "Enchantment",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/4/8/487becfe-a9b1-4029-a487-2a32561570cb.jpg?1783945834",
+   "large": "https://cards.scryfall.io/large/front/4/8/487becfe-a9b1-4029-a487-2a32561570cb.jpg?1783945834",
+   "small": "https://cards.scryfall.io/small/front/4/8/487becfe-a9b1-4029-a487-2a32561570cb.jpg?1783945834"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/nem/42/seal-of-removal?utm_source=api"
+ },
  "search party captain": {
   "name": "Search Party Captain",
   "wanted": "Search Party Captain",
@@ -19051,6 +19921,28 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/iko/99/serrated-scorpion?utm_source=api"
+ },
+ "sewer-veillance cam": {
+  "name": "Sewer-veillance Cam",
+  "wanted": "Sewer-veillance Cam",
+  "set": "tmt",
+  "set_name": "Teenage Mutant Ninja Turtles",
+  "collector_number": "53",
+  "released": "2026-03-06",
+  "rarity": "common",
+  "mana_cost": "{U}",
+  "cmc": 1.0,
+  "type_line": "Artifact",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/a/b/ab47a37b-b66d-4f70-9bf0-4d5ed6b518f3.jpg?1783904112",
+   "large": "https://cards.scryfall.io/large/front/a/b/ab47a37b-b66d-4f70-9bf0-4d5ed6b518f3.jpg?1783904112",
+   "small": "https://cards.scryfall.io/small/front/a/b/ab47a37b-b66d-4f70-9bf0-4d5ed6b518f3.jpg?1783904112"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/tmt/53/sewer-veillance-cam?utm_source=api"
  },
  "shadow summoning": {
   "name": "Shadow Summoning",
@@ -19519,6 +20411,32 @@
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/msc/746/shuri-vibranium-technologist?utm_source=api"
  },
+ "sidequest: card collection // magicked card": {
+  "name": "Sidequest: Card Collection // Magicked Card",
+  "wanted": "Sidequest: Card Collection // Magicked Card",
+  "set": "fin",
+  "set_name": "Final Fantasy",
+  "collector_number": "73",
+  "released": "2025-06-13",
+  "rarity": "uncommon",
+  "mana_cost": "{3}{U}",
+  "cmc": 4.0,
+  "type_line": "Enchantment // Artifact — Vehicle",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/8/a/8ac3d2c9-5978-4cfb-a746-c901decff093.jpg?1783906635",
+   "large": "https://cards.scryfall.io/large/front/8/a/8ac3d2c9-5978-4cfb-a746-c901decff093.jpg?1783906635",
+   "small": "https://cards.scryfall.io/small/front/8/a/8ac3d2c9-5978-4cfb-a746-c901decff093.jpg?1783906635"
+  },
+  "back_image": {
+   "normal": "https://cards.scryfall.io/normal/back/8/a/8ac3d2c9-5978-4cfb-a746-c901decff093.jpg?1783906635",
+   "large": "https://cards.scryfall.io/large/back/8/a/8ac3d2c9-5978-4cfb-a746-c901decff093.jpg?1783906635",
+   "small": "https://cards.scryfall.io/small/back/8/a/8ac3d2c9-5978-4cfb-a746-c901decff093.jpg?1783906635"
+  },
+  "scryfall_uri": "https://scryfall.com/card/fin/73/sidequest:-card-collection-magicked-card?utm_source=api"
+ },
  "sifter wurm": {
   "name": "Sifter Wurm",
   "wanted": "Sifter Wurm",
@@ -19924,6 +20842,28 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/rix/22/slaughter-the-strong?utm_source=api"
+ },
+ "sleep magic": {
+  "name": "Sleep Magic",
+  "wanted": "Sleep Magic",
+  "set": "fin",
+  "set_name": "Final Fantasy",
+  "collector_number": "74",
+  "released": "2025-06-13",
+  "rarity": "uncommon",
+  "mana_cost": "{U}",
+  "cmc": 1.0,
+  "type_line": "Enchantment — Aura",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/c/9/c96cae63-7625-48e3-aaba-5b1632a8642d.jpg?1783906629",
+   "large": "https://cards.scryfall.io/large/front/c/9/c96cae63-7625-48e3-aaba-5b1632a8642d.jpg?1783906629",
+   "small": "https://cards.scryfall.io/small/front/c/9/c96cae63-7625-48e3-aaba-5b1632a8642d.jpg?1783906629"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/fin/74/sleep-magic?utm_source=api"
  },
  "slick sequence": {
   "name": "Slick Sequence",
@@ -20391,6 +21331,28 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/woe/237/spellscorn-coven-take-it-back?utm_source=api"
+ },
+ "sphinx's tutelage": {
+  "name": "Sphinx's Tutelage",
+  "wanted": "Sphinx's Tutelage",
+  "set": "ori",
+  "set_name": "Magic Origins",
+  "collector_number": "76",
+  "released": "2015-07-17",
+  "rarity": "uncommon",
+  "mana_cost": "{2}{U}",
+  "cmc": 3.0,
+  "type_line": "Enchantment",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/4/d/4d90c3b0-f958-4a15-94a1-9bf1b0a9ac2a.jpg?1783938346",
+   "large": "https://cards.scryfall.io/large/front/4/d/4d90c3b0-f958-4a15-94a1-9bf1b0a9ac2a.jpg?1783938346",
+   "small": "https://cards.scryfall.io/small/front/4/d/4d90c3b0-f958-4a15-94a1-9bf1b0a9ac2a.jpg?1783938346"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/ori/76/sphinxs-tutelage?utm_source=api"
  },
  "spider-man, to the rescue": {
   "name": "Spider-Man, To the Rescue",
@@ -21461,6 +22423,28 @@
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/eoe/42/sunstar-lightsmith?utm_source=api"
  },
+ "super intelligence": {
+  "name": "Super Intelligence",
+  "wanted": "Super Intelligence",
+  "set": "msh",
+  "set_name": "Marvel Super Heroes",
+  "collector_number": "77",
+  "released": "2026-06-26",
+  "rarity": "uncommon",
+  "mana_cost": "{U}",
+  "cmc": 1.0,
+  "type_line": "Enchantment — Aura",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/f/2/f26613a1-b4ad-4c7f-8dd9-8f82de995f0c.jpg?1783902951",
+   "large": "https://cards.scryfall.io/large/front/f/2/f26613a1-b4ad-4c7f-8dd9-8f82de995f0c.jpg?1783902951",
+   "small": "https://cards.scryfall.io/small/front/f/2/f26613a1-b4ad-4c7f-8dd9-8f82de995f0c.jpg?1783902951"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/msh/77/super-intelligence?utm_source=api"
+ },
  "surgical suite // hospital room": {
   "name": "Surgical Suite // Hospital Room",
   "wanted": "Surgical Suite // Hospital Room",
@@ -21683,6 +22667,28 @@
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/dmu/35/take-up-the-shield?utm_source=api"
  },
+ "tamiyo meets the story circle": {
+  "name": "Tamiyo Meets the Story Circle",
+  "wanted": "Tamiyo Meets the Story Circle",
+  "set": "mh3",
+  "set_name": "Modern Horizons 3",
+  "collector_number": "72",
+  "released": "2024-06-14",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{U}",
+  "cmc": 2.0,
+  "type_line": "Enchantment — Saga",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/e/e/ee66a06e-a461-46af-a318-550bc35de5d0.jpg?1783911287",
+   "large": "https://cards.scryfall.io/large/front/e/e/ee66a06e-a461-46af-a318-550bc35de5d0.jpg?1783911287",
+   "small": "https://cards.scryfall.io/small/front/e/e/ee66a06e-a461-46af-a318-550bc35de5d0.jpg?1783911287"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/mh3/72/tamiyo-meets-the-story-circle?utm_source=api"
+ },
  "targ wrangler": {
   "name": "Targ Wrangler",
   "wanted": "Targ Wrangler",
@@ -21771,6 +22777,28 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/tdm/30/teeming-dragonstorm?utm_source=api"
+ },
+ "teferi's tutelage": {
+  "name": "Teferi's Tutelage",
+  "wanted": "Teferi's Tutelage",
+  "set": "m21",
+  "set_name": "Core Set 2021",
+  "collector_number": "78",
+  "released": "2020-07-03",
+  "rarity": "uncommon",
+  "mana_cost": "{2}{U}",
+  "cmc": 3.0,
+  "type_line": "Enchantment",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/c/2/c26450d4-125f-423d-b074-3c959460c242.jpg?1783930718",
+   "large": "https://cards.scryfall.io/large/front/c/2/c26450d4-125f-423d-b074-3c959460c242.jpg?1783930718",
+   "small": "https://cards.scryfall.io/small/front/c/2/c26450d4-125f-423d-b074-3c959460c242.jpg?1783930718"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/m21/78/teferis-tutelage?utm_source=api"
  },
  "tell me what you see": {
   "name": "Tell Me What You See",
@@ -21947,6 +22975,28 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/fra/205/thalia-the-survivor?utm_source=api"
+ },
+ "the bath song": {
+  "name": "The Bath Song",
+  "wanted": "The Bath Song",
+  "set": "ltr",
+  "set_name": "The Lord of the Rings: Tales of Middle-earth",
+  "collector_number": "40",
+  "released": "2023-06-23",
+  "rarity": "uncommon",
+  "mana_cost": "{3}{U}",
+  "cmc": 4.0,
+  "type_line": "Enchantment — Saga",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/f/b/fb11c04f-6f17-4da4-bbf6-0bd09de6e544.jpg?1783916322",
+   "large": "https://cards.scryfall.io/large/front/f/b/fb11c04f-6f17-4da4-bbf6-0bd09de6e544.jpg?1783916322",
+   "small": "https://cards.scryfall.io/small/front/f/b/fb11c04f-6f17-4da4-bbf6-0bd09de6e544.jpg?1783916322"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/ltr/40/the-bath-song?utm_source=api"
  },
  "the birth of meletis": {
   "name": "The Birth of Meletis",
@@ -22127,6 +23177,32 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/trk/23/the-measure-of-a-man?utm_source=api"
+ },
+ "the modern age // vector glider": {
+  "name": "The Modern Age // Vector Glider",
+  "wanted": "The Modern Age // Vector Glider",
+  "set": "neo",
+  "set_name": "Kamigawa: Neon Dynasty",
+  "collector_number": "66",
+  "released": "2022-02-18",
+  "rarity": "common",
+  "mana_cost": "{1}{U}",
+  "cmc": 2.0,
+  "type_line": "Enchantment — Saga // Enchantment Creature — Spirit",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/e/e/ee60a8e9-3201-4a7e-8aa4-2c5e1042c8a5.jpg?1783923907",
+   "large": "https://cards.scryfall.io/large/front/e/e/ee60a8e9-3201-4a7e-8aa4-2c5e1042c8a5.jpg?1783923907",
+   "small": "https://cards.scryfall.io/small/front/e/e/ee60a8e9-3201-4a7e-8aa4-2c5e1042c8a5.jpg?1783923907"
+  },
+  "back_image": {
+   "normal": "https://cards.scryfall.io/normal/back/e/e/ee60a8e9-3201-4a7e-8aa4-2c5e1042c8a5.jpg?1783923907",
+   "large": "https://cards.scryfall.io/large/back/e/e/ee60a8e9-3201-4a7e-8aa4-2c5e1042c8a5.jpg?1783923907",
+   "small": "https://cards.scryfall.io/small/back/e/e/ee60a8e9-3201-4a7e-8aa4-2c5e1042c8a5.jpg?1783923907"
+  },
+  "scryfall_uri": "https://scryfall.com/card/neo/66/the-modern-age-vector-glider?utm_source=api"
  },
  "the mountain-king's return": {
   "name": "The Mountain-king's Return",
@@ -22663,6 +23739,28 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/msh/191/tigra-feline-fury?utm_source=api"
+ },
+ "time of ice": {
+  "name": "Time of Ice",
+  "wanted": "Time of Ice",
+  "set": "dom",
+  "set_name": "Dominaria",
+  "collector_number": "70",
+  "released": "2018-04-27",
+  "rarity": "uncommon",
+  "mana_cost": "{3}{U}",
+  "cmc": 4.0,
+  "type_line": "Enchantment — Saga",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/e/d/edcd0674-68b9-41ca-ab46-a73dfcbe4149.jpg?1783935017",
+   "large": "https://cards.scryfall.io/large/front/e/d/edcd0674-68b9-41ca-ab46-a73dfcbe4149.jpg?1783935017",
+   "small": "https://cards.scryfall.io/small/front/e/d/edcd0674-68b9-41ca-ab46-a73dfcbe4149.jpg?1783935017"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/dom/70/time-of-ice?utm_source=api"
  },
  "timeline inquiry": {
   "name": "Timeline Inquiry",
@@ -23406,6 +24504,28 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/znr/238/umara-mystic?utm_source=api"
+ },
+ "unable to scream": {
+  "name": "Unable to Scream",
+  "wanted": "Unable to Scream",
+  "set": "dsk",
+  "set_name": "Duskmourn: House of Horror",
+  "collector_number": "78",
+  "released": "2024-09-27",
+  "rarity": "common",
+  "mana_cost": "{U}",
+  "cmc": 1.0,
+  "type_line": "Enchantment — Aura",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/7/c/7c59e0cd-10a8-4a32-9c0a-a2c6ef1ed9a6.jpg?1783909489",
+   "large": "https://cards.scryfall.io/large/front/7/c/7c59e0cd-10a8-4a32-9c0a-a2c6ef1ed9a6.jpg?1783909489",
+   "small": "https://cards.scryfall.io/small/front/7/c/7c59e0cd-10a8-4a32-9c0a-a2c6ef1ed9a6.jpg?1783909489"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/dsk/78/unable-to-scream?utm_source=api"
  },
  "unburial rites": {
   "name": "Unburial Rites",
@@ -24791,6 +25911,28 @@
   },
   "scryfall_uri": "https://scryfall.com/card/mh3/239/witch-enchanter-witch-blessed-meadow?utm_source=api"
  },
+ "witching well": {
+  "name": "Witching Well",
+  "wanted": "Witching Well",
+  "set": "eld",
+  "set_name": "Throne of Eldraine",
+  "collector_number": "74",
+  "released": "2019-10-04",
+  "rarity": "common",
+  "mana_cost": "{U}",
+  "cmc": 1.0,
+  "type_line": "Artifact",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/6/2/62d3132f-f897-4a7a-9de4-c6388e83f5ad.jpg?1783932646",
+   "large": "https://cards.scryfall.io/large/front/6/2/62d3132f-f897-4a7a-9de4-c6388e83f5ad.jpg?1783932646",
+   "small": "https://cards.scryfall.io/small/front/6/2/62d3132f-f897-4a7a-9de4-c6388e83f5ad.jpg?1783932646"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/eld/74/witching-well?utm_source=api"
+ },
  "wolf cove villager": {
   "name": "Wolf Cove Villager",
   "wanted": "Wolf Cove Villager",
@@ -25167,5 +26309,27 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/fin/251/zidane-tantalus-thief?utm_source=api"
+ },
+ "zoetic glyph": {
+  "name": "Zoetic Glyph",
+  "wanted": "Zoetic Glyph",
+  "set": "lci",
+  "set_name": "The Lost Caverns of Ixalan",
+  "collector_number": "86",
+  "released": "2023-11-17",
+  "rarity": "uncommon",
+  "mana_cost": "{2}{U}",
+  "cmc": 3.0,
+  "type_line": "Enchantment — Aura",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/a/2/a2f498ac-179e-4055-9b83-97bcc5ab1bb9.jpg?1783913786",
+   "large": "https://cards.scryfall.io/large/front/a/2/a2f498ac-179e-4055-9b83-97bcc5ab1bb9.jpg?1783913786",
+   "small": "https://cards.scryfall.io/small/front/a/2/a2f498ac-179e-4055-9b83-97bcc5ab1bb9.jpg?1783913786"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/lci/86/zoetic-glyph?utm_source=api"
  }
 }
