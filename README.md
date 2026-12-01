@@ -124,12 +124,12 @@ To earn affiliate commission, put your affiliate link template in `shops` in `da
 
 ```json
 "shops": {
-  "tcgplayer": { "affiliate": "https://partner.tcgplayer.com/c/YOUR_ID/YOUR_AD_ID/21018?u={url}" },
+  "tcgplayer": { "affiliate": "https://partner.tcgplayer.com/c/8295067/1780961/21018?u={url}&partnerpropertyid=9208481" },
   "cardmarket": { "affiliate": "" }
 }
 ```
 
-Use the exact link format your affiliate program gives you. With an empty `affiliate`, the links go straight to the shop with no affiliate code. When an affiliate link is set, the footer automatically adds a line that says shop links are affiliate links. The law (FTC) and the affiliate programs require this, so do not remove it.
+Use the exact link format your affiliate program gives you. The TCGplayer link comes from Impact (TCGplayer's affiliate program): make a tracking link for any product page and replace the encoded product URL with `{url}`. With an empty `affiliate`, the links go straight to the shop with no affiliate code. When an affiliate link is set, the footer automatically adds a line that says shop links are affiliate links. The law (FTC) and the affiliate programs require this, so do not remove it.
 
 Do not use the "purchase" links from the Scryfall API: they contain Scryfall's own affiliate code.
 
