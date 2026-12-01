@@ -32,6 +32,7 @@ Each `.txt` file in this folder is a list of chapters for one video: one line pe
 | [Artifacts or Bust (Red 2-Drops)](https://youtu.be/J3GSoz-EzaI) | `red-2-drops.txt` |
 | [On To Greener Pastures (Green 2-Drop Creatures)](https://youtu.be/Tu_YbmPov3k) | `green-2-drops.txt` |
 | [Welcome to Token Town (White 3-Drop Creatures)](https://youtu.be/MdQv5uLU1YE) | `white-3-drops.txt` |
+| [TMN-Tier List: Ninja Turtles Review (Jank Tank Ep. 62)](https://youtu.be/erP-Kph-Vx4) | `tmnt-set-review.txt` |
 
 **Some videos already have chapters on YouTube** (for example Reality Fracture, The Hobbit and Orzhov). They seem to be YouTube's automatic chapters: the card names are spelled loosely, and in long videos the times drift several minutes away from where each card is actually introduced. The files here replace them with exact times.
 

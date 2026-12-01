@@ -1040,6 +1040,28 @@
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/m20/3/ancestral-blade?utm_source=api"
  },
+ "anchovy & banana pizza": {
+  "name": "Anchovy & Banana Pizza",
+  "wanted": "Anchovy & Banana Pizza",
+  "set": "tmt",
+  "set_name": "Teenage Mutant Ninja Turtles",
+  "collector_number": "57",
+  "released": "2026-03-06",
+  "rarity": "common",
+  "mana_cost": "{2}{B}{B}",
+  "cmc": 4.0,
+  "type_line": "Artifact — Food",
+  "color_identity": [
+   "B"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/4/4/44443ad2-ef8c-4106-ba1b-ee3fb6fd8b17.jpg?1783904109",
+   "large": "https://cards.scryfall.io/large/front/4/4/44443ad2-ef8c-4106-ba1b-ee3fb6fd8b17.jpg?1783904109",
+   "small": "https://cards.scryfall.io/small/front/4/4/44443ad2-ef8c-4106-ba1b-ee3fb6fd8b17.jpg?1783904109"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/tmt/57/anchovy-&-banana-pizza?utm_source=api"
+ },
  "angel of despair": {
   "name": "Angel of Despair",
   "wanted": "Angel of Despair",
@@ -5007,6 +5029,28 @@
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/spm/5/costume-closet?utm_source=api"
  },
+ "courier of comestibles": {
+  "name": "Courier of Comestibles",
+  "wanted": "Courier of Comestibles",
+  "set": "tmt",
+  "set_name": "Teenage Mutant Ninja Turtles",
+  "collector_number": "112",
+  "released": "2026-03-06",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{G}",
+  "cmc": 2.0,
+  "type_line": "Creature — Human Citizen",
+  "color_identity": [
+   "G"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/5/3/53f5f704-2265-42bb-bff5-fd9d85bc2bfb.jpg?1783904089",
+   "large": "https://cards.scryfall.io/large/front/5/3/53f5f704-2265-42bb-bff5-fd9d85bc2bfb.jpg?1783904089",
+   "small": "https://cards.scryfall.io/small/front/5/3/53f5f704-2265-42bb-bff5-fd9d85bc2bfb.jpg?1783904089"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/tmt/112/courier-of-comestibles?utm_source=api"
+ },
  "covetous castaway // ghostly castigator": {
   "name": "Covetous Castaway // Ghostly Castigator",
   "wanted": "Covetous Castaway // Ghostly Castigator",
@@ -6148,6 +6192,28 @@
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/fin/183/diamond-weapon?utm_source=api"
  },
+ "dimensional exile": {
+  "name": "Dimensional Exile",
+  "wanted": "Dimensional Exile",
+  "set": "tmt",
+  "set_name": "Teenage Mutant Ninja Turtles",
+  "collector_number": "4",
+  "released": "2026-03-06",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{W}",
+  "cmc": 2.0,
+  "type_line": "Enchantment — Aura",
+  "color_identity": [
+   "W"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/b/e/be8d96fb-a1be-4fff-b844-e38d185884e1.jpg?1783904128",
+   "large": "https://cards.scryfall.io/large/front/b/e/be8d96fb-a1be-4fff-b844-e38d185884e1.jpg?1783904128",
+   "small": "https://cards.scryfall.io/small/front/b/e/be8d96fb-a1be-4fff-b844-e38d185884e1.jpg?1783904128"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/tmt/4/dimensional-exile?utm_source=api"
+ },
  "dinrova horror": {
   "name": "Dinrova Horror",
   "wanted": "Dinrova Horror",
@@ -6395,6 +6461,28 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/mh3/22/dog-umbra?utm_source=api"
+ },
+ "donatello's technique": {
+  "name": "Donatello's Technique",
+  "wanted": "Donatello's Technique",
+  "set": "tmt",
+  "set_name": "Teenage Mutant Ninja Turtles",
+  "collector_number": "39",
+  "released": "2026-03-06",
+  "rarity": "uncommon",
+  "mana_cost": "{2}{U}",
+  "cmc": 3.0,
+  "type_line": "Sorcery",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/e/5/e570082f-8129-44d2-b471-ec7f46a98dbd.jpg?1783904115",
+   "large": "https://cards.scryfall.io/large/front/e/5/e570082f-8129-44d2-b471-ec7f46a98dbd.jpg?1783904115",
+   "small": "https://cards.scryfall.io/small/front/e/5/e570082f-8129-44d2-b471-ec7f46a98dbd.jpg?1783904115"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/tmt/39/donatellos-technique?utm_source=api"
  },
  "down, down to goblin-town": {
   "name": "Down, Down to Goblin-town",
@@ -7842,6 +7930,32 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/bro/209/evangel-of-synthesis?utm_source=api"
+ },
+ "everything pizza": {
+  "name": "Everything Pizza",
+  "wanted": "Everything Pizza",
+  "set": "tmt",
+  "set_name": "Teenage Mutant Ninja Turtles",
+  "collector_number": "173",
+  "released": "2026-03-06",
+  "rarity": "uncommon",
+  "mana_cost": "{2}",
+  "cmc": 2.0,
+  "type_line": "Artifact — Food",
+  "color_identity": [
+   "B",
+   "G",
+   "R",
+   "U",
+   "W"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/d/f/df2cdaa5-9ea0-4aa5-89d3-9edf40fa2a39.jpg?1783904068",
+   "large": "https://cards.scryfall.io/large/front/d/f/df2cdaa5-9ea0-4aa5-89d3-9edf40fa2a39.jpg?1783904068",
+   "small": "https://cards.scryfall.io/small/front/d/f/df2cdaa5-9ea0-4aa5-89d3-9edf40fa2a39.jpg?1783904068"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/tmt/173/everything-pizza?utm_source=api"
  },
  "exorcise": {
   "name": "Exorcise",
@@ -9973,6 +10087,29 @@
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/neo/185/generous-visitor?utm_source=api"
  },
+ "genghis frog": {
+  "name": "Genghis Frog",
+  "wanted": "Genghis Frog",
+  "set": "tmt",
+  "set_name": "Teenage Mutant Ninja Turtles",
+  "collector_number": "148",
+  "released": "2026-03-06",
+  "rarity": "uncommon",
+  "mana_cost": "{G}{U}",
+  "cmc": 2.0,
+  "type_line": "Legendary Creature — Frog Mutant Rogue",
+  "color_identity": [
+   "G",
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/7/d/7df26085-eedb-4bdd-a60a-aabfbe9c3157.jpg?1783904077",
+   "large": "https://cards.scryfall.io/large/front/7/d/7df26085-eedb-4bdd-a60a-aabfbe9c3157.jpg?1783904077",
+   "small": "https://cards.scryfall.io/small/front/7/d/7df26085-eedb-4bdd-a60a-aabfbe9c3157.jpg?1783904077"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/tmt/148/genghis-frog?utm_source=api"
+ },
  "gert and old lace, runaways": {
   "name": "Gert and Old Lace, Runaways",
   "wanted": "Gert and Old Lace, Runaways",
@@ -11550,6 +11687,28 @@
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/soi/20/gryffs-boon?utm_source=api"
  },
+ "guac & marshmallow pizza": {
+  "name": "Guac & Marshmallow Pizza",
+  "wanted": "Guac & Marshmallow Pizza",
+  "set": "tmt",
+  "set_name": "Teenage Mutant Ninja Turtles",
+  "collector_number": "116",
+  "released": "2026-03-06",
+  "rarity": "common",
+  "mana_cost": "{G}",
+  "cmc": 1.0,
+  "type_line": "Artifact — Food",
+  "color_identity": [
+   "G"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/a/5/a5405de0-16c9-4e5a-8ceb-00508e212f12.jpg?1783904087",
+   "large": "https://cards.scryfall.io/large/front/a/5/a5405de0-16c9-4e5a-8ceb-00508e212f12.jpg?1783904087",
+   "small": "https://cards.scryfall.io/small/front/a/5/a5405de0-16c9-4e5a-8ceb-00508e212f12.jpg?1783904087"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/tmt/116/guac-&-marshmallow-pizza?utm_source=api"
+ },
  "guarded heir": {
   "name": "Guarded Heir",
   "wanted": "Guarded Heir",
@@ -12238,6 +12397,26 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/eoe/190/hemosymbic-mite?utm_source=api"
+ },
+ "henchbots": {
+  "name": "Henchbots",
+  "wanted": "Henchbots",
+  "set": "tmt",
+  "set_name": "Teenage Mutant Ninja Turtles",
+  "collector_number": "174",
+  "released": "2026-03-06",
+  "rarity": "uncommon",
+  "mana_cost": "{4}",
+  "cmc": 4.0,
+  "type_line": "Artifact Creature — Robot",
+  "color_identity": [],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/d/7/d77aa46e-fa57-4427-b0a3-0a957dc994dc.jpg?1783904070",
+   "large": "https://cards.scryfall.io/large/front/d/7/d77aa46e-fa57-4427-b0a3-0a957dc994dc.jpg?1783904070",
+   "small": "https://cards.scryfall.io/small/front/d/7/d77aa46e-fa57-4427-b0a3-0a957dc994dc.jpg?1783904070"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/tmt/174/henchbots?utm_source=api"
  },
  "herbology instructor // malady invoker": {
   "name": "Herbology Instructor // Malady Invoker",
@@ -13107,6 +13286,29 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/eld/49/hypnotic-sprite-mesmeric-glare?utm_source=api"
+ },
+ "ice cream kitty": {
+  "name": "Ice Cream Kitty",
+  "wanted": "Ice Cream Kitty",
+  "set": "tmt",
+  "set_name": "Teenage Mutant Ninja Turtles",
+  "collector_number": "150",
+  "released": "2026-03-06",
+  "rarity": "common",
+  "mana_cost": "{1}{B/G}",
+  "cmc": 2.0,
+  "type_line": "Artifact Creature — Food Cat Mutant",
+  "color_identity": [
+   "B",
+   "G"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/6/6/66081fd3-2457-4602-96c4-3075ddfec1c2.jpg?1783904076",
+   "large": "https://cards.scryfall.io/large/front/6/6/66081fd3-2457-4602-96c4-3075ddfec1c2.jpg?1783904076",
+   "small": "https://cards.scryfall.io/small/front/6/6/66081fd3-2457-4602-96c4-3075ddfec1c2.jpg?1783904076"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/tmt/150/ice-cream-kitty?utm_source=api"
  },
  "ichor drinker": {
   "name": "Ichor Drinker",
@@ -14157,6 +14359,28 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/khm/178/jaspera-sentinel?utm_source=api"
+ },
+ "jennika's technique": {
+  "name": "Jennika's Technique",
+  "wanted": "Jennika's Technique",
+  "set": "tmt",
+  "set_name": "Teenage Mutant Ninja Turtles",
+  "collector_number": "93",
+  "released": "2026-03-06",
+  "rarity": "uncommon",
+  "mana_cost": "{2}{R}",
+  "cmc": 3.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "R"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/d/f/df559199-c8b9-455b-aa07-0a042348de96.jpg?1783904096",
+   "large": "https://cards.scryfall.io/large/front/d/f/df559199-c8b9-455b-aa07-0a042348de96.jpg?1783904096",
+   "small": "https://cards.scryfall.io/small/front/d/f/df559199-c8b9-455b-aa07-0a042348de96.jpg?1783904096"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/tmt/93/jennikas-technique?utm_source=api"
  },
  "jessica jones, private eye": {
   "name": "Jessica Jones, Private Eye",
@@ -15714,6 +15938,29 @@
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/m19/22/leonin-vanguard?utm_source=api"
  },
+ "lessons from life": {
+  "name": "Lessons from Life",
+  "wanted": "Lessons from Life",
+  "set": "tmt",
+  "set_name": "Teenage Mutant Ninja Turtles",
+  "collector_number": "155",
+  "released": "2026-03-06",
+  "rarity": "uncommon",
+  "mana_cost": "{2}{G}{U}",
+  "cmc": 4.0,
+  "type_line": "Sorcery",
+  "color_identity": [
+   "G",
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/0/f/0f886117-aff3-4db7-9cf5-7cbe94c8cd02.jpg?1783904074",
+   "large": "https://cards.scryfall.io/large/front/0/f/0f886117-aff3-4db7-9cf5-7cbe94c8cd02.jpg?1783904074",
+   "small": "https://cards.scryfall.io/small/front/0/f/0f886117-aff3-4db7-9cf5-7cbe94c8cd02.jpg?1783904074"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/tmt/155/lessons-from-life?utm_source=api"
+ },
  "lightning helix": {
   "name": "Lightning Helix",
   "wanted": "Lightning Helix",
@@ -15781,6 +16028,28 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/dsk/19/lionheart-glimmer?utm_source=api"
+ },
+ "lita, little orphan amphibian": {
+  "name": "Lita, Little Orphan Amphibian",
+  "wanted": "Lita, Little Orphan Amphibian",
+  "set": "tmt",
+  "set_name": "Teenage Mutant Ninja Turtles",
+  "collector_number": "19",
+  "released": "2026-03-06",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{W}",
+  "cmc": 2.0,
+  "type_line": "Legendary Creature — Mutant Ninja Turtle",
+  "color_identity": [
+   "W"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/9/f/9fbaabb5-e981-4cbf-888c-46449412711f.jpg?1783904123",
+   "large": "https://cards.scryfall.io/large/front/9/f/9fbaabb5-e981-4cbf-888c-46449412711f.jpg?1783904123",
+   "small": "https://cards.scryfall.io/small/front/9/f/9fbaabb5-e981-4cbf-888c-46449412711f.jpg?1783904123"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/tmt/19/lita-little-orphan-amphibian?utm_source=api"
  },
  "living conundrum": {
   "name": "Living Conundrum",
@@ -16972,6 +17241,28 @@
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/mh3/35/metastatic-evangel?utm_source=api"
  },
+ "michelangelo, mutant bff": {
+  "name": "Michelangelo, Mutant BFF",
+  "wanted": "Michelangelo, Mutant BFF",
+  "set": "tmt",
+  "set_name": "Teenage Mutant Ninja Turtles",
+  "collector_number": "120",
+  "released": "2026-03-06",
+  "rarity": "uncommon",
+  "mana_cost": "{2}{G}{G}",
+  "cmc": 4.0,
+  "type_line": "Legendary Creature — Mutant Ninja Turtle",
+  "color_identity": [
+   "G"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/0/2/02f7281f-b50c-4a1c-a2fc-3caeb6ab7d41.jpg?1783904087",
+   "large": "https://cards.scryfall.io/large/front/0/2/02f7281f-b50c-4a1c-a2fc-3caeb6ab7d41.jpg?1783904087",
+   "small": "https://cards.scryfall.io/small/front/0/2/02f7281f-b50c-4a1c-a2fc-3caeb6ab7d41.jpg?1783904087"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/tmt/120/michelangelo-mutant-bff?utm_source=api"
+ },
  "michiko's reign of truth // portrait of michiko": {
   "name": "Michiko's Reign of Truth // Portrait of Michiko",
   "wanted": "Michiko's Reign of Truth // Portrait of Michiko",
@@ -17708,6 +17999,28 @@
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/ulg/14/mother-of-runes?utm_source=api"
  },
+ "mouser foundry": {
+  "name": "Mouser Foundry",
+  "wanted": "Mouser Foundry",
+  "set": "tmt",
+  "set_name": "Teenage Mutant Ninja Turtles",
+  "collector_number": "96",
+  "released": "2026-03-06",
+  "rarity": "common",
+  "mana_cost": "{1}{R}",
+  "cmc": 2.0,
+  "type_line": "Artifact",
+  "color_identity": [
+   "R"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/8/a/8aae3bd6-a935-44a5-aa4d-a525b00cbf50.jpg?1783904095",
+   "large": "https://cards.scryfall.io/large/front/8/a/8aae3bd6-a935-44a5-aa4d-a525b00cbf50.jpg?1783904095",
+   "small": "https://cards.scryfall.io/small/front/8/a/8aae3bd6-a935-44a5-aa4d-a525b00cbf50.jpg?1783904095"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/tmt/96/mouser-foundry?utm_source=api"
+ },
  "mouth of the storm": {
   "name": "Mouth of the Storm",
   "wanted": "Mouth of the Storm",
@@ -17884,6 +18197,29 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/mh3/36/muster-the-departed?utm_source=api"
+ },
+ "mutant town": {
+  "name": "Mutant Town",
+  "wanted": "Mutant Town",
+  "set": "tmt",
+  "set_name": "Teenage Mutant Ninja Turtles",
+  "collector_number": "187",
+  "released": "2026-03-06",
+  "rarity": "common",
+  "mana_cost": "",
+  "cmc": 0.0,
+  "type_line": "Land",
+  "color_identity": [
+   "G",
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/c/6/c6eac43d-08b6-45a4-803b-10a321a241d7.jpg?1783904064",
+   "large": "https://cards.scryfall.io/large/front/c/6/c6eac43d-08b6-45a4-803b-10a321a241d7.jpg?1783904064",
+   "small": "https://cards.scryfall.io/small/front/c/6/c6eac43d-08b6-45a4-803b-10a321a241d7.jpg?1783904064"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/tmt/187/mutant-town?utm_source=api"
  },
  "mystical teachings": {
   "name": "Mystical Teachings",
@@ -18371,6 +18707,28 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/mom/29/norns-inquisitor?utm_source=api"
+ },
+ "novel nunchaku": {
+  "name": "Novel Nunchaku",
+  "wanted": "Novel Nunchaku",
+  "set": "tmt",
+  "set_name": "Teenage Mutant Ninja Turtles",
+  "collector_number": "127",
+  "released": "2026-03-06",
+  "rarity": "uncommon",
+  "mana_cost": "{2}{G}",
+  "cmc": 3.0,
+  "type_line": "Artifact — Equipment",
+  "color_identity": [
+   "G"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/f/3/f37ef012-c566-4d16-acf8-6079244907be.jpg?1783904084",
+   "large": "https://cards.scryfall.io/large/front/f/3/f37ef012-c566-4d16-acf8-6079244907be.jpg?1783904084",
+   "small": "https://cards.scryfall.io/small/front/f/3/f37ef012-c566-4d16-acf8-6079244907be.jpg?1783904084"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/tmt/127/novel-nunchaku?utm_source=api"
  },
  "novice inspector": {
   "name": "Novice Inspector",
@@ -18901,6 +19259,28 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/mkm/30/on-the-job?utm_source=api"
+ },
+ "ooze spill": {
+  "name": "Ooze Spill",
+  "wanted": "Ooze Spill",
+  "set": "tmt",
+  "set_name": "Teenage Mutant Ninja Turtles",
+  "collector_number": "48",
+  "released": "2026-03-06",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{U}{U}",
+  "cmc": 3.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/b/e/beef76b7-856e-48ab-bc73-e4f456c3a100.jpg?1783904112",
+   "large": "https://cards.scryfall.io/large/front/b/e/beef76b7-856e-48ab-bc73-e4f456c3a100.jpg?1783904112",
+   "small": "https://cards.scryfall.io/small/front/b/e/beef76b7-856e-48ab-bc73-e4f456c3a100.jpg?1783904112"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/tmt/48/ooze-spill?utm_source=api"
  },
  "optimistic scavenger": {
   "name": "Optimistic Scavenger",
@@ -19769,6 +20149,29 @@
    "small": "https://cards.scryfall.io/small/back/2/4/24d4f26e-7f96-4b38-867e-4fac819b2679.jpg?1783911228"
   },
   "scryfall_uri": "https://scryfall.com/card/mh3/246/pinnacle-monk-mystic-peak?utm_source=api"
+ },
+ "pizza face, gastromancer": {
+  "name": "Pizza Face, Gastromancer",
+  "wanted": "Pizza Face, Gastromancer",
+  "set": "tmt",
+  "set_name": "Teenage Mutant Ninja Turtles",
+  "collector_number": "163",
+  "released": "2026-03-06",
+  "rarity": "uncommon",
+  "mana_cost": "{3}{B}{G}",
+  "cmc": 5.0,
+  "type_line": "Legendary Artifact Creature — Food Mutant",
+  "color_identity": [
+   "B",
+   "G"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/b/0/b03cf0bb-3207-4e8e-bb3f-e3e4367aa86e.jpg?1783904071",
+   "large": "https://cards.scryfall.io/large/front/b/0/b03cf0bb-3207-4e8e-bb3f-e3e4367aa86e.jpg?1783904071",
+   "small": "https://cards.scryfall.io/small/front/b/0/b03cf0bb-3207-4e8e-bb3f-e3e4367aa86e.jpg?1783904071"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/tmt/163/pizza-face-gastromancer?utm_source=api"
  },
  "plagued rusalka": {
   "name": "Plagued Rusalka",
@@ -20968,6 +21371,28 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/m20/153/rapacious-dragon?utm_source=api"
+ },
+ "raphael, tough turtle": {
+  "name": "Raphael, Tough Turtle",
+  "wanted": "Raphael, Tough Turtle",
+  "set": "tmt",
+  "set_name": "Teenage Mutant Ninja Turtles",
+  "collector_number": "104",
+  "released": "2026-03-06",
+  "rarity": "common",
+  "mana_cost": "{1}{R}",
+  "cmc": 2.0,
+  "type_line": "Legendary Creature — Mutant Ninja Turtle",
+  "color_identity": [
+   "R"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/f/2/f24c90c8-ed04-4b4e-8b19-c7d07a90c6b8.jpg?1783904092",
+   "large": "https://cards.scryfall.io/large/front/f/2/f24c90c8-ed04-4b4e-8b19-c7d07a90c6b8.jpg?1783904092",
+   "small": "https://cards.scryfall.io/small/front/f/2/f24c90c8-ed04-4b4e-8b19-c7d07a90c6b8.jpg?1783904092"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/tmt/104/raphael-tough-turtle?utm_source=api"
  },
  "ratcatcher trainee // pest problem": {
   "name": "Ratcatcher Trainee // Pest Problem",
@@ -23820,6 +24245,28 @@
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/blb/70/shoreline-looter?utm_source=api"
  },
+ "shredder's technique": {
+  "name": "Shredder's Technique",
+  "wanted": "Shredder's Technique",
+  "set": "tmt",
+  "set_name": "Teenage Mutant Ninja Turtles",
+  "collector_number": "77",
+  "released": "2026-03-06",
+  "rarity": "uncommon",
+  "mana_cost": "{2}{B}",
+  "cmc": 3.0,
+  "type_line": "Sorcery",
+  "color_identity": [
+   "B"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/9/9/99a24349-7d11-421b-a161-c1edbb8f53b1.jpg?1783904103",
+   "large": "https://cards.scryfall.io/large/front/9/9/99a24349-7d11-421b-a161-c1edbb8f53b1.jpg?1783904103",
+   "small": "https://cards.scryfall.io/small/front/9/9/99a24349-7d11-421b-a161-c1edbb8f53b1.jpg?1783904103"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/tmt/77/shredders-technique?utm_source=api"
+ },
  "shrieking drake": {
   "name": "Shrieking Drake",
   "wanted": "Shrieking Drake",
@@ -24137,6 +24584,26 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/xln/79/siren-stormtamer?utm_source=api"
+ },
+ "skateboard": {
+  "name": "Skateboard",
+  "wanted": "Skateboard",
+  "set": "tmt",
+  "set_name": "Teenage Mutant Ninja Turtles",
+  "collector_number": "178",
+  "released": "2026-03-06",
+  "rarity": "uncommon",
+  "mana_cost": "{1}",
+  "cmc": 1.0,
+  "type_line": "Artifact — Equipment",
+  "color_identity": [],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/d/e/deadb6d8-3eea-4261-a07c-8536df89e85c.jpg?1783904067",
+   "large": "https://cards.scryfall.io/large/front/d/e/deadb6d8-3eea-4261-a07c-8536df89e85c.jpg?1783904067",
+   "small": "https://cards.scryfall.io/small/front/d/e/deadb6d8-3eea-4261-a07c-8536df89e85c.jpg?1783904067"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/tmt/178/skateboard?utm_source=api"
  },
  "skirk prospector": {
   "name": "Skirk Prospector",
@@ -24963,6 +25430,28 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/ori/76/sphinxs-tutelage?utm_source=api"
+ },
+ "spicy oatmeal pizza": {
+  "name": "Spicy Oatmeal Pizza",
+  "wanted": "Spicy Oatmeal Pizza",
+  "set": "tmt",
+  "set_name": "Teenage Mutant Ninja Turtles",
+  "collector_number": "109",
+  "released": "2026-03-06",
+  "rarity": "uncommon",
+  "mana_cost": "{2}{R}",
+  "cmc": 3.0,
+  "type_line": "Artifact — Food",
+  "color_identity": [
+   "R"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/c/4/c4aeb45b-13ed-43ad-a366-7be10dec6222.jpg?1783904090",
+   "large": "https://cards.scryfall.io/large/front/c/4/c4aeb45b-13ed-43ad-a366-7be10dec6222.jpg?1783904090",
+   "small": "https://cards.scryfall.io/small/front/c/4/c4aeb45b-13ed-43ad-a366-7be10dec6222.jpg?1783904090"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/tmt/109/spicy-oatmeal-pizza?utm_source=api"
  },
  "spider-man, to the rescue": {
   "name": "Spider-Man, To the Rescue",
@@ -26562,6 +27051,29 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/snc/227/tainted-indulgence?utm_source=api"
+ },
+ "tainted treats": {
+  "name": "Tainted Treats",
+  "wanted": "Tainted Treats",
+  "set": "tmt",
+  "set_name": "Teenage Mutant Ninja Turtles",
+  "collector_number": "170",
+  "released": "2026-03-06",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{B}{G}",
+  "cmc": 3.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "B",
+   "G"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/f/a/fa684608-ecd3-43e2-99a1-71318f133e29.jpg?1783904069",
+   "large": "https://cards.scryfall.io/large/front/f/a/fa684608-ecd3-43e2-99a1-71318f133e29.jpg?1783904069",
+   "small": "https://cards.scryfall.io/small/front/f/a/fa684608-ecd3-43e2-99a1-71318f133e29.jpg?1783904069"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/tmt/170/tainted-treats?utm_source=api"
  },
  "take up the shield": {
   "name": "Take Up the Shield",
@@ -30377,6 +30889,28 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/dmu/39/wingmantle-chaplain?utm_source=api"
+ },
+ "wingnut, bat on the belfry": {
+  "name": "Wingnut, Bat on the Belfry",
+  "wanted": "Wingnut, Bat on the Belfry",
+  "set": "tmt",
+  "set_name": "Teenage Mutant Ninja Turtles",
+  "collector_number": "110",
+  "released": "2026-03-06",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{R}",
+  "cmc": 2.0,
+  "type_line": "Legendary Creature — Bat Mutant",
+  "color_identity": [
+   "R"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/4/0/40b9b1d0-b7d1-473e-b6a9-a29d527c2f35.jpg?1783904090",
+   "large": "https://cards.scryfall.io/large/front/4/0/40b9b1d0-b7d1-473e-b6a9-a29d527c2f35.jpg?1783904090",
+   "small": "https://cards.scryfall.io/small/front/4/0/40b9b1d0-b7d1-473e-b6a9-a29d527c2f35.jpg?1783904090"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/tmt/110/wingnut-bat-on-the-belfry?utm_source=api"
  },
  "winter, tormented loner": {
   "name": "Winter, Tormented Loner",

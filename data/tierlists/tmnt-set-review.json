@@ -1,0 +1,368 @@
+{
+  "title": "Teenage Mutant Ninja Turtles Set Review",
+  "subtitle": "Jank Tank Tier Lists",
+  "exported": "2026-03-03T00:00:00.000Z",
+  "count": 36,
+  "cards": [
+    {
+      "name": "Leonardo, Leader in Blue",
+      "collector_number": "16",
+      "rarity": "uncommon",
+      "order": 0,
+      "tier": "B",
+      "mod": 0,
+      "grade": "B",
+      "rank": 8
+    },
+    {
+      "name": "Lita, Little Orphan Amphibian",
+      "collector_number": "19",
+      "rarity": "uncommon",
+      "order": 1,
+      "tier": "A",
+      "mod": 1,
+      "grade": "A+",
+      "rank": 1
+    },
+    {
+      "name": "Leonardo, Big Brother",
+      "collector_number": "14",
+      "rarity": "common",
+      "order": 2,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 15
+    },
+    {
+      "name": "Koya, Death from Above",
+      "collector_number": "11",
+      "rarity": "uncommon",
+      "order": 3,
+      "tier": "A",
+      "mod": 1,
+      "grade": "A+",
+      "rank": 2
+    },
+    {
+      "name": "Mighty Mutanimals",
+      "collector_number": "21",
+      "rarity": "uncommon",
+      "order": 4,
+      "tier": "A",
+      "mod": 0,
+      "grade": "A",
+      "rank": 3
+    },
+    {
+      "name": "The Last Ronin's Technique",
+      "collector_number": "12",
+      "rarity": "uncommon",
+      "order": 5,
+      "tier": "S",
+      "mod": 0,
+      "grade": "S",
+      "rank": 0
+    },
+    {
+      "name": "Dimensional Exile",
+      "collector_number": "4",
+      "rarity": "uncommon",
+      "order": 6,
+      "tier": "B",
+      "mod": 1,
+      "grade": "B+",
+      "rank": 7
+    },
+    {
+      "name": "Fugitive Droid",
+      "collector_number": "40",
+      "rarity": "uncommon",
+      "order": 7,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 20
+    },
+    {
+      "name": "Stockman, Mad Fly-entist",
+      "collector_number": "54",
+      "rarity": "common",
+      "order": 8,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 33
+    },
+    {
+      "name": "Donatello's Technique",
+      "collector_number": "39",
+      "rarity": "uncommon",
+      "order": 9,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 16
+    },
+    {
+      "name": "Ooze Spill",
+      "collector_number": "48",
+      "rarity": "uncommon",
+      "order": 10,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 23
+    },
+    {
+      "name": "Shredder's Technique",
+      "collector_number": "77",
+      "rarity": "uncommon",
+      "order": 11,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 17
+    },
+    {
+      "name": "Anchovy & Banana Pizza",
+      "collector_number": "57",
+      "rarity": "common",
+      "order": 12,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 21
+    },
+    {
+      "name": "Raphael, Tough Turtle",
+      "collector_number": "104",
+      "rarity": "common",
+      "order": 13,
+      "tier": "B",
+      "mod": 1,
+      "grade": "B+",
+      "rank": 6
+    },
+    {
+      "name": "Wingnut, Bat on the Belfry",
+      "collector_number": "110",
+      "rarity": "uncommon",
+      "order": 14,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 19
+    },
+    {
+      "name": "Spicy Oatmeal Pizza",
+      "collector_number": "109",
+      "rarity": "uncommon",
+      "order": 15,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 26
+    },
+    {
+      "name": "Jennika's Technique",
+      "collector_number": "93",
+      "rarity": "uncommon",
+      "order": 16,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 31
+    },
+    {
+      "name": "Mouser Foundry",
+      "collector_number": "96",
+      "rarity": "common",
+      "order": 17,
+      "tier": "A",
+      "mod": -1,
+      "grade": "A−",
+      "rank": 4
+    },
+    {
+      "name": "Courier of Comestibles",
+      "collector_number": "112",
+      "rarity": "uncommon",
+      "order": 18,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 18
+    },
+    {
+      "name": "Michelangelo, Mutant BFF",
+      "collector_number": "120",
+      "rarity": "uncommon",
+      "order": 19,
+      "tier": "B",
+      "mod": 0,
+      "grade": "B",
+      "rank": 10
+    },
+    {
+      "name": "Guac & Marshmallow Pizza",
+      "collector_number": "116",
+      "rarity": "common",
+      "order": 20,
+      "tier": "A",
+      "mod": -1,
+      "grade": "A−",
+      "rank": 5
+    },
+    {
+      "name": "Novel Nunchaku",
+      "collector_number": "127",
+      "rarity": "uncommon",
+      "order": 21,
+      "tier": "B",
+      "mod": -1,
+      "grade": "B−",
+      "rank": 11
+    },
+    {
+      "name": "Mechanized Ninja Cavalry",
+      "collector_number": "156",
+      "rarity": "common",
+      "order": 22,
+      "tier": "B",
+      "mod": -1,
+      "grade": "B−",
+      "rank": 12
+    },
+    {
+      "name": "Karai, Future of the Foot",
+      "collector_number": "151",
+      "rarity": "uncommon",
+      "order": 23,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 30
+    },
+    {
+      "name": "Genghis Frog",
+      "collector_number": "148",
+      "rarity": "uncommon",
+      "order": 24,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 29
+    },
+    {
+      "name": "The Neutrinos",
+      "collector_number": "160",
+      "rarity": "uncommon",
+      "order": 25,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 28
+    },
+    {
+      "name": "Pizza Face, Gastromancer",
+      "collector_number": "163",
+      "rarity": "uncommon",
+      "order": 26,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 35
+    },
+    {
+      "name": "Ice Cream Kitty",
+      "collector_number": "150",
+      "rarity": "common",
+      "order": 27,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 27
+    },
+    {
+      "name": "Metalhead",
+      "collector_number": "44",
+      "rarity": "uncommon",
+      "order": 28,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 14
+    },
+    {
+      "name": "Henchbots",
+      "collector_number": "174",
+      "rarity": "uncommon",
+      "order": 29,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 32
+    },
+    {
+      "name": "Go Ninja Go",
+      "collector_number": "149",
+      "rarity": "uncommon",
+      "order": 30,
+      "tier": "B",
+      "mod": 0,
+      "grade": "B",
+      "rank": 9
+    },
+    {
+      "name": "Lessons from Life",
+      "collector_number": "155",
+      "rarity": "uncommon",
+      "order": 31,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 22
+    },
+    {
+      "name": "Tainted Treats",
+      "collector_number": "170",
+      "rarity": "uncommon",
+      "order": 32,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 13
+    },
+    {
+      "name": "Skateboard",
+      "collector_number": "178",
+      "rarity": "uncommon",
+      "order": 33,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 24
+    },
+    {
+      "name": "Everything Pizza",
+      "collector_number": "173",
+      "rarity": "uncommon",
+      "order": 34,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 25
+    },
+    {
+      "name": "Mutant Town",
+      "collector_number": "187",
+      "rarity": "common",
+      "order": 35,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 34
+    }
+  ]
+}
