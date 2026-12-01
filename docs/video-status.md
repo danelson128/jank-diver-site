@@ -3,7 +3,7 @@
 Every Peasant tier list and set review video, oldest first, with what we have for it.
 `tools/video_status.py` makes this file from the repository. Do not edit it by hand.
 
-**48 videos. 27 on the site. 17 need the final tier list image. 1 needs a transcript.**
+**48 videos. 28 on the site. 16 need the final tier list image. 1 needs a transcript.**
 
 - **Tier list data:** *Export* is the file from the tier list tool. *From image* means the grades were rebuilt from the final tier list image.
 - **Final image:** a screenshot of the finished tier list, kept in `docs/tierlist-images/`.
@@ -25,7 +25,7 @@ Every Peasant tier list and set review video, oldest first, with what we have fo
 | 2026-02 ~ | [On To Greener Pastures · Peasant Cube Green 2-Drop Creatures Tier List](https://youtu.be/Tu_YbmPov3k) | From image | [green-2-drops.webp](tierlist-images/green-2-drops.webp) | [green-2-drops.txt](../transcripts/green-2-drops.txt) | [page](https://jankdivergaming.com/tierlists/green-2-drops/) |  |
 | 2026-03 ~ | [TMN-Tier List: Ninja Turtles PEASANT Cube Review · The Jank Tank Ep. 62](https://youtu.be/erP-Kph-Vx4) | — | — | [tmnt-set-review.txt](../transcripts/tmnt-set-review.txt) | — | Needs the final tier list image. |
 | 2026-03 ~ | [Sifting Through Trash In Search Of Treasure · Peasant Cube Colorless Tier List](https://youtu.be/eTOQSOLd2DM) | — | — | [colorless.txt](../transcripts/colorless.txt) | — | Needs the final tier list image. |
-| 2026-03 ~ | [Welcome to Token Town · Peasant White 3-Drop Creatures Tier List](https://youtu.be/MdQv5uLU1YE) | — | — | [white-3-drops.txt](../transcripts/white-3-drops.txt) | — | Needs the final tier list image. |
+| 2026-03 ~ | [Welcome to Token Town · Peasant White 3-Drop Creatures Tier List](https://youtu.be/MdQv5uLU1YE) | From image | [white-3-drops.webp](tierlist-images/white-3-drops.webp) | [white-3-drops.txt](../transcripts/white-3-drops.txt) | [page](https://jankdivergaming.com/tierlists/white-3-drops/) |  |
 | 2026-04 ~ | [Who's the Dreadmawest Dreadmaw of them All? · Peasant Dreadmaw Tier-List](https://youtu.be/BqVkrNvyd94) | — | — | — | — | Needs the final tier list image. Needs the transcript. |
 | 2026-04 ~ | [Gruul War Crimes · Peasant RG Cube Tier List](https://youtu.be/TAOkvxklXVQ) | — | — | [gruul-guild-cards.txt](../transcripts/gruul-guild-cards.txt) | — | Needs the final tier list image. |
 | 2026-04 ~ | [The Bouncy House of Doom · Peasant Blue 3-Drop Creatures Tier List](https://youtu.be/Qbu_bl4L2DA) | — | — | [blue-3-drops.txt](../transcripts/blue-3-drops.txt) | — | Needs the final tier list image. |

@@ -140,5 +140,11 @@
     "youtube": "https://www.youtube.com/watch?v=Tu_YbmPov3k",
     "source": "image",
     "timestamps": true
+  },
+  {
+    "file": "white-3-drops.json",
+    "youtube": "https://www.youtube.com/watch?v=MdQv5uLU1YE",
+    "source": "image",
+    "timestamps": true
   }
 ]

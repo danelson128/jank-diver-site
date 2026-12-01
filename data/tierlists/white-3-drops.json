@@ -1,0 +1,488 @@
+{
+  "title": "White 3-Drop Creatures",
+  "subtitle": "Jank Tank Tier Lists",
+  "exported": "2026-03-12T00:00:00.000Z",
+  "count": 48,
+  "cards": [
+    {
+      "name": "Flickerwisp",
+      "collector_number": "6",
+      "rarity": "uncommon",
+      "order": 0,
+      "tier": "S",
+      "mod": 0,
+      "grade": "S",
+      "rank": 0
+    },
+    {
+      "name": "Koya, Death from Above",
+      "collector_number": "11",
+      "rarity": "uncommon",
+      "order": 1,
+      "tier": "A",
+      "mod": 0,
+      "grade": "A",
+      "rank": 3
+    },
+    {
+      "name": "Vizier of Deferment",
+      "collector_number": "37",
+      "rarity": "uncommon",
+      "order": 2,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 43
+    },
+    {
+      "name": "Emancipation Angel",
+      "collector_number": "55",
+      "rarity": "uncommon",
+      "order": 3,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 18
+    },
+    {
+      "name": "Stockpiling Celebrant",
+      "collector_number": "32",
+      "rarity": "common",
+      "order": 4,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 12
+    },
+    {
+      "name": "Leonardo, Big Brother",
+      "collector_number": "14",
+      "rarity": "common",
+      "order": 5,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 28
+    },
+    {
+      "name": "Spider-Man, Web-Slinger",
+      "collector_number": "16",
+      "rarity": "common",
+      "order": 6,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 42
+    },
+    {
+      "name": "Annex Sentry",
+      "collector_number": "2",
+      "rarity": "uncommon",
+      "order": 7,
+      "tier": "A",
+      "mod": 1,
+      "grade": "A+",
+      "rank": 2
+    },
+    {
+      "name": "Fiend Hunter",
+      "collector_number": "15",
+      "rarity": "uncommon",
+      "order": 8,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 17
+    },
+    {
+      "name": "Vesperlark",
+      "collector_number": "35",
+      "rarity": "uncommon",
+      "order": 9,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 22
+    },
+    {
+      "name": "Tethmos High Priest",
+      "collector_number": "29",
+      "rarity": "uncommon",
+      "order": 10,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 39
+    },
+    {
+      "name": "Mentor of the Meek",
+      "collector_number": "34",
+      "rarity": "uncommon",
+      "order": 11,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 47
+    },
+    {
+      "name": "Inspiring Overseer",
+      "collector_number": "18",
+      "rarity": "common",
+      "order": 12,
+      "tier": "B",
+      "mod": 1,
+      "grade": "B+",
+      "rank": 6
+    },
+    {
+      "name": "Gavony Dawnguard",
+      "collector_number": "20",
+      "rarity": "uncommon",
+      "order": 13,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 16
+    },
+    {
+      "name": "Combat Thresher",
+      "collector_number": "35",
+      "rarity": "uncommon",
+      "order": 14,
+      "tier": "B",
+      "mod": 1,
+      "grade": "B+",
+      "rank": 5
+    },
+    {
+      "name": "Resistance Squad",
+      "collector_number": "32",
+      "rarity": "uncommon",
+      "order": 15,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 25
+    },
+    {
+      "name": "Heliod's Pilgrim",
+      "collector_number": "20",
+      "rarity": "common",
+      "order": 16,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 38
+    },
+    {
+      "name": "Airlift Chaplain",
+      "collector_number": "2",
+      "rarity": "common",
+      "order": 17,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 26
+    },
+    {
+      "name": "Militia Bugler",
+      "collector_number": "29",
+      "rarity": "uncommon",
+      "order": 18,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 11
+    },
+    {
+      "name": "Tinker's Tote",
+      "collector_number": "40",
+      "rarity": "common",
+      "order": 19,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 20
+    },
+    {
+      "name": "Clachan Festival",
+      "collector_number": "10",
+      "rarity": "uncommon",
+      "order": 20,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 34
+    },
+    {
+      "name": "Omen of the Sun",
+      "collector_number": "30",
+      "rarity": "common",
+      "order": 21,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 37
+    },
+    {
+      "name": "Intrepid Rabbit",
+      "collector_number": "17",
+      "rarity": "common",
+      "order": 22,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 21
+    },
+    {
+      "name": "Cat Collector",
+      "collector_number": "4",
+      "rarity": "uncommon",
+      "order": 23,
+      "tier": "B",
+      "mod": 0,
+      "grade": "B",
+      "rank": 7
+    },
+    {
+      "name": "Mage's Attendant",
+      "collector_number": "21",
+      "rarity": "uncommon",
+      "order": 24,
+      "tier": "B",
+      "mod": 0,
+      "grade": "B",
+      "rank": 8
+    },
+    {
+      "name": "Ministrant of Obligation",
+      "collector_number": "16",
+      "rarity": "uncommon",
+      "order": 25,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 36
+    },
+    {
+      "name": "Hop to It",
+      "collector_number": "16",
+      "rarity": "uncommon",
+      "order": 26,
+      "tier": "A",
+      "mod": 1,
+      "grade": "A+",
+      "rank": 1
+    },
+    {
+      "name": "Dalkovan Packbeasts",
+      "collector_number": "7",
+      "rarity": "uncommon",
+      "order": 27,
+      "tier": "B",
+      "mod": -1,
+      "grade": "B−",
+      "rank": 9
+    },
+    {
+      "name": "Rosie Cotton of South Lane",
+      "collector_number": "27",
+      "rarity": "uncommon",
+      "order": 28,
+      "tier": "A",
+      "mod": -1,
+      "grade": "A−",
+      "rank": 4
+    },
+    {
+      "name": "Abzan Falconer",
+      "collector_number": "2",
+      "rarity": "uncommon",
+      "order": 29,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 15
+    },
+    {
+      "name": "Envoy of the Ancestors",
+      "collector_number": "23",
+      "rarity": "uncommon",
+      "order": 30,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 13
+    },
+    {
+      "name": "Inspiring Paladin",
+      "collector_number": "18",
+      "rarity": "common",
+      "order": 31,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 35
+    },
+    {
+      "name": "Proud Pack-Rhino",
+      "collector_number": "41",
+      "rarity": "uncommon",
+      "order": 32,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 14
+    },
+    {
+      "name": "Glorifier of Suffering",
+      "collector_number": "15",
+      "rarity": "common",
+      "order": 33,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 24
+    },
+    {
+      "name": "Rayblade Trooper",
+      "collector_number": "30",
+      "rarity": "uncommon",
+      "order": 34,
+      "tier": "B",
+      "mod": -1,
+      "grade": "B−",
+      "rank": 10
+    },
+    {
+      "name": "Splendor Mare",
+      "collector_number": "32",
+      "rarity": "uncommon",
+      "order": 35,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 46
+    },
+    {
+      "name": "Dazzling Angel",
+      "collector_number": "9",
+      "rarity": "common",
+      "order": 36,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 45
+    },
+    {
+      "name": "Sunscourge Champion",
+      "collector_number": "26",
+      "rarity": "uncommon",
+      "order": 37,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 23
+    },
+    {
+      "name": "Shrike Force",
+      "collector_number": "31",
+      "rarity": "uncommon",
+      "order": 38,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 27
+    },
+    {
+      "name": "Aerial Responder",
+      "collector_number": "2",
+      "rarity": "uncommon",
+      "order": 39,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 31
+    },
+    {
+      "name": "Danitha Capashen, Paragon",
+      "collector_number": "59",
+      "rarity": "uncommon",
+      "order": 40,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 30
+    },
+    {
+      "name": "Éowyn, Lady of Rohan",
+      "collector_number": "10",
+      "rarity": "uncommon",
+      "order": 41,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 19
+    },
+    {
+      "name": "Paladin's Arms",
+      "collector_number": "28",
+      "rarity": "common",
+      "order": 42,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 29
+    },
+    {
+      "name": "Starry-Eyed Skyrider",
+      "collector_number": "25",
+      "rarity": "uncommon",
+      "order": 43,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 40
+    },
+    {
+      "name": "Summon: Choco/Mog",
+      "collector_number": "35",
+      "rarity": "common",
+      "order": 44,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 41
+    },
+    {
+      "name": "Ardenvale Tactician // Dizzying Swoop",
+      "collector_number": "273",
+      "rarity": "common",
+      "order": 45,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 33
+    },
+    {
+      "name": "Territorial Hammerskull",
+      "collector_number": "41",
+      "rarity": "common",
+      "order": 46,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 32
+    },
+    {
+      "name": "Stormwild Capridor",
+      "collector_number": "34",
+      "rarity": "uncommon",
+      "order": 47,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 44
+    }
+  ]
+}
