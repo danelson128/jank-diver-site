@@ -1,0 +1,308 @@
+{
+  "title": "Gruul Guild Cards",
+  "subtitle": "Jank Tank Tier Lists",
+  "exported": "2026-04-13T00:00:00.000Z",
+  "count": 30,
+  "cards": [
+    {
+      "name": "Writhing Chrysalis",
+      "collector_number": "208",
+      "rarity": "common",
+      "order": 0,
+      "tier": "S",
+      "mod": 0,
+      "grade": "S",
+      "rank": 0
+    },
+    {
+      "name": "Titans' Vanguard",
+      "collector_number": "206",
+      "rarity": "uncommon",
+      "order": 1,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 18
+    },
+    {
+      "name": "Noggle Robber",
+      "collector_number": "237",
+      "rarity": "uncommon",
+      "order": 2,
+      "tier": "A",
+      "mod": 0,
+      "grade": "A",
+      "rank": 3
+    },
+    {
+      "name": "Rocketeer Boostbuggy",
+      "collector_number": "220",
+      "rarity": "uncommon",
+      "order": 3,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 16
+    },
+    {
+      "name": "Arni Slays the Troll",
+      "collector_number": "201",
+      "rarity": "uncommon",
+      "order": 4,
+      "tier": "A",
+      "mod": -1,
+      "grade": "A−",
+      "rank": 4
+    },
+    {
+      "name": "Domri's Ambush",
+      "collector_number": "192",
+      "rarity": "uncommon",
+      "order": 5,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 20
+    },
+    {
+      "name": "Wildfire Wickerfolk",
+      "collector_number": "239",
+      "rarity": "uncommon",
+      "order": 6,
+      "tier": "B",
+      "mod": 1,
+      "grade": "B+",
+      "rank": 8
+    },
+    {
+      "name": "Manamorphose",
+      "collector_number": "211",
+      "rarity": "common",
+      "order": 7,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 25
+    },
+    {
+      "name": "Destructive Revelry",
+      "collector_number": "66",
+      "rarity": "uncommon",
+      "order": 8,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 29
+    },
+    {
+      "name": "Tannuk, Memorial Ensign",
+      "collector_number": "233",
+      "rarity": "uncommon",
+      "order": 9,
+      "tier": "B",
+      "mod": 1,
+      "grade": "B+",
+      "rank": 6
+    },
+    {
+      "name": "Gladiolus Amicitia",
+      "collector_number": "224",
+      "rarity": "uncommon",
+      "order": 10,
+      "tier": "B",
+      "mod": 1,
+      "grade": "B+",
+      "rank": 7
+    },
+    {
+      "name": "Brushfire Elemental",
+      "collector_number": "221",
+      "rarity": "uncommon",
+      "order": 11,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 26
+    },
+    {
+      "name": "Sprouting Goblin",
+      "collector_number": "145",
+      "rarity": "uncommon",
+      "order": 12,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 22
+    },
+    {
+      "name": "Beastie Beatdown",
+      "collector_number": "210",
+      "rarity": "uncommon",
+      "order": 13,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 21
+    },
+    {
+      "name": "Grumgully, the Generous",
+      "collector_number": "192",
+      "rarity": "uncommon",
+      "order": 14,
+      "tier": "B",
+      "mod": -1,
+      "grade": "B−",
+      "rank": 11
+    },
+    {
+      "name": "Yavimaya Iconoclast",
+      "collector_number": "190",
+      "rarity": "uncommon",
+      "order": 15,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 15
+    },
+    {
+      "name": "Bloodbraid Elf",
+      "collector_number": "197",
+      "rarity": "uncommon",
+      "order": 16,
+      "tier": "A",
+      "mod": 1,
+      "grade": "A+",
+      "rank": 2
+    },
+    {
+      "name": "Rhythm of the Wild",
+      "collector_number": "287",
+      "rarity": "uncommon",
+      "order": 17,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 24
+    },
+    {
+      "name": "Raging Swordtooth",
+      "collector_number": "226",
+      "rarity": "uncommon",
+      "order": 18,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 17
+    },
+    {
+      "name": "Kraven, Proud Predator",
+      "collector_number": "132",
+      "rarity": "uncommon",
+      "order": 19,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 23
+    },
+    {
+      "name": "Khenra Charioteer",
+      "collector_number": "201",
+      "rarity": "uncommon",
+      "order": 20,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 28
+    },
+    {
+      "name": "Ghor-Clan Rampager",
+      "collector_number": "167",
+      "rarity": "uncommon",
+      "order": 21,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 19
+    },
+    {
+      "name": "Cactusfolk Sureshot",
+      "collector_number": "199",
+      "rarity": "uncommon",
+      "order": 22,
+      "tier": "B",
+      "mod": -1,
+      "grade": "B−",
+      "rank": 12
+    },
+    {
+      "name": "Picnic Ruiner // Stolen Goodies",
+      "collector_number": "232",
+      "rarity": "uncommon",
+      "order": 23,
+      "tier": "B",
+      "mod": 0,
+      "grade": "B",
+      "rank": 9
+    },
+    {
+      "name": "Ruby, Daring Tracker",
+      "collector_number": "212",
+      "rarity": "uncommon",
+      "order": 24,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 14
+    },
+    {
+      "name": "Spider Manifestation",
+      "collector_number": "148",
+      "rarity": "common",
+      "order": 25,
+      "tier": "A",
+      "mod": -1,
+      "grade": "A−",
+      "rank": 5
+    },
+    {
+      "name": "Wandertale Mentor",
+      "collector_number": "240",
+      "rarity": "uncommon",
+      "order": 26,
+      "tier": "B",
+      "mod": -1,
+      "grade": "B−",
+      "rank": 13
+    },
+    {
+      "name": "Goblin Anarchomancer",
+      "collector_number": "421",
+      "rarity": "common",
+      "order": 27,
+      "tier": "S",
+      "mod": 0,
+      "grade": "S",
+      "rank": 1
+    },
+    {
+      "name": "Burning-Tree Emissary",
+      "collector_number": "216",
+      "rarity": "uncommon",
+      "order": 28,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 27
+    },
+    {
+      "name": "Arbalest Engineers",
+      "collector_number": "206",
+      "rarity": "uncommon",
+      "order": 29,
+      "tier": "B",
+      "mod": 0,
+      "grade": "B",
+      "rank": 10
+    }
+  ]
+}

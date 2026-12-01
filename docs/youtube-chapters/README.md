@@ -33,6 +33,10 @@ Each `.txt` file in this folder is a list of chapters for one video: one line pe
 | [On To Greener Pastures (Green 2-Drop Creatures)](https://youtu.be/Tu_YbmPov3k) | `green-2-drops.txt` |
 | [Welcome to Token Town (White 3-Drop Creatures)](https://youtu.be/MdQv5uLU1YE) | `white-3-drops.txt` |
 | [TMN-Tier List: Ninja Turtles Review (Jank Tank Ep. 62)](https://youtu.be/erP-Kph-Vx4) | `tmnt-set-review.txt` |
+| [Sifting Through Trash In Search Of Treasure (Colorless)](https://youtu.be/eTOQSOLd2DM) | `colorless.txt` |
+| [Gruul War Crimes (Gruul)](https://youtu.be/TAOkvxklXVQ) | `gruul-guild-cards.txt` |
+| [The Bouncy House of Doom (Blue 3-Drop Creatures)](https://youtu.be/Qbu_bl4L2DA) | `blue-3-drops.txt` |
+| [Which Secrets of Strixhaven Cards Make The Grade? (Jank Tank Ep. 66)](https://youtu.be/Ch0Ny_IeTIw) | `secrets-of-strixhaven-set-review.txt` |
 
 **Some videos already have chapters on YouTube** (for example Reality Fracture, The Hobbit and Orzhov). They seem to be YouTube's automatic chapters: the card names are spelled loosely, and in long videos the times drift several minutes away from where each card is actually introduced. The files here replace them with exact times.
 

@@ -1,0 +1,508 @@
+{
+  "title": "Blue 3-Drop Creatures",
+  "subtitle": "Jank Tank Tier Lists",
+  "exported": "2026-04-16T00:00:00.000Z",
+  "count": 50,
+  "cards": [
+    {
+      "name": "Invasion Submersible",
+      "collector_number": "57",
+      "rarity": "uncommon",
+      "order": 0,
+      "tier": "S",
+      "mod": 0,
+      "grade": "S",
+      "rank": 0
+    },
+    {
+      "name": "Unnerving Grasp",
+      "collector_number": "80",
+      "rarity": "uncommon",
+      "order": 1,
+      "tier": "B",
+      "mod": 1,
+      "grade": "B+",
+      "rank": 5
+    },
+    {
+      "name": "Spider-Byte, Web Warden",
+      "collector_number": "44",
+      "rarity": "uncommon",
+      "order": 2,
+      "tier": "B",
+      "mod": 1,
+      "grade": "B+",
+      "rank": 7
+    },
+    {
+      "name": "Rimekin Recluse",
+      "collector_number": "66",
+      "rarity": "uncommon",
+      "order": 3,
+      "tier": "A",
+      "mod": 1,
+      "grade": "A+",
+      "rank": 2
+    },
+    {
+      "name": "Codecracker Hound",
+      "collector_number": "50",
+      "rarity": "uncommon",
+      "order": 4,
+      "tier": "A",
+      "mod": 0,
+      "grade": "A",
+      "rank": 3
+    },
+    {
+      "name": "Cloudkin Seer",
+      "collector_number": "54",
+      "rarity": "common",
+      "order": 5,
+      "tier": "B",
+      "mod": 0,
+      "grade": "B",
+      "rank": 8
+    },
+    {
+      "name": "Serum Visionary",
+      "collector_number": "69",
+      "rarity": "common",
+      "order": 6,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 17
+    },
+    {
+      "name": "Sea Gate Oracle",
+      "collector_number": "85",
+      "rarity": "common",
+      "order": 7,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 44
+    },
+    {
+      "name": "Overwhelmed Archivist // Archive Haunt",
+      "collector_number": "68",
+      "rarity": "uncommon",
+      "order": 8,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 18
+    },
+    {
+      "name": "Trinket Mage",
+      "collector_number": "48",
+      "rarity": "uncommon",
+      "order": 9,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 19
+    },
+    {
+      "name": "Transit Mage",
+      "collector_number": "70",
+      "rarity": "uncommon",
+      "order": 10,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 45
+    },
+    {
+      "name": "Trophy Mage",
+      "collector_number": "48",
+      "rarity": "uncommon",
+      "order": 11,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 46
+    },
+    {
+      "name": "Animating Faerie // Bring to Life",
+      "collector_number": "38",
+      "rarity": "uncommon",
+      "order": 12,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 20
+    },
+    {
+      "name": "Kenku Artificer",
+      "collector_number": "80",
+      "rarity": "common",
+      "order": 13,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 21
+    },
+    {
+      "name": "Skilled Animator",
+      "collector_number": "73",
+      "rarity": "uncommon",
+      "order": 14,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 47
+    },
+    {
+      "name": "Unctus's Retrofitter",
+      "collector_number": "76",
+      "rarity": "uncommon",
+      "order": 15,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 48
+    },
+    {
+      "name": "Cursed Windbreaker",
+      "collector_number": "47",
+      "rarity": "uncommon",
+      "order": 16,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 41
+    },
+    {
+      "name": "Chrome Prowler",
+      "collector_number": "45",
+      "rarity": "common",
+      "order": 17,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 42
+    },
+    {
+      "name": "Prosperous Thief",
+      "collector_number": "73",
+      "rarity": "uncommon",
+      "order": 18,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 22
+    },
+    {
+      "name": "Waterwind Scout",
+      "collector_number": "84",
+      "rarity": "common",
+      "order": 19,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 38
+    },
+    {
+      "name": "Sailor of Means",
+      "collector_number": "73",
+      "rarity": "common",
+      "order": 20,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 40
+    },
+    {
+      "name": "Alirios, Enraptured",
+      "collector_number": "42",
+      "rarity": "uncommon",
+      "order": 21,
+      "tier": "A",
+      "mod": -1,
+      "grade": "A−",
+      "rank": 4
+    },
+    {
+      "name": "Aven Eternal",
+      "collector_number": "42",
+      "rarity": "common",
+      "order": 22,
+      "tier": "B",
+      "mod": -1,
+      "grade": "B−",
+      "rank": 14
+    },
+    {
+      "name": "Preening Champion",
+      "collector_number": "73",
+      "rarity": "common",
+      "order": 23,
+      "tier": "B",
+      "mod": -1,
+      "grade": "B−",
+      "rank": 13
+    },
+    {
+      "name": "Wingblade Disciple",
+      "collector_number": "65",
+      "rarity": "uncommon",
+      "order": 24,
+      "tier": "B",
+      "mod": 0,
+      "grade": "B",
+      "rank": 10
+    },
+    {
+      "name": "Xerex Strobe-Knight",
+      "collector_number": "85",
+      "rarity": "uncommon",
+      "order": 25,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 23
+    },
+    {
+      "name": "Faebloom Trick",
+      "collector_number": "38",
+      "rarity": "uncommon",
+      "order": 26,
+      "tier": "B",
+      "mod": 0,
+      "grade": "B",
+      "rank": 11
+    },
+    {
+      "name": "Hope-Ender Coatl",
+      "collector_number": "64",
+      "rarity": "uncommon",
+      "order": 27,
+      "tier": "S",
+      "mod": 0,
+      "grade": "S",
+      "rank": 1
+    },
+    {
+      "name": "Saruman's Trickery",
+      "collector_number": "68",
+      "rarity": "uncommon",
+      "order": 28,
+      "tier": "B",
+      "mod": 0,
+      "grade": "B",
+      "rank": 9
+    },
+    {
+      "name": "Flip the Switch",
+      "collector_number": "54",
+      "rarity": "common",
+      "order": 29,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 16
+    },
+    {
+      "name": "Pestermite",
+      "collector_number": "78",
+      "rarity": "common",
+      "order": 30,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 39
+    },
+    {
+      "name": "Frost Trickster",
+      "collector_number": "43",
+      "rarity": "common",
+      "order": 31,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 37
+    },
+    {
+      "name": "Vizier of Tumbling Sands",
+      "collector_number": "75",
+      "rarity": "uncommon",
+      "order": 32,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 36
+    },
+    {
+      "name": "Icewrought Sentry",
+      "collector_number": "55",
+      "rarity": "uncommon",
+      "order": 33,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 35
+    },
+    {
+      "name": "Jhessian Thief",
+      "collector_number": "62",
+      "rarity": "uncommon",
+      "order": 34,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 33
+    },
+    {
+      "name": "Nimble Brigand",
+      "collector_number": "58",
+      "rarity": "uncommon",
+      "order": 35,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 34
+    },
+    {
+      "name": "Quistis Trepe",
+      "collector_number": "66",
+      "rarity": "uncommon",
+      "order": 36,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 26
+    },
+    {
+      "name": "Slickshot Lockpicker",
+      "collector_number": "67",
+      "rarity": "uncommon",
+      "order": 37,
+      "tier": "B",
+      "mod": -1,
+      "grade": "B−",
+      "rank": 12
+    },
+    {
+      "name": "Kishla Trawlers",
+      "collector_number": "50",
+      "rarity": "uncommon",
+      "order": 38,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 24
+    },
+    {
+      "name": "Tenacious Tomeseeker",
+      "collector_number": "74",
+      "rarity": "uncommon",
+      "order": 39,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 25
+    },
+    {
+      "name": "Windrider Wizard",
+      "collector_number": "87",
+      "rarity": "uncommon",
+      "order": 40,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 31
+    },
+    {
+      "name": "Uthros Psionicist",
+      "collector_number": "84",
+      "rarity": "uncommon",
+      "order": 41,
+      "tier": "B",
+      "mod": 1,
+      "grade": "B+",
+      "rank": 6
+    },
+    {
+      "name": "Long River Lurker",
+      "collector_number": "57",
+      "rarity": "uncommon",
+      "order": 42,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 30
+    },
+    {
+      "name": "Wingshield Agent",
+      "collector_number": "64",
+      "rarity": "uncommon",
+      "order": 43,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 32
+    },
+    {
+      "name": "Princess Yue",
+      "collector_number": "95",
+      "rarity": "uncommon",
+      "order": 44,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 15
+    },
+    {
+      "name": "Mirror Image",
+      "collector_number": "62",
+      "rarity": "uncommon",
+      "order": 45,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 29
+    },
+    {
+      "name": "Mindwhisker",
+      "collector_number": "60",
+      "rarity": "uncommon",
+      "order": 46,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 27
+    },
+    {
+      "name": "Deepmuck Desperado",
+      "collector_number": "42",
+      "rarity": "uncommon",
+      "order": 47,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 28
+    },
+    {
+      "name": "Laboratory Maniac",
+      "collector_number": "61",
+      "rarity": "rare",
+      "order": 48,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 49
+    },
+    {
+      "name": "Katara, Bending Prodigy",
+      "collector_number": "59",
+      "rarity": "uncommon",
+      "order": 49,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 43
+    }
+  ]
+}

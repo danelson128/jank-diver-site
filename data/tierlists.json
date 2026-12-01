@@ -152,5 +152,29 @@
     "youtube": "https://www.youtube.com/watch?v=erP-Kph-Vx4",
     "source": "image",
     "timestamps": true
+  },
+  {
+    "file": "gruul-guild-cards.json",
+    "youtube": "https://www.youtube.com/watch?v=TAOkvxklXVQ",
+    "source": "image",
+    "timestamps": true
+  },
+  {
+    "file": "colorless.json",
+    "youtube": "https://www.youtube.com/watch?v=eTOQSOLd2DM",
+    "source": "image",
+    "timestamps": true
+  },
+  {
+    "file": "blue-3-drops.json",
+    "youtube": "https://www.youtube.com/watch?v=Qbu_bl4L2DA",
+    "source": "image",
+    "timestamps": true
+  },
+  {
+    "file": "secrets-of-strixhaven-set-review.json",
+    "youtube": "https://www.youtube.com/watch?v=Ch0Ny_IeTIw",
+    "source": "image",
+    "timestamps": true
   }
 ]
