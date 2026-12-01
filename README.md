@@ -83,7 +83,7 @@ When a tier list has no export, it is rebuilt from the final tier list image (`d
 - **Card names:** each card in the image is matched by its art to Scryfall images. A pool helps: a pool image with the names, or the card images in the list's Drive folder (their file names give the set and number).
 - **Tiers:** always from the image.
 - **+ and −:** from the card's position in its tier, left to right: the left third is +, the right third is −. A tier with one or two cards gets no + or −.
-- **The transcript can change + and −** only when the hosts agree ("top of B", "bottom of C", "high C", "low A") and it matches where the card is in the image. One host's opinion that does not match the image does not change the grade.
+- **The transcript can change + and −** only when the hosts agree ("top of B", "bottom of C", "high C", "low A") and it matches where the card is in the image. "Top" and "bottom" mean the upper or lower part of the tier, not only the first or last card. One host's opinion that does not match the image does not change the grade.
 - **Printings:** for Through the Omenpaths cards, use the Spider-Man printing.
 
 ## Card timestamps
