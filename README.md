@@ -33,6 +33,9 @@ python3 tools/build_site.py && python3 -m http.server 8000 --directory _site
 | `data/card-overrides.json` | Printings you choose yourself, if the script picks the wrong one. |
 | `tools/fetch_cards.py` | The Scryfall lookup script. |
 | `tools/fetch_videos.py` | The YouTube RSS script. |
+| `docs/video-status.md` | Chart of every tier list and set review video, with what we have for each (tier list file, final image, transcript). `tools/video_status.py` makes it. |
+| `docs/tierlist-images/` | Final tier list images, for lists that have no export. |
+| `transcripts/` | Video transcripts. They give each card's timestamp. |
 
 ## Add a new tier list
 
@@ -47,6 +50,7 @@ python3 tools/build_site.py && python3 -m http.server 8000 --directory _site
    python3 tools/fetch_cards.py
    ```
    The script looks up only the cards it does not have yet. Use `--refresh` to look up all of them again.
+4. Update the video chart: `python3 tools/video_status.py`.
 
 Cards with the same grade are shown in episode order (`order`). A card can also have an optional `"rank"` (lower is better) to set its position inside its grade. The Marvel Super Heroes list uses it to keep the left-to-right order of the original tier list image.
 

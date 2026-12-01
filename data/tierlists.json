@@ -87,17 +87,20 @@
   {
     "file": "marvel-super-heroes-set-review.json",
     "youtube": "https://www.youtube.com/watch?v=nniACJvJSs0",
-    "timestamps": true
+    "timestamps": true,
+    "source": "image"
   },
   {
     "file": "white-2-drops.json",
     "youtube": "https://www.youtube.com/watch?v=8PqY9BJFOzw",
-    "timestamps": true
+    "timestamps": true,
+    "source": "image"
   },
   {
     "file": "blue-2-drops.json",
     "youtube": "https://www.youtube.com/watch?v=-JDEvCo2RUY",
-    "timestamps": true
+    "timestamps": true,
+    "source": "image"
   },
   {
     "file": "white-4-drops.json",
@@ -112,7 +115,8 @@
   {
     "file": "dimir-guild-cards.json",
     "youtube": "https://www.youtube.com/watch?v=yBBzZj8_pVw",
-    "timestamps": true
+    "timestamps": true,
+    "source": "image"
   },
   {
     "file": "blue-noncreature-permanents.json",
