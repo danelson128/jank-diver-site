@@ -1,0 +1,458 @@
+{
+  "title": "Black 2-Drop Creatures",
+  "subtitle": "Jank Tank Tier Lists",
+  "exported": "2026-02-03T00:00:00.000Z",
+  "count": 45,
+  "cards": [
+    {
+      "name": "Marionette Apprentice",
+      "collector_number": "100",
+      "rarity": "uncommon",
+      "order": 0,
+      "tier": "S",
+      "mod": 1,
+      "grade": "S+",
+      "rank": 0
+    },
+    {
+      "name": "Zulaport Cutthroat",
+      "collector_number": "775",
+      "rarity": "uncommon",
+      "order": 1,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 42
+    },
+    {
+      "name": "Blood Artist",
+      "collector_number": "97",
+      "rarity": "uncommon",
+      "order": 2,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 26
+    },
+    {
+      "name": "Bonecaller Cleric",
+      "collector_number": "117",
+      "rarity": "uncommon",
+      "order": 3,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 43
+    },
+    {
+      "name": "Order of Midnight // Alter Fate",
+      "collector_number": "99",
+      "rarity": "uncommon",
+      "order": 4,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 40
+    },
+    {
+      "name": "Eternal Taskmaster",
+      "collector_number": "228",
+      "rarity": "uncommon",
+      "order": 5,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 39
+    },
+    {
+      "name": "Accursed Marauder",
+      "collector_number": "80",
+      "rarity": "common",
+      "order": 6,
+      "tier": "A",
+      "mod": 0,
+      "grade": "A",
+      "rank": 4
+    },
+    {
+      "name": "Grim Wanderer",
+      "collector_number": "107",
+      "rarity": "uncommon",
+      "order": 7,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 38
+    },
+    {
+      "name": "Servant of the Stinger",
+      "collector_number": "105",
+      "rarity": "uncommon",
+      "order": 8,
+      "tier": "B",
+      "mod": -1,
+      "grade": "B−",
+      "rank": 16
+    },
+    {
+      "name": "Mire Triton",
+      "collector_number": "257",
+      "rarity": "uncommon",
+      "order": 9,
+      "tier": "B",
+      "mod": 0,
+      "grade": "B",
+      "rank": 13
+    },
+    {
+      "name": "Wreckage Wickerfolk",
+      "collector_number": "110",
+      "rarity": "common",
+      "order": 10,
+      "tier": "B",
+      "mod": 1,
+      "grade": "B+",
+      "rank": 7
+    },
+    {
+      "name": "Gifted Aetherborn",
+      "collector_number": "239",
+      "rarity": "uncommon",
+      "order": 11,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 24
+    },
+    {
+      "name": "Knight of Dusk's Shadow",
+      "collector_number": "96",
+      "rarity": "uncommon",
+      "order": 12,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 22
+    },
+    {
+      "name": "Iron-Shield Elf",
+      "collector_number": "108",
+      "rarity": "uncommon",
+      "order": 13,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 29
+    },
+    {
+      "name": "Osseous Sticktwister",
+      "collector_number": "112",
+      "rarity": "uncommon",
+      "order": 14,
+      "tier": "A",
+      "mod": 1,
+      "grade": "A+",
+      "rank": 3
+    },
+    {
+      "name": "Leech Gauntlet",
+      "collector_number": "106",
+      "rarity": "uncommon",
+      "order": 15,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 41
+    },
+    {
+      "name": "Nezumi Prowler",
+      "collector_number": "116",
+      "rarity": "uncommon",
+      "order": 16,
+      "tier": "B",
+      "mod": 0,
+      "grade": "B",
+      "rank": 10
+    },
+    {
+      "name": "Black Mage's Rod",
+      "collector_number": "90",
+      "rarity": "common",
+      "order": 17,
+      "tier": "A",
+      "mod": 0,
+      "grade": "A",
+      "rank": 5
+    },
+    {
+      "name": "Starscape Cleric",
+      "collector_number": "116",
+      "rarity": "uncommon",
+      "order": 18,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 44
+    },
+    {
+      "name": "Restless Bloodseeker // Bloodsoaked Reveler",
+      "collector_number": "128",
+      "rarity": "uncommon",
+      "order": 19,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 19
+    },
+    {
+      "name": "Deep-Cavern Bat",
+      "collector_number": "102",
+      "rarity": "uncommon",
+      "order": 20,
+      "tier": "S",
+      "mod": 0,
+      "grade": "S",
+      "rank": 1
+    },
+    {
+      "name": "Treasure Dredger",
+      "collector_number": "110",
+      "rarity": "uncommon",
+      "order": 21,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 20
+    },
+    {
+      "name": "Dusk Legion Zealot",
+      "collector_number": "70",
+      "rarity": "common",
+      "order": 22,
+      "tier": "B",
+      "mod": -1,
+      "grade": "B−",
+      "rank": 14
+    },
+    {
+      "name": "Virus Beetle",
+      "collector_number": "124",
+      "rarity": "common",
+      "order": 23,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 30
+    },
+    {
+      "name": "Skullcap Snail",
+      "collector_number": "119",
+      "rarity": "common",
+      "order": 24,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 36
+    },
+    {
+      "name": "Acquisitions Expert",
+      "collector_number": "89",
+      "rarity": "uncommon",
+      "order": 25,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 31
+    },
+    {
+      "name": "Ashnod's Harvester",
+      "collector_number": "117",
+      "rarity": "uncommon",
+      "order": 26,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 18
+    },
+    {
+      "name": "Carrier Thrall",
+      "collector_number": "142",
+      "rarity": "common",
+      "order": 27,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 21
+    },
+    {
+      "name": "Wriggling Grub",
+      "collector_number": "12",
+      "rarity": "uncommon",
+      "order": 28,
+      "tier": "B",
+      "mod": 0,
+      "grade": "B",
+      "rank": 11
+    },
+    {
+      "name": "Orzhov Enforcer",
+      "collector_number": "79",
+      "rarity": "uncommon",
+      "order": 29,
+      "tier": "A",
+      "mod": -1,
+      "grade": "A−",
+      "rank": 6
+    },
+    {
+      "name": "Putrid Goblin",
+      "collector_number": "375",
+      "rarity": "common",
+      "order": 30,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 23
+    },
+    {
+      "name": "Mintstrosity",
+      "collector_number": "100",
+      "rarity": "common",
+      "order": 31,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 34
+    },
+    {
+      "name": "Timeline Culler",
+      "collector_number": "121",
+      "rarity": "uncommon",
+      "order": 32,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 33
+    },
+    {
+      "name": "Reassembling Skeleton",
+      "collector_number": "182",
+      "rarity": "uncommon",
+      "order": 33,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 17
+    },
+    {
+      "name": "Guildsworn Prowler",
+      "collector_number": "160",
+      "rarity": "common",
+      "order": 34,
+      "tier": "B",
+      "mod": 0,
+      "grade": "B",
+      "rank": 12
+    },
+    {
+      "name": "Undead Butler",
+      "collector_number": "133",
+      "rarity": "uncommon",
+      "order": 35,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 28
+    },
+    {
+      "name": "Leering Onlooker",
+      "collector_number": "91",
+      "rarity": "uncommon",
+      "order": 36,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 27
+    },
+    {
+      "name": "Umbral Collar Zealot",
+      "collector_number": "123",
+      "rarity": "uncommon",
+      "order": 37,
+      "tier": "S",
+      "mod": -1,
+      "grade": "S−",
+      "rank": 2
+    },
+    {
+      "name": "Legion Vanguard",
+      "collector_number": "345",
+      "rarity": "uncommon",
+      "order": 38,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 37
+    },
+    {
+      "name": "Gollum, Patient Plotter",
+      "collector_number": "84",
+      "rarity": "uncommon",
+      "order": 39,
+      "tier": "B",
+      "mod": -1,
+      "grade": "B−",
+      "rank": 15
+    },
+    {
+      "name": "June, Bounty Hunter",
+      "collector_number": "106",
+      "rarity": "uncommon",
+      "order": 40,
+      "tier": "B",
+      "mod": 1,
+      "grade": "B+",
+      "rank": 8
+    },
+    {
+      "name": "Joo Dee, One of Many",
+      "collector_number": "105",
+      "rarity": "uncommon",
+      "order": 41,
+      "tier": "B",
+      "mod": 1,
+      "grade": "B+",
+      "rank": 9
+    },
+    {
+      "name": "Lampad of Death's Vigil",
+      "collector_number": "103",
+      "rarity": "common",
+      "order": 42,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 25
+    },
+    {
+      "name": "Vermin Gorger",
+      "collector_number": "107",
+      "rarity": "common",
+      "order": 43,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 32
+    },
+    {
+      "name": "Vampire Gourmand",
+      "collector_number": "74",
+      "rarity": "uncommon",
+      "order": 44,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 35
+    }
+  ]
+}

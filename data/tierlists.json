@@ -122,5 +122,11 @@
     "file": "blue-noncreature-permanents.json",
     "youtube": "https://www.youtube.com/watch?v=ODLYj42FU20",
     "timestamps": true
+  },
+  {
+    "file": "black-2-drops.json",
+    "youtube": "https://www.youtube.com/watch?v=f44qbGNo9wM",
+    "source": "image",
+    "timestamps": true
   }
 ]
