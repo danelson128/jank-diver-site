@@ -134,5 +134,11 @@
     "youtube": "https://www.youtube.com/watch?v=J3GSoz-EzaI",
     "source": "image",
     "timestamps": true
+  },
+  {
+    "file": "green-2-drops.json",
+    "youtube": "https://www.youtube.com/watch?v=Tu_YbmPov3k",
+    "source": "image",
+    "timestamps": true
   }
 ]

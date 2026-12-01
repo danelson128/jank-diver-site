@@ -1,0 +1,698 @@
+{
+  "title": "Green 2-Drop Creatures",
+  "subtitle": "Jank Tank Tier Lists",
+  "exported": "2026-02-28T00:00:00.000Z",
+  "count": 69,
+  "cards": [
+    {
+      "name": "Malevolent Rumble",
+      "collector_number": "161",
+      "rarity": "common",
+      "order": 0,
+      "tier": "S",
+      "mod": 0,
+      "grade": "S",
+      "rank": 1
+    },
+    {
+      "name": "Torgal, A Fine Hound",
+      "collector_number": "208",
+      "rarity": "uncommon",
+      "order": 1,
+      "tier": "A",
+      "mod": 1,
+      "grade": "A+",
+      "rank": 4
+    },
+    {
+      "name": "Animal Attendant",
+      "collector_number": "128",
+      "rarity": "uncommon",
+      "order": 2,
+      "tier": "A",
+      "mod": 1,
+      "grade": "A+",
+      "rank": 5
+    },
+    {
+      "name": "Armored Scrapgorger",
+      "collector_number": "158",
+      "rarity": "uncommon",
+      "order": 3,
+      "tier": "A",
+      "mod": 0,
+      "grade": "A",
+      "rank": 6
+    },
+    {
+      "name": "Prosperous Innkeeper",
+      "collector_number": "200",
+      "rarity": "uncommon",
+      "order": 4,
+      "tier": "B",
+      "mod": 1,
+      "grade": "B+",
+      "rank": 12
+    },
+    {
+      "name": "Nightshade Dryad",
+      "collector_number": "163",
+      "rarity": "common",
+      "order": 5,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 25
+    },
+    {
+      "name": "Reclusive Taxidermist",
+      "collector_number": "214",
+      "rarity": "uncommon",
+      "order": 6,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 27
+    },
+    {
+      "name": "Paradise Druid",
+      "collector_number": "165",
+      "rarity": "uncommon",
+      "order": 7,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 39
+    },
+    {
+      "name": "Ilysian Caryatid",
+      "collector_number": "297",
+      "rarity": "common",
+      "order": 8,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 56
+    },
+    {
+      "name": "Hardbristle Bandit",
+      "collector_number": "168",
+      "rarity": "common",
+      "order": 9,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 57
+    },
+    {
+      "name": "Devoted Druid",
+      "collector_number": "104",
+      "rarity": "uncommon",
+      "order": 10,
+      "tier": "B",
+      "mod": 1,
+      "grade": "B+",
+      "rank": 11
+    },
+    {
+      "name": "Emergent Sequence",
+      "collector_number": "129",
+      "rarity": "uncommon",
+      "order": 11,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 58
+    },
+    {
+      "name": "Tough Cookie",
+      "collector_number": "193",
+      "rarity": "uncommon",
+      "order": 12,
+      "tier": "S",
+      "mod": 1,
+      "grade": "S+",
+      "rank": 0
+    },
+    {
+      "name": "Welcome to Sweettooth",
+      "collector_number": "198",
+      "rarity": "uncommon",
+      "order": 13,
+      "tier": "S",
+      "mod": 0,
+      "grade": "S",
+      "rank": 2
+    },
+    {
+      "name": "Bakersbane Duo",
+      "collector_number": "163",
+      "rarity": "common",
+      "order": 14,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 24
+    },
+    {
+      "name": "Unlucky Cabbage Merchant",
+      "collector_number": "201",
+      "rarity": "uncommon",
+      "order": 15,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 28
+    },
+    {
+      "name": "Bumi's Feast Lecture",
+      "collector_number": "133",
+      "rarity": "uncommon",
+      "order": 16,
+      "tier": "B",
+      "mod": 0,
+      "grade": "B",
+      "rank": 14
+    },
+    {
+      "name": "Meriadoc Brandybuck",
+      "collector_number": "177",
+      "rarity": "uncommon",
+      "order": 17,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 55
+    },
+    {
+      "name": "Spiders-Man, Heroic Horde",
+      "collector_number": "117",
+      "rarity": "uncommon",
+      "order": 18,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 21
+    },
+    {
+      "name": "Saproling Migration",
+      "collector_number": "178",
+      "rarity": "common",
+      "order": 19,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 52
+    },
+    {
+      "name": "Mother Bear",
+      "collector_number": "171",
+      "rarity": "common",
+      "order": 20,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 53
+    },
+    {
+      "name": "Bushy Bodyguard",
+      "collector_number": "166",
+      "rarity": "uncommon",
+      "order": 21,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 29
+    },
+    {
+      "name": "Basking Broodscale",
+      "collector_number": "145",
+      "rarity": "common",
+      "order": 22,
+      "tier": "B",
+      "mod": 0,
+      "grade": "B",
+      "rank": 16
+    },
+    {
+      "name": "Propagator Drone",
+      "collector_number": "167",
+      "rarity": "uncommon",
+      "order": 23,
+      "tier": "B",
+      "mod": 1,
+      "grade": "B+",
+      "rank": 10
+    },
+    {
+      "name": "Nessian Hornbeetle",
+      "collector_number": "229",
+      "rarity": "uncommon",
+      "order": 24,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 60
+    },
+    {
+      "name": "Untamed Kavu",
+      "collector_number": "186",
+      "rarity": "uncommon",
+      "order": 25,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 59
+    },
+    {
+      "name": "Gnarlid Colony",
+      "collector_number": "224",
+      "rarity": "common",
+      "order": 26,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 65
+    },
+    {
+      "name": "Obsessive Skinner",
+      "collector_number": "191",
+      "rarity": "uncommon",
+      "order": 27,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 30
+    },
+    {
+      "name": "Three Tree Scribe",
+      "collector_number": "199",
+      "rarity": "uncommon",
+      "order": 28,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 32
+    },
+    {
+      "name": "Woodland Champion",
+      "collector_number": "188",
+      "rarity": "uncommon",
+      "order": 29,
+      "tier": "B",
+      "mod": 0,
+      "grade": "B",
+      "rank": 15
+    },
+    {
+      "name": "House Cartographer",
+      "collector_number": "185",
+      "rarity": "uncommon",
+      "order": 30,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 48
+    },
+    {
+      "name": "Avatar of the Resolute",
+      "collector_number": "175",
+      "rarity": "rare",
+      "order": 31,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 61
+    },
+    {
+      "name": "Barkhide Troll",
+      "collector_number": "165",
+      "rarity": "uncommon",
+      "order": 32,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 42
+    },
+    {
+      "name": "Streetwise Negotiator",
+      "collector_number": "207",
+      "rarity": "uncommon",
+      "order": 33,
+      "tier": "B",
+      "mod": 1,
+      "grade": "B+",
+      "rank": 13
+    },
+    {
+      "name": "Kraul Harpooner",
+      "collector_number": "167",
+      "rarity": "uncommon",
+      "order": 34,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 26
+    },
+    {
+      "name": "Intrepid Outlander",
+      "collector_number": "191",
+      "rarity": "uncommon",
+      "order": 35,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 44
+    },
+    {
+      "name": "Stubborn Burrowfiend",
+      "collector_number": "184",
+      "rarity": "uncommon",
+      "order": 36,
+      "tier": "A",
+      "mod": 0,
+      "grade": "A",
+      "rank": 7
+    },
+    {
+      "name": "Noose Constrictor",
+      "collector_number": "210",
+      "rarity": "uncommon",
+      "order": 37,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 31
+    },
+    {
+      "name": "Aloe Alchemist",
+      "collector_number": "152",
+      "rarity": "uncommon",
+      "order": 38,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 23
+    },
+    {
+      "name": "Bark-Knuckle Boxer",
+      "collector_number": "164",
+      "rarity": "uncommon",
+      "order": 39,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 43
+    },
+    {
+      "name": "Nishoba Brawler",
+      "collector_number": "174",
+      "rarity": "uncommon",
+      "order": 40,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 33
+    },
+    {
+      "name": "Cankerbloom",
+      "collector_number": "161",
+      "rarity": "uncommon",
+      "order": 41,
+      "tier": "B",
+      "mod": -1,
+      "grade": "B−",
+      "rank": 17
+    },
+    {
+      "name": "Outland Liberator // Frenzied Trapbreaker",
+      "collector_number": "190",
+      "rarity": "uncommon",
+      "order": 42,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 62
+    },
+    {
+      "name": "Kappa Tech-Wrecker",
+      "collector_number": "198",
+      "rarity": "uncommon",
+      "order": 43,
+      "tier": "S",
+      "mod": -1,
+      "grade": "S−",
+      "rank": 3
+    },
+    {
+      "name": "Masked Vandal",
+      "collector_number": "184",
+      "rarity": "common",
+      "order": 44,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 34
+    },
+    {
+      "name": "Troublemaker Ouphe",
+      "collector_number": "194",
+      "rarity": "common",
+      "order": 45,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 35
+    },
+    {
+      "name": "Fynn, the Fangbearer",
+      "collector_number": "637",
+      "rarity": "uncommon",
+      "order": 46,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 63
+    },
+    {
+      "name": "Ambush Viper",
+      "collector_number": "186",
+      "rarity": "common",
+      "order": 47,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 54
+    },
+    {
+      "name": "Aftermath Analyst",
+      "collector_number": "91",
+      "rarity": "uncommon",
+      "order": 48,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 22
+    },
+    {
+      "name": "Eumidian Terrabotanist",
+      "collector_number": "180",
+      "rarity": "uncommon",
+      "order": 49,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 41
+    },
+    {
+      "name": "Traveling Botanist",
+      "collector_number": "164",
+      "rarity": "uncommon",
+      "order": 50,
+      "tier": "A",
+      "mod": -1,
+      "grade": "A−",
+      "rank": 9
+    },
+    {
+      "name": "Sarinth Steelseeker",
+      "collector_number": "189",
+      "rarity": "uncommon",
+      "order": 51,
+      "tier": "B",
+      "mod": -1,
+      "grade": "B−",
+      "rank": 18
+    },
+    {
+      "name": "Duskwatch Recruiter // Krallenhorde Howler",
+      "collector_number": "193",
+      "rarity": "uncommon",
+      "order": 52,
+      "tier": "B",
+      "mod": -1,
+      "grade": "B−",
+      "rank": 19
+    },
+    {
+      "name": "Merfolk Branchwalker",
+      "collector_number": "197",
+      "rarity": "uncommon",
+      "order": 53,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 49
+    },
+    {
+      "name": "Wall of Blossoms",
+      "collector_number": "277",
+      "rarity": "uncommon",
+      "order": 54,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 64
+    },
+    {
+      "name": "Elvish Visionary",
+      "collector_number": "223",
+      "rarity": "common",
+      "order": 55,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 40
+    },
+    {
+      "name": "Town Greeter",
+      "collector_number": "209",
+      "rarity": "common",
+      "order": 56,
+      "tier": "B",
+      "mod": -1,
+      "grade": "B−",
+      "rank": 20
+    },
+    {
+      "name": "Dryad Greenseeker",
+      "collector_number": "178",
+      "rarity": "uncommon",
+      "order": 57,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 66
+    },
+    {
+      "name": "Sparring Dummy",
+      "collector_number": "197",
+      "rarity": "uncommon",
+      "order": 58,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 67
+    },
+    {
+      "name": "Destiny Spinner",
+      "collector_number": "890",
+      "rarity": "uncommon",
+      "order": 59,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 38
+    },
+    {
+      "name": "Vitu-Ghazi Inspector",
+      "collector_number": "183",
+      "rarity": "common",
+      "order": 60,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 37
+    },
+    {
+      "name": "Wary Watchdog",
+      "collector_number": "206",
+      "rarity": "common",
+      "order": 61,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 47
+    },
+    {
+      "name": "Herbology Instructor // Malady Invoker",
+      "collector_number": "189",
+      "rarity": "uncommon",
+      "order": 62,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 45
+    },
+    {
+      "name": "Riveteers Decoy",
+      "collector_number": "156",
+      "rarity": "uncommon",
+      "order": 63,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 46
+    },
+    {
+      "name": "Dundoolin Weaver",
+      "collector_number": "175",
+      "rarity": "uncommon",
+      "order": 64,
+      "tier": "A",
+      "mod": -1,
+      "grade": "A−",
+      "rank": 8
+    },
+    {
+      "name": "Sylvan Ranger",
+      "collector_number": "435",
+      "rarity": "common",
+      "order": 65,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 36
+    },
+    {
+      "name": "Greenbelt Guardian",
+      "collector_number": "164",
+      "rarity": "uncommon",
+      "order": 66,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 50
+    },
+    {
+      "name": "Raucous Entertainer",
+      "collector_number": "177",
+      "rarity": "uncommon",
+      "order": 67,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 51
+    },
+    {
+      "name": "Quirion Dryad",
+      "collector_number": "198",
+      "rarity": "uncommon",
+      "order": 68,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 68
+    }
+  ]
+}
