@@ -29,6 +29,7 @@ Each `.txt` file in this folder is a list of chapters for one video: one line pe
 | [Taking A Look In The Dimirror (Dimir)](https://youtu.be/yBBzZj8_pVw) | `dimir-guild-cards.txt` |
 | [Unbelievablue Noncreature Spells (Blue Artifacts/Enchantments)](https://youtu.be/ODLYj42FU20) | `blue-noncreature-permanents.txt` |
 | [Paint It Black (Black 2-Drop Creatures)](https://youtu.be/f44qbGNo9wM) | `black-2-drops.txt` |
+| [Artifacts or Bust (Red 2-Drops)](https://youtu.be/J3GSoz-EzaI) | `red-2-drops.txt` |
 
 **Some videos already have chapters on YouTube** (for example Reality Fracture, The Hobbit and Orzhov). They seem to be YouTube's automatic chapters: the card names are spelled loosely, and in long videos the times drift several minutes away from where each card is actually introduced. The files here replace them with exact times.
 

@@ -330,6 +330,28 @@
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/mh3/18/aerie-auxiliary?utm_source=api"
  },
+ "aether chaser": {
+  "name": "Aether Chaser",
+  "wanted": "Aether Chaser",
+  "set": "aer",
+  "set_name": "Aether Revolt",
+  "collector_number": "76",
+  "released": "2017-01-20",
+  "rarity": "common",
+  "mana_cost": "{1}{R}",
+  "cmc": 2.0,
+  "type_line": "Creature — Human Artificer",
+  "color_identity": [
+   "R"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/2/9/290cde84-d97a-4737-aff2-c443a4e43f7d.jpg?1783936757",
+   "large": "https://cards.scryfall.io/large/front/2/9/290cde84-d97a-4737-aff2-c443a4e43f7d.jpg?1783936757",
+   "small": "https://cards.scryfall.io/small/front/2/9/290cde84-d97a-4737-aff2-c443a4e43f7d.jpg?1783936757"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/aer/76/aether-chaser?utm_source=api"
+ },
  "aether spellbomb": {
   "name": "Aether Spellbomb",
   "wanted": "Aether Spellbomb",
@@ -841,6 +863,28 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/trk/183/amok-time?utm_source=api"
+ },
+ "amped raptor": {
+  "name": "Amped Raptor",
+  "wanted": "Amped Raptor",
+  "set": "mh3",
+  "set_name": "Modern Horizons 3",
+  "collector_number": "114",
+  "released": "2024-06-14",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{R}",
+  "cmc": 2.0,
+  "type_line": "Creature — Dinosaur",
+  "color_identity": [
+   "R"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/1/a/1ac0e78b-0fdd-44f9-8b7b-c4f28a32782e.jpg?1783911274",
+   "large": "https://cards.scryfall.io/large/front/1/a/1ac0e78b-0fdd-44f9-8b7b-c4f28a32782e.jpg?1783911274",
+   "small": "https://cards.scryfall.io/small/front/1/a/1ac0e78b-0fdd-44f9-8b7b-c4f28a32782e.jpg?1783911274"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/mh3/114/amped-raptor?utm_source=api"
  },
  "ancestral blade": {
   "name": "Ancestral Blade",
@@ -1643,6 +1687,28 @@
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/neo/3/banishing-slash?utm_source=api"
  },
+ "barbed batterfist": {
+  "name": "Barbed Batterfist",
+  "wanted": "Barbed Batterfist",
+  "set": "one",
+  "set_name": "Phyrexia: All Will Be One",
+  "collector_number": "121",
+  "released": "2023-02-10",
+  "rarity": "common",
+  "mana_cost": "{1}{R}",
+  "cmc": 2.0,
+  "type_line": "Artifact — Equipment",
+  "color_identity": [
+   "R"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/d/e/de1d02d1-91dc-47d6-bdbe-87602428abfb.jpg?1783918036",
+   "large": "https://cards.scryfall.io/large/front/d/e/de1d02d1-91dc-47d6-bdbe-87602428abfb.jpg?1783918036",
+   "small": "https://cards.scryfall.io/small/front/d/e/de1d02d1-91dc-47d6-bdbe-87602428abfb.jpg?1783918036"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/one/121/barbed-batterfist?utm_source=api"
+ },
  "bard the bowman": {
   "name": "Bard the Bowman",
   "wanted": "Bard the Bowman",
@@ -1755,6 +1821,28 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/trk/94/batleth?utm_source=api"
+ },
+ "battle cry goblin": {
+  "name": "Battle Cry Goblin",
+  "wanted": "Battle Cry Goblin",
+  "set": "afr",
+  "set_name": "Adventures in the Forgotten Realms",
+  "collector_number": "132",
+  "released": "2021-07-23",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{R}",
+  "cmc": 2.0,
+  "type_line": "Creature — Goblin",
+  "color_identity": [
+   "R"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/9/7/9766a427-2bb3-4028-a502-d1194cdc93aa.jpg?1783926484",
+   "large": "https://cards.scryfall.io/large/front/9/7/9766a427-2bb3-4028-a502-d1194cdc93aa.jpg?1783926484",
+   "small": "https://cards.scryfall.io/small/front/9/7/9766a427-2bb3-4028-a502-d1194cdc93aa.jpg?1783926484"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/afr/132/battle-cry-goblin?utm_source=api"
  },
  "battle menu": {
   "name": "Battle Menu",
@@ -1914,6 +2002,28 @@
    "small": "https://cards.scryfall.io/small/back/e/4/e4d52701-e0dc-474e-b08f-88147200d210.jpg?1783923912"
   },
   "scryfall_uri": "https://scryfall.com/card/neo/48/behold-the-unspeakable-vision-of-the-unspeakable?utm_source=api"
+ },
+ "belligerent yearling": {
+  "name": "Belligerent Yearling",
+  "wanted": "Belligerent Yearling",
+  "set": "lci",
+  "set_name": "The Lost Caverns of Ixalan",
+  "collector_number": "133",
+  "released": "2023-11-17",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{R}",
+  "cmc": 2.0,
+  "type_line": "Creature — Dinosaur",
+  "color_identity": [
+   "R"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/0/b/0b2debca-8535-4cf6-a461-c268faaacaae.jpg?1783913766",
+   "large": "https://cards.scryfall.io/large/front/0/b/0b2debca-8535-4cf6-a461-c268faaacaae.jpg?1783913766",
+   "small": "https://cards.scryfall.io/small/front/0/b/0b2debca-8535-4cf6-a461-c268faaacaae.jpg?1783913766"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/lci/133/belligerent-yearling?utm_source=api"
  },
  "benevolent bodyguard": {
   "name": "Benevolent Bodyguard",
@@ -2312,6 +2422,28 @@
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/avr/86/blood-artist?utm_source=api"
  },
+ "blood aspirant": {
+  "name": "Blood Aspirant",
+  "wanted": "Blood Aspirant",
+  "set": "thb",
+  "set_name": "Theros Beyond Death",
+  "collector_number": "128",
+  "released": "2020-01-24",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{R}",
+  "cmc": 2.0,
+  "type_line": "Creature — Satyr Berserker",
+  "color_identity": [
+   "R"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/8/d/8d4f3fa3-ba1f-48dc-a56b-738936f1bf86.jpg?1783931556",
+   "large": "https://cards.scryfall.io/large/front/8/d/8d4f3fa3-ba1f-48dc-a56b-738936f1bf86.jpg?1783931556",
+   "small": "https://cards.scryfall.io/small/front/8/d/8d4f3fa3-ba1f-48dc-a56b-738936f1bf86.jpg?1783931556"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/thb/128/blood-aspirant?utm_source=api"
+ },
  "bloodwater entity": {
   "name": "Bloodwater Entity",
   "wanted": "Bloodwater Entity",
@@ -2690,6 +2822,28 @@
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/msc/567/brawn-amadeus-cho?utm_source=api"
  },
+ "brazen collector": {
+  "name": "Brazen Collector",
+  "wanted": "Brazen Collector",
+  "set": "blb",
+  "set_name": "Bloomburrow",
+  "collector_number": "128",
+  "released": "2024-08-02",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{R}",
+  "cmc": 2.0,
+  "type_line": "Creature — Raccoon Rogue",
+  "color_identity": [
+   "R"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/7/8/78b55a58-c669-4dc6-aa63-5d9dff52e613.jpg?1783910824",
+   "large": "https://cards.scryfall.io/large/front/7/8/78b55a58-c669-4dc6-aa63-5d9dff52e613.jpg?1783910824",
+   "small": "https://cards.scryfall.io/small/front/7/8/78b55a58-c669-4dc6-aa63-5d9dff52e613.jpg?1783910824"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/blb/128/brazen-collector?utm_source=api"
+ },
  "break under pressure": {
   "name": "Break Under Pressure",
   "wanted": "Break Under Pressure",
@@ -2892,6 +3046,28 @@
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/hob/90/burn-burn-tree-and-fern?utm_source=api"
  },
+ "burning prophet": {
+  "name": "Burning Prophet",
+  "wanted": "Burning Prophet",
+  "set": "war",
+  "set_name": "War of the Spark",
+  "collector_number": "117",
+  "released": "2019-05-03",
+  "rarity": "common",
+  "mana_cost": "{1}{R}",
+  "cmc": 2.0,
+  "type_line": "Creature — Human Wizard",
+  "color_identity": [
+   "R"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/0/1/01c5b095-13c9-4673-bf0c-553de455e521.jpg?1783933433",
+   "large": "https://cards.scryfall.io/large/front/0/1/01c5b095-13c9-4673-bf0c-553de455e521.jpg?1783933433",
+   "small": "https://cards.scryfall.io/small/front/0/1/01c5b095-13c9-4673-bf0c-553de455e521.jpg?1783933433"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/war/117/burning-prophet?utm_source=api"
+ },
  "cacophony scamp": {
   "name": "Cacophony Scamp",
   "wanted": "Cacophony Scamp",
@@ -3074,6 +3250,28 @@
    "small": "https://cards.scryfall.io/small/back/7/0/70668650-0fb1-4486-a4e6-ab9a12be5626.jpg?1783917056"
   },
   "scryfall_uri": "https://scryfall.com/card/mom/49/captive-weird-compleated-conjurer?utm_source=api"
+ },
+ "careless celebrant": {
+  "name": "Careless Celebrant",
+  "wanted": "Careless Celebrant",
+  "set": "thb",
+  "set_name": "Theros Beyond Death",
+  "collector_number": "129",
+  "released": "2020-01-24",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{R}",
+  "cmc": 2.0,
+  "type_line": "Creature — Satyr Shaman",
+  "color_identity": [
+   "R"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/b/a/bac6bdd4-b25b-41f6-835d-7d1570cdb951.jpg?1783931555",
+   "large": "https://cards.scryfall.io/large/front/b/a/bac6bdd4-b25b-41f6-835d-7d1570cdb951.jpg?1783931555",
+   "small": "https://cards.scryfall.io/small/front/b/a/bac6bdd4-b25b-41f6-835d-7d1570cdb951.jpg?1783931555"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/thb/129/careless-celebrant?utm_source=api"
  },
  "carrier thrall": {
   "name": "Carrier Thrall",
@@ -3475,6 +3673,28 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/dft/79/chitin-gravestalker?utm_source=api"
+ },
+ "choco-comet": {
+  "name": "Choco-Comet",
+  "wanted": "Choco-Comet",
+  "set": "fin",
+  "set_name": "Final Fantasy",
+  "collector_number": "132",
+  "released": "2025-06-13",
+  "rarity": "uncommon",
+  "mana_cost": "{X}{R}{R}",
+  "cmc": 2.0,
+  "type_line": "Sorcery",
+  "color_identity": [
+   "R"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/8/d/8d8d3903-a7f4-4cd8-8d29-b4a173e4fbb2.jpg?1783906607",
+   "large": "https://cards.scryfall.io/large/front/8/d/8d8d3903-a7f4-4cd8-8d29-b4a173e4fbb2.jpg?1783906607",
+   "small": "https://cards.scryfall.io/small/front/8/d/8d8d3903-a7f4-4cd8-8d29-b4a173e4fbb2.jpg?1783906607"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/fin/132/choco-comet?utm_source=api"
  },
  "citizen's crowbar": {
   "name": "Citizen's Crowbar",
@@ -4281,6 +4501,28 @@
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/m20/206/corpse-knight?utm_source=api"
  },
+ "coruscation mage": {
+  "name": "Coruscation Mage",
+  "wanted": "Coruscation Mage",
+  "set": "blb",
+  "set_name": "Bloomburrow",
+  "collector_number": "131",
+  "released": "2024-08-02",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{R}",
+  "cmc": 2.0,
+  "type_line": "Creature — Otter Wizard",
+  "color_identity": [
+   "R"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/d/c/dc2c1de0-6233-469a-be72-a050b97d2c8f.jpg?1783910824",
+   "large": "https://cards.scryfall.io/large/front/d/c/dc2c1de0-6233-469a-be72-a050b97d2c8f.jpg?1783910824",
+   "small": "https://cards.scryfall.io/small/front/d/c/dc2c1de0-6233-469a-be72-a050b97d2c8f.jpg?1783910824"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/blb/131/coruscation-mage?utm_source=api"
+ },
  "costume closet": {
   "name": "Costume Closet",
   "wanted": "Costume Closet",
@@ -4530,6 +4772,28 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/dmu/88/cult-conscript?utm_source=api"
+ },
+ "cunning coyote": {
+  "name": "Cunning Coyote",
+  "wanted": "Cunning Coyote",
+  "set": "otj",
+  "set_name": "Outlaws of Thunder Junction",
+  "collector_number": "118",
+  "released": "2024-04-19",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{R}",
+  "cmc": 2.0,
+  "type_line": "Creature — Coyote",
+  "color_identity": [
+   "R"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/5/b/5b4ac6ea-c67b-4f90-be4f-aa25882f5794.jpg?1783911823",
+   "large": "https://cards.scryfall.io/large/front/5/b/5b4ac6ea-c67b-4f90-be4f-aa25882f5794.jpg?1783911823",
+   "small": "https://cards.scryfall.io/small/front/5/b/5b4ac6ea-c67b-4f90-be4f-aa25882f5794.jpg?1783911823"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/otj/118/cunning-coyote?utm_source=api"
  },
  "curiosity": {
   "name": "Curiosity",
@@ -6163,6 +6427,28 @@
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/gpt/111/electrolyze?utm_source=api"
  },
+ "electrostatic infantry": {
+  "name": "Electrostatic Infantry",
+  "wanted": "Electrostatic Infantry",
+  "set": "dmu",
+  "set_name": "Dominaria United",
+  "collector_number": "122",
+  "released": "2022-09-09",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{R}",
+  "cmc": 2.0,
+  "type_line": "Creature — Dwarf Wizard",
+  "color_identity": [
+   "R"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/5/e/5ed2d72f-f1cf-45a7-adf7-969f531721ce.jpg?1783921319",
+   "large": "https://cards.scryfall.io/large/front/5/e/5ed2d72f-f1cf-45a7-adf7-969f531721ce.jpg?1783921319",
+   "small": "https://cards.scryfall.io/small/front/5/e/5ed2d72f-f1cf-45a7-adf7-969f531721ce.jpg?1783921319"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/dmu/122/electrostatic-infantry?utm_source=api"
+ },
  "elektra, femme fatale": {
   "name": "Elektra, Femme Fatale",
   "wanted": "Elektra, Femme Fatale",
@@ -6295,6 +6581,28 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/dft/201/embalmed-ascendant?utm_source=api"
+ },
+ "embereth shieldbreaker // battle display": {
+  "name": "Embereth Shieldbreaker // Battle Display",
+  "wanted": "Embereth Shieldbreaker // Battle Display",
+  "set": "eld",
+  "set_name": "Throne of Eldraine",
+  "collector_number": "122",
+  "released": "2019-10-04",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{R} // {R}",
+  "cmc": 2.0,
+  "type_line": "Creature — Human Knight // Sorcery — Adventure",
+  "color_identity": [
+   "R"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/6/c/6cc73d16-5ed7-4104-91f6-0997a2080e2e.jpg?1783932628",
+   "large": "https://cards.scryfall.io/large/front/6/c/6cc73d16-5ed7-4104-91f6-0997a2080e2e.jpg?1783932628",
+   "small": "https://cards.scryfall.io/small/front/6/c/6cc73d16-5ed7-4104-91f6-0997a2080e2e.jpg?1783932628"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/eld/122/embereth-shieldbreaker-battle-display?utm_source=api"
  },
  "embereth veteran": {
   "name": "Embereth Veteran",
@@ -6494,6 +6802,28 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/tla/18/enter-the-avatar-state?utm_source=api"
+ },
+ "enterprising scallywag": {
+  "name": "Enterprising Scallywag",
+  "wanted": "Enterprising Scallywag",
+  "set": "lci",
+  "set_name": "The Lost Caverns of Ixalan",
+  "collector_number": "148",
+  "released": "2023-11-17",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{R}",
+  "cmc": 2.0,
+  "type_line": "Creature — Goblin Pirate",
+  "color_identity": [
+   "R"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/4/4/44420f52-2ed8-4f81-93e4-5decc77bed01.jpg?1783913761",
+   "large": "https://cards.scryfall.io/large/front/4/4/44420f52-2ed8-4f81-93e4-5decc77bed01.jpg?1783913761",
+   "small": "https://cards.scryfall.io/small/front/4/4/44420f52-2ed8-4f81-93e4-5decc77bed01.jpg?1783913761"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/lci/148/enterprising-scallywag?utm_source=api"
  },
  "enthusiastic mechanaut": {
   "name": "Enthusiastic Mechanaut",
@@ -6827,6 +7157,28 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/m21/218/experimental-overload?utm_source=api"
+ },
+ "explosive prodigy": {
+  "name": "Explosive Prodigy",
+  "wanted": "Explosive Prodigy",
+  "set": "ecl",
+  "set_name": "Lorwyn Eclipsed",
+  "collector_number": "136",
+  "released": "2026-01-23",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{R}",
+  "cmc": 2.0,
+  "type_line": "Creature — Elemental Sorcerer",
+  "color_identity": [
+   "R"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/5/5/5515ea5e-ce28-4938-a31e-5e48522a5f93.jpg?1783904448",
+   "large": "https://cards.scryfall.io/large/front/5/5/5515ea5e-ce28-4938-a31e-5e48522a5f93.jpg?1783904448",
+   "small": "https://cards.scryfall.io/small/front/5/5/5515ea5e-ce28-4938-a31e-5e48522a5f93.jpg?1783904448"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/ecl/136/explosive-prodigy?utm_source=api"
  },
  "expressive iteration": {
   "name": "Expressive Iteration",
@@ -7628,6 +7980,28 @@
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/apc/128/fire-ice?utm_source=api"
  },
+ "fire sages": {
+  "name": "Fire Sages",
+  "wanted": "Fire Sages",
+  "set": "tla",
+  "set_name": "Avatar: The Last Airbender",
+  "collector_number": "136",
+  "released": "2025-11-21",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{R}",
+  "cmc": 2.0,
+  "type_line": "Creature — Human Cleric",
+  "color_identity": [
+   "R"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/7/1/71a9fa44-306f-417a-a9d9-991aff95025c.jpg?1783904958",
+   "large": "https://cards.scryfall.io/large/front/7/1/71a9fa44-306f-417a-a9d9-991aff95025c.jpg?1783904958",
+   "small": "https://cards.scryfall.io/small/front/7/1/71a9fa44-306f-417a-a9d9-991aff95025c.jpg?1783904958"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/tla/136/fire-sages?utm_source=api"
+ },
  "fireblade charger": {
   "name": "Fireblade Charger",
   "wanted": "Fireblade Charger",
@@ -7693,6 +8067,29 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/akh/131/flameblade-adept?utm_source=api"
+ },
+ "flamecache gecko": {
+  "name": "Flamecache Gecko",
+  "wanted": "Flamecache Gecko",
+  "set": "blb",
+  "set_name": "Bloomburrow",
+  "collector_number": "135",
+  "released": "2024-08-02",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{R}",
+  "cmc": 2.0,
+  "type_line": "Creature — Lizard Warlock",
+  "color_identity": [
+   "B",
+   "R"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/f/b/fb8e7c97-8393-41b8-bb0b-3983dcc5e7f4.jpg?1783910821",
+   "large": "https://cards.scryfall.io/large/front/f/b/fb8e7c97-8393-41b8-bb0b-3983dcc5e7f4.jpg?1783910821",
+   "small": "https://cards.scryfall.io/small/front/f/b/fb8e7c97-8393-41b8-bb0b-3983dcc5e7f4.jpg?1783910821"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/blb/135/flamecache-gecko?utm_source=api"
  },
  "flaxen intruder // welcome home": {
   "name": "Flaxen Intruder // Welcome Home",
@@ -9516,6 +9913,28 @@
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/zen/125/goblin-bushwhacker?utm_source=api"
  },
+ "goblin cratermaker": {
+  "name": "Goblin Cratermaker",
+  "wanted": "Goblin Cratermaker",
+  "set": "grn",
+  "set_name": "Guilds of Ravnica",
+  "collector_number": "103",
+  "released": "2018-10-05",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{R}",
+  "cmc": 2.0,
+  "type_line": "Creature — Goblin Warrior",
+  "color_identity": [
+   "R"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/8/6/86ecaedc-08f1-4de7-aae8-056df57940e0.jpg?1783934162",
+   "large": "https://cards.scryfall.io/large/front/8/6/86ecaedc-08f1-4de7-aae8-056df57940e0.jpg?1783934162",
+   "small": "https://cards.scryfall.io/small/front/8/6/86ecaedc-08f1-4de7-aae8-056df57940e0.jpg?1783934162"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/grn/103/goblin-cratermaker?utm_source=api"
+ },
  "goblin electromancer": {
   "name": "Goblin Electromancer",
   "wanted": "Goblin Electromancer",
@@ -9538,6 +9957,28 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/ddj/3/goblin-electromancer?utm_source=api"
+ },
+ "goblin instigator": {
+  "name": "Goblin Instigator",
+  "wanted": "Goblin Instigator",
+  "set": "m19",
+  "set_name": "Core Set 2019",
+  "collector_number": "142",
+  "released": "2018-07-13",
+  "rarity": "common",
+  "mana_cost": "{1}{R}",
+  "cmc": 2.0,
+  "type_line": "Creature — Goblin Rogue",
+  "color_identity": [
+   "R"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/9/0/90cef94d-d941-4e08-afec-a116626b74fb.jpg?1783934551",
+   "large": "https://cards.scryfall.io/large/front/9/0/90cef94d-d941-4e08-afec-a116626b74fb.jpg?1783934551",
+   "small": "https://cards.scryfall.io/small/front/9/0/90cef94d-d941-4e08-afec-a116626b74fb.jpg?1783934551"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/m19/142/goblin-instigator?utm_source=api"
  },
  "goblin javelineer": {
   "name": "Goblin Javelineer",
@@ -10647,6 +11088,28 @@
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/blb/138/heartfire-hero?utm_source=api"
  },
+ "heartfire immolator": {
+  "name": "Heartfire Immolator",
+  "wanted": "Heartfire Immolator",
+  "set": "m21",
+  "set_name": "Core Set 2021",
+  "collector_number": "150",
+  "released": "2020-07-03",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{R}",
+  "cmc": 2.0,
+  "type_line": "Creature — Human Wizard",
+  "color_identity": [
+   "R"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/8/6/869fb9f1-0d59-4874-aa52-ac665c3cc0e8.jpg?1783930688",
+   "large": "https://cards.scryfall.io/large/front/8/6/869fb9f1-0d59-4874-aa52-ac665c3cc0e8.jpg?1783930688",
+   "small": "https://cards.scryfall.io/small/front/8/6/869fb9f1-0d59-4874-aa52-ac665c3cc0e8.jpg?1783930688"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/m21/150/heartfire-immolator?utm_source=api"
+ },
  "hearth elemental // stoke genius": {
   "name": "Hearth Elemental // Stoke Genius",
   "wanted": "Hearth Elemental // Stoke Genius",
@@ -10939,6 +11402,28 @@
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/msh/133/hex-magic?utm_source=api"
  },
+ "hexgold halberd": {
+  "name": "Hexgold Halberd",
+  "wanted": "Hexgold Halberd",
+  "set": "one",
+  "set_name": "Phyrexia: All Will Be One",
+  "collector_number": "136",
+  "released": "2023-02-10",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{R}",
+  "cmc": 2.0,
+  "type_line": "Artifact — Equipment",
+  "color_identity": [
+   "R"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/f/2/f22108ec-28f0-44d3-ba6b-3075f5f6bc65.jpg?1783918029",
+   "large": "https://cards.scryfall.io/large/front/f/2/f22108ec-28f0-44d3-ba6b-3075f5f6bc65.jpg?1783918029",
+   "small": "https://cards.scryfall.io/small/front/f/2/f22108ec-28f0-44d3-ba6b-3075f5f6bc65.jpg?1783918029"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/one/136/hexgold-halberd?utm_source=api"
+ },
  "hexgold hoverwings": {
   "name": "Hexgold Hoverwings",
   "wanted": "Hexgold Hoverwings",
@@ -11071,6 +11556,50 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/m11/144/hoarding-dragon?utm_source=api"
+ },
+ "hobblefiend": {
+  "name": "Hobblefiend",
+  "wanted": "Hobblefiend",
+  "set": "m21",
+  "set_name": "Core Set 2021",
+  "collector_number": "152",
+  "released": "2020-07-03",
+  "rarity": "common",
+  "mana_cost": "{1}{R}",
+  "cmc": 2.0,
+  "type_line": "Creature — Devil",
+  "color_identity": [
+   "R"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/4/b/4bfffc18-b36a-4dd5-909e-60ea9f8eb60b.jpg?1783930687",
+   "large": "https://cards.scryfall.io/large/front/4/b/4bfffc18-b36a-4dd5-909e-60ea9f8eb60b.jpg?1783930687",
+   "small": "https://cards.scryfall.io/small/front/4/b/4bfffc18-b36a-4dd5-909e-60ea9f8eb60b.jpg?1783930687"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/m21/152/hobblefiend?utm_source=api"
+ },
+ "hobgoblin, mantled marauder": {
+  "name": "Hobgoblin, Mantled Marauder",
+  "wanted": "Hobgoblin, Mantled Marauder",
+  "set": "spm",
+  "set_name": "Marvel's Spider-Man",
+  "collector_number": "80",
+  "released": "2025-09-26",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{R}",
+  "cmc": 2.0,
+  "type_line": "Legendary Creature — Goblin Human Villain",
+  "color_identity": [
+   "R"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/5/0/50716fe3-7a19-431e-8758-984fc48d714e.jpg?1783905338",
+   "large": "https://cards.scryfall.io/large/front/5/0/50716fe3-7a19-431e-8758-984fc48d714e.jpg?1783905338",
+   "small": "https://cards.scryfall.io/small/front/5/0/50716fe3-7a19-431e-8758-984fc48d714e.jpg?1783905338"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/spm/80/hobgoblin-mantled-marauder?utm_source=api"
  },
  "hollow marauder": {
   "name": "Hollow Marauder",
@@ -11270,6 +11799,28 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/woe/17/hopeful-vigil?utm_source=api"
+ },
+ "horned stoneseeker": {
+  "name": "Horned Stoneseeker",
+  "wanted": "Horned Stoneseeker",
+  "set": "bro",
+  "set_name": "The Brothers' War",
+  "collector_number": "138",
+  "released": "2022-11-18",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{R}",
+  "cmc": 2.0,
+  "type_line": "Creature — Lizard",
+  "color_identity": [
+   "R"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/5/c/5cd965a9-caa2-42a3-b2f9-e4f57341ac27.jpg?1783920069",
+   "large": "https://cards.scryfall.io/large/front/5/c/5cd965a9-caa2-42a3-b2f9-e4f57341ac27.jpg?1783920069",
+   "small": "https://cards.scryfall.io/small/front/5/c/5cd965a9-caa2-42a3-b2f9-e4f57341ac27.jpg?1783920069"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/bro/138/horned-stoneseeker?utm_source=api"
  },
  "hoshi sato, exolinguist": {
   "name": "Hoshi Sato, Exolinguist",
@@ -12343,6 +12894,50 @@
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/mh1/15/irregular-cohort?utm_source=api"
  },
+ "irreverent gremlin": {
+  "name": "Irreverent Gremlin",
+  "wanted": "Irreverent Gremlin",
+  "set": "dsk",
+  "set_name": "Duskmourn: House of Horror",
+  "collector_number": "142",
+  "released": "2024-09-27",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{R}",
+  "cmc": 2.0,
+  "type_line": "Creature — Gremlin",
+  "color_identity": [
+   "R"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/8/d/8da254f5-53f2-41d2-a4f0-a90b3dd6209c.jpg?1783909467",
+   "large": "https://cards.scryfall.io/large/front/8/d/8da254f5-53f2-41d2-a4f0-a90b3dd6209c.jpg?1783909467",
+   "small": "https://cards.scryfall.io/small/front/8/d/8da254f5-53f2-41d2-a4f0-a90b3dd6209c.jpg?1783909467"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/dsk/142/irreverent-gremlin?utm_source=api"
+ },
+ "ivora, insatiable heir": {
+  "name": "Ivora, Insatiable Heir",
+  "wanted": "Ivora, Insatiable Heir",
+  "set": "j25",
+  "set_name": "Foundations Jumpstart",
+  "collector_number": "50",
+  "released": "2024-11-15",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{R}",
+  "cmc": 2.0,
+  "type_line": "Legendary Creature — Vampire Warrior",
+  "color_identity": [
+   "R"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/2/b/2ba70366-b6ae-423a-a8d8-29d2b8afd939.jpg?1783908854",
+   "large": "https://cards.scryfall.io/large/front/2/b/2ba70366-b6ae-423a-a8d8-29d2b8afd939.jpg?1783908854",
+   "small": "https://cards.scryfall.io/small/front/2/b/2ba70366-b6ae-423a-a8d8-29d2b8afd939.jpg?1783908854"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/j25/50/ivora-insatiable-heir?utm_source=api"
+ },
  "izzet charm": {
   "name": "Izzet Charm",
   "wanted": "Izzet Charm",
@@ -12906,6 +13501,28 @@
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/dmu/136/keldon-strike-team?utm_source=api"
  },
+ "kessig flamebreather": {
+  "name": "Kessig Flamebreather",
+  "wanted": "Kessig Flamebreather",
+  "set": "vow",
+  "set_name": "Innistrad: Crimson Vow",
+  "collector_number": "164",
+  "released": "2021-11-19",
+  "rarity": "common",
+  "mana_cost": "{1}{R}",
+  "cmc": 2.0,
+  "type_line": "Creature — Human Shaman",
+  "color_identity": [
+   "R"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/3/0/303ad78a-b02a-44dc-afe6-7f95781a5062.jpg?1783924832",
+   "large": "https://cards.scryfall.io/large/front/3/0/303ad78a-b02a-44dc-afe6-7f95781a5062.jpg?1783924832",
+   "small": "https://cards.scryfall.io/small/front/3/0/303ad78a-b02a-44dc-afe6-7f95781a5062.jpg?1783924832"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/vow/164/kessig-flamebreather?utm_source=api"
+ },
  "khaaaaaaaaaaaannn!": {
   "name": "Khaaaaaaaaaaaannn!",
   "wanted": "Khaaaaaaaaaaaannn!",
@@ -12949,6 +13566,33 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/trk/155/khan-despot-by-design?utm_source=api"
+ },
+ "khenra spellspear // gitaxian spellstalker": {
+  "name": "Khenra Spellspear // Gitaxian Spellstalker",
+  "wanted": "Khenra Spellspear // Gitaxian Spellstalker",
+  "set": "mom",
+  "set_name": "March of the Machine",
+  "collector_number": "151",
+  "released": "2023-04-21",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{R}",
+  "cmc": 2.0,
+  "type_line": "Creature — Jackal Warrior // Creature — Phyrexian Jackal",
+  "color_identity": [
+   "R",
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/d/c/dc1454ce-bb49-4b4f-bbca-d77387fa4966.jpg?1783916992",
+   "large": "https://cards.scryfall.io/large/front/d/c/dc1454ce-bb49-4b4f-bbca-d77387fa4966.jpg?1783916992",
+   "small": "https://cards.scryfall.io/small/front/d/c/dc1454ce-bb49-4b4f-bbca-d77387fa4966.jpg?1783916992"
+  },
+  "back_image": {
+   "normal": "https://cards.scryfall.io/normal/back/d/c/dc1454ce-bb49-4b4f-bbca-d77387fa4966.jpg?1783916992",
+   "large": "https://cards.scryfall.io/large/back/d/c/dc1454ce-bb49-4b4f-bbca-d77387fa4966.jpg?1783916992",
+   "small": "https://cards.scryfall.io/small/back/d/c/dc1454ce-bb49-4b4f-bbca-d77387fa4966.jpg?1783916992"
+  },
+  "scryfall_uri": "https://scryfall.com/card/mom/151/khenra-spellspear-gitaxian-spellstalker?utm_source=api"
  },
  "kid loki": {
   "name": "Kid Loki",
@@ -14574,6 +15218,28 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/fra/263/marwyn-the-preserver?utm_source=api"
+ },
+ "mask of immolation": {
+  "name": "Mask of Immolation",
+  "wanted": "Mask of Immolation",
+  "set": "m20",
+  "set_name": "Core Set 2020",
+  "collector_number": "151",
+  "released": "2019-07-12",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{R}",
+  "cmc": 2.0,
+  "type_line": "Artifact — Equipment",
+  "color_identity": [
+   "R"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/b/e/be2f4165-f87f-454b-b955-e4477c864e95.jpg?1783932975",
+   "large": "https://cards.scryfall.io/large/front/b/e/be2f4165-f87f-454b-b955-e4477c864e95.jpg?1783932975",
+   "small": "https://cards.scryfall.io/small/front/b/e/be2f4165-f87f-454b-b955-e4477c864e95.jpg?1783932975"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/m20/151/mask-of-immolation?utm_source=api"
  },
  "masked meower": {
   "name": "Masked Meower",
@@ -16708,6 +17374,28 @@
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/mom/71/oracle-of-tragedy?utm_source=api"
  },
+ "orcish vandal": {
+  "name": "Orcish Vandal",
+  "wanted": "Orcish Vandal",
+  "set": "dom",
+  "set_name": "Dominaria",
+  "collector_number": "137",
+  "released": "2018-04-27",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{R}",
+  "cmc": 2.0,
+  "type_line": "Creature — Orc Warrior",
+  "color_identity": [
+   "R"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/6/1/6192b4ea-f781-4c56-89bc-530f5388b6b5.jpg?1783934990",
+   "large": "https://cards.scryfall.io/large/front/6/1/6192b4ea-f781-4c56-89bc-530f5388b6b5.jpg?1783934990",
+   "small": "https://cards.scryfall.io/small/front/6/1/6192b4ea-f781-4c56-89bc-530f5388b6b5.jpg?1783934990"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/dom/137/orcish-vandal?utm_source=api"
+ },
  "order of midnight // alter fate": {
   "name": "Order of Midnight // Alter Fate",
   "wanted": "Order of Midnight // Alter Fate",
@@ -17347,6 +18035,28 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/woe/64/picklock-prankster-free-the-fae?utm_source=api"
+ },
+ "piggy bank": {
+  "name": "Piggy Bank",
+  "wanted": "Piggy Bank",
+  "set": "dsk",
+  "set_name": "Duskmourn: House of Horror",
+  "collector_number": "148",
+  "released": "2024-09-27",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{R}",
+  "cmc": 2.0,
+  "type_line": "Artifact Creature — Boar Toy",
+  "color_identity": [
+   "R"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/5/5/55d35442-5ca0-4fd7-8ff1-b7347b3e6690.jpg?1783909465",
+   "large": "https://cards.scryfall.io/large/front/5/5/55d35442-5ca0-4fd7-8ff1-b7347b3e6690.jpg?1783909465",
+   "small": "https://cards.scryfall.io/small/front/5/5/55d35442-5ca0-4fd7-8ff1-b7347b3e6690.jpg?1783909465"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/dsk/148/piggy-bank?utm_source=api"
  },
  "pigment wrangler // striking palette": {
   "name": "Pigment Wrangler // Striking Palette",
@@ -18418,6 +19128,28 @@
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/war/212/rals-outburst?utm_source=api"
  },
+ "rally at the hornburg": {
+  "name": "Rally at the Hornburg",
+  "wanted": "Rally at the Hornburg",
+  "set": "ltr",
+  "set_name": "The Lord of the Rings: Tales of Middle-earth",
+  "collector_number": "142",
+  "released": "2023-06-23",
+  "rarity": "common",
+  "mana_cost": "{1}{R}",
+  "cmc": 2.0,
+  "type_line": "Sorcery",
+  "color_identity": [
+   "R"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/e/e/ee7292f7-1c7e-449c-9c52-7584d6a14c2c.jpg?1783916278",
+   "large": "https://cards.scryfall.io/large/front/e/e/ee7292f7-1c7e-449c-9c52-7584d6a14c2c.jpg?1783916278",
+   "small": "https://cards.scryfall.io/small/front/e/e/ee7292f7-1c7e-449c-9c52-7584d6a14c2c.jpg?1783916278"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/ltr/142/rally-at-the-hornburg?utm_source=api"
+ },
  "rally the monastery": {
   "name": "Rally the Monastery",
   "wanted": "Rally the Monastery",
@@ -18506,6 +19238,28 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/m20/153/rapacious-dragon?utm_source=api"
+ },
+ "ratcatcher trainee // pest problem": {
+  "name": "Ratcatcher Trainee // Pest Problem",
+  "wanted": "Ratcatcher Trainee // Pest Problem",
+  "set": "woe",
+  "set_name": "Wilds of Eldraine",
+  "collector_number": "144",
+  "released": "2023-09-08",
+  "rarity": "common",
+  "mana_cost": "{1}{R} // {2}{R}",
+  "cmc": 2.0,
+  "type_line": "Creature — Human Peasant // Instant — Adventure",
+  "color_identity": [
+   "R"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/7/f/7f4c0959-a107-4d61-9e51-256b2955f6ba.jpg?1783915090",
+   "large": "https://cards.scryfall.io/large/front/7/f/7f4c0959-a107-4d61-9e51-256b2955f6ba.jpg?1783915090",
+   "small": "https://cards.scryfall.io/small/front/7/f/7f4c0959-a107-4d61-9e51-256b2955f6ba.jpg?1783915090"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/woe/144/ratcatcher-trainee-pest-problem?utm_source=api"
  },
  "razorgrass ambush // razorgrass field": {
   "name": "Razorgrass Ambush // Razorgrass Field",
@@ -18600,6 +19354,28 @@
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/arc/22/reassembling-skeleton?utm_source=api"
  },
+ "reckless detective": {
+  "name": "Reckless Detective",
+  "wanted": "Reckless Detective",
+  "set": "mkm",
+  "set_name": "Murders at Karlov Manor",
+  "collector_number": "141",
+  "released": "2024-02-09",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{R}",
+  "cmc": 2.0,
+  "type_line": "Creature — Devil Detective",
+  "color_identity": [
+   "R"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/1/8/18da1a1d-e6ba-47e5-a545-0bacd427b782.jpg?1783912874",
+   "large": "https://cards.scryfall.io/large/front/1/8/18da1a1d-e6ba-47e5-a545-0bacd427b782.jpg?1783912874",
+   "small": "https://cards.scryfall.io/small/front/1/8/18da1a1d-e6ba-47e5-a545-0bacd427b782.jpg?1783912874"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/mkm/141/reckless-detective?utm_source=api"
+ },
  "reckless lackey": {
   "name": "Reckless Lackey",
   "wanted": "Reckless Lackey",
@@ -18621,6 +19397,28 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/otj/140/reckless-lackey?utm_source=api"
+ },
+ "reckless pyrosurfer": {
+  "name": "Reckless Pyrosurfer",
+  "wanted": "Reckless Pyrosurfer",
+  "set": "mh3",
+  "set_name": "Modern Horizons 3",
+  "collector_number": "133",
+  "released": "2024-06-14",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{R}",
+  "cmc": 2.0,
+  "type_line": "Creature — Human Scout",
+  "color_identity": [
+   "R"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/2/d/2d1bb8ac-7125-4537-b2da-e23a8c28df79.jpg?1783911268",
+   "large": "https://cards.scryfall.io/large/front/2/d/2d1bb8ac-7125-4537-b2da-e23a8c28df79.jpg?1783911268",
+   "small": "https://cards.scryfall.io/small/front/2/d/2d1bb8ac-7125-4537-b2da-e23a8c28df79.jpg?1783911268"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/mh3/133/reckless-pyrosurfer?utm_source=api"
  },
  "reckless wurm": {
   "name": "Reckless Wurm",
@@ -19311,6 +20109,28 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/xln/157/rigging-runner?utm_source=api"
+ },
+ "rimrock knight // boulder rush": {
+  "name": "Rimrock Knight // Boulder Rush",
+  "wanted": "Rimrock Knight // Boulder Rush",
+  "set": "eld",
+  "set_name": "Throne of Eldraine",
+  "collector_number": "137",
+  "released": "2019-10-04",
+  "rarity": "common",
+  "mana_cost": "{1}{R} // {R}",
+  "cmc": 2.0,
+  "type_line": "Creature — Dwarf Knight // Instant — Adventure",
+  "color_identity": [
+   "R"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/a/3/a3d13d84-01e4-4429-93db-e5afff811527.jpg?1783932619",
+   "large": "https://cards.scryfall.io/large/front/a/3/a3d13d84-01e4-4429-93db-e5afff811527.jpg?1783932619",
+   "small": "https://cards.scryfall.io/small/front/a/3/a3d13d84-01e4-4429-93db-e5afff811527.jpg?1783932619"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/eld/137/rimrock-knight-boulder-rush?utm_source=api"
  },
  "rip apart": {
   "name": "Rip Apart",
@@ -20339,6 +21159,28 @@
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/bro/37/scrapwork-cohort?utm_source=api"
  },
+ "scrapwork mutt": {
+  "name": "Scrapwork Mutt",
+  "wanted": "Scrapwork Mutt",
+  "set": "bro",
+  "set_name": "The Brothers' War",
+  "collector_number": "164",
+  "released": "2022-11-18",
+  "rarity": "common",
+  "mana_cost": "{2}",
+  "cmc": 2.0,
+  "type_line": "Artifact Creature — Dog",
+  "color_identity": [
+   "R"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/4/7/4742800a-4872-4c2d-b884-01e0ba16950c.jpg?1783920056",
+   "large": "https://cards.scryfall.io/large/front/4/7/4742800a-4872-4c2d-b884-01e0ba16950c.jpg?1783920056",
+   "small": "https://cards.scryfall.io/small/front/4/7/4742800a-4872-4c2d-b884-01e0ba16950c.jpg?1783920056"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/bro/164/scrapwork-mutt?utm_source=api"
+ },
  "scrounging skyray": {
   "name": "Scrounging Skyray",
   "wanted": "Scrounging Skyray",
@@ -21005,6 +21847,50 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/lea/174/shivan-dragon?utm_source=api"
+ },
+ "shock brigade": {
+  "name": "Shock Brigade",
+  "wanted": "Shock Brigade",
+  "set": "tdm",
+  "set_name": "Tarkir: Dragonstorm",
+  "collector_number": "120",
+  "released": "2025-04-11",
+  "rarity": "common",
+  "mana_cost": "{1}{R}",
+  "cmc": 2.0,
+  "type_line": "Creature — Goblin Soldier",
+  "color_identity": [
+   "R"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/6/6/66940466-8e9d-4a85-bfb0-e92189b7a121.jpg?1783907354",
+   "large": "https://cards.scryfall.io/large/front/6/6/66940466-8e9d-4a85-bfb0-e92189b7a121.jpg?1783907354",
+   "small": "https://cards.scryfall.io/small/front/6/6/66940466-8e9d-4a85-bfb0-e92189b7a121.jpg?1783907354"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/tdm/120/shock-brigade?utm_source=api"
+ },
+ "shocking sharpshooter": {
+  "name": "Shocking Sharpshooter",
+  "wanted": "Shocking Sharpshooter",
+  "set": "tdm",
+  "set_name": "Tarkir: Dragonstorm",
+  "collector_number": "121",
+  "released": "2025-04-11",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{R}",
+  "cmc": 2.0,
+  "type_line": "Creature — Human Archer",
+  "color_identity": [
+   "R"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/4/a/4a10342d-ca04-4d1e-bca9-79f531951a16.jpg?1783907353",
+   "large": "https://cards.scryfall.io/large/front/4/a/4a10342d-ca04-4d1e-bca9-79f531951a16.jpg?1783907353",
+   "small": "https://cards.scryfall.io/small/front/4/a/4a10342d-ca04-4d1e-bca9-79f531951a16.jpg?1783907353"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/tdm/121/shocking-sharpshooter?utm_source=api"
  },
  "shoreline looter": {
   "name": "Shoreline Looter",
@@ -21817,6 +22703,28 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/hob/112/snowslope-hunter?utm_source=api"
+ },
+ "sokenzan smelter": {
+  "name": "Sokenzan Smelter",
+  "wanted": "Sokenzan Smelter",
+  "set": "neo",
+  "set_name": "Kamigawa: Neon Dynasty",
+  "collector_number": "164",
+  "released": "2022-02-18",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{R}",
+  "cmc": 2.0,
+  "type_line": "Creature — Goblin Artificer",
+  "color_identity": [
+   "R"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/7/5/758724f9-93c9-4178-ae40-3fefc75a010e.jpg?1783923858",
+   "large": "https://cards.scryfall.io/large/front/7/5/758724f9-93c9-4178-ae40-3fefc75a010e.jpg?1783923858",
+   "small": "https://cards.scryfall.io/small/front/7/5/758724f9-93c9-4178-ae40-3fefc75a010e.jpg?1783923858"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/neo/164/sokenzan-smelter?utm_source=api"
  },
  "solitary sanctuary": {
   "name": "Solitary Sanctuary",
@@ -23153,6 +24061,50 @@
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/tdm/29/sunpearl-kirin?utm_source=api"
  },
+ "sunset strikemaster": {
+  "name": "Sunset Strikemaster",
+  "wanted": "Sunset Strikemaster",
+  "set": "tdm",
+  "set_name": "Tarkir: Dragonstorm",
+  "collector_number": "126",
+  "released": "2025-04-11",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{R}",
+  "cmc": 2.0,
+  "type_line": "Creature — Human Monk",
+  "color_identity": [
+   "R"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/f/8/f8f1a2f2-526d-4b2c-985b-0acfdc21a2ee.jpg?1783907352",
+   "large": "https://cards.scryfall.io/large/front/f/8/f8f1a2f2-526d-4b2c-985b-0acfdc21a2ee.jpg?1783907352",
+   "small": "https://cards.scryfall.io/small/front/f/8/f8f1a2f2-526d-4b2c-985b-0acfdc21a2ee.jpg?1783907352"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/tdm/126/sunset-strikemaster?utm_source=api"
+ },
+ "sunshot militia": {
+  "name": "Sunshot Militia",
+  "wanted": "Sunshot Militia",
+  "set": "lci",
+  "set_name": "The Lost Caverns of Ixalan",
+  "collector_number": "168",
+  "released": "2023-11-17",
+  "rarity": "common",
+  "mana_cost": "{1}{R}",
+  "cmc": 2.0,
+  "type_line": "Creature — Human Soldier",
+  "color_identity": [
+   "R"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/d/3/d3114f5c-21e9-43c3-abe3-3cf1da20916f.jpg?1783913754",
+   "large": "https://cards.scryfall.io/large/front/d/3/d3114f5c-21e9-43c3-abe3-3cf1da20916f.jpg?1783913754",
+   "small": "https://cards.scryfall.io/small/front/d/3/d3114f5c-21e9-43c3-abe3-3cf1da20916f.jpg?1783913754"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/lci/168/sunshot-militia?utm_source=api"
+ },
  "sunshower druid": {
   "name": "Sunshower Druid",
   "wanted": "Sunshower Druid",
@@ -23617,6 +24569,28 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/mb2/262/tenacious-pup?utm_source=api"
+ },
+ "terrapact intimidator": {
+  "name": "Terrapact Intimidator",
+  "wanted": "Terrapact Intimidator",
+  "set": "eoe",
+  "set_name": "Edge of Eternities",
+  "collector_number": "164",
+  "released": "2025-08-01",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{R}",
+  "cmc": 2.0,
+  "type_line": "Creature — Kavu Scout",
+  "color_identity": [
+   "R"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/1/3/13fe3358-fd68-4245-a2ad-aa9200cf4655.jpg?1783905945",
+   "large": "https://cards.scryfall.io/large/front/1/3/13fe3358-fd68-4245-a2ad-aa9200cf4655.jpg?1783905945",
+   "small": "https://cards.scryfall.io/small/front/1/3/13fe3358-fd68-4245-a2ad-aa9200cf4655.jpg?1783905945"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/eoe/164/terrapact-intimidator?utm_source=api"
  },
  "territorial bruntar": {
   "name": "Territorial Bruntar",
@@ -24156,6 +25130,28 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/trk/40/theres-coffee-in-that-nebula?utm_source=api"
+ },
+ "thermo-alchemist": {
+  "name": "Thermo-Alchemist",
+  "wanted": "Thermo-Alchemist",
+  "set": "emn",
+  "set_name": "Eldritch Moon",
+  "collector_number": "147",
+  "released": "2016-07-22",
+  "rarity": "common",
+  "mana_cost": "{1}{R}",
+  "cmc": 2.0,
+  "type_line": "Creature — Human Shaman",
+  "color_identity": [
+   "R"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/c/6/c6c194ea-32a5-4683-a6da-4a93d9b4722e.jpg?1783937451",
+   "large": "https://cards.scryfall.io/large/front/c/6/c6c194ea-32a5-4683-a6da-4a93d9b4722e.jpg?1783937451",
+   "small": "https://cards.scryfall.io/small/front/c/6/c6c194ea-32a5-4683-a6da-4a93d9b4722e.jpg?1783937451"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/emn/147/thermo-alchemist?utm_source=api"
  },
  "third path iconoclast": {
   "name": "Third Path Iconoclast",
@@ -25412,6 +26408,28 @@
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/vow/133/undead-butler?utm_source=api"
  },
+ "underworld rage-hound": {
+  "name": "Underworld Rage-Hound",
+  "wanted": "Underworld Rage-Hound",
+  "set": "thb",
+  "set_name": "Theros Beyond Death",
+  "collector_number": "163",
+  "released": "2020-01-24",
+  "rarity": "common",
+  "mana_cost": "{1}{R}",
+  "cmc": 2.0,
+  "type_line": "Creature — Elemental Dog",
+  "color_identity": [
+   "R"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/a/0/a04eef82-fd53-41f4-9c7e-28b9ac039032.jpg?1783931544",
+   "large": "https://cards.scryfall.io/large/front/a/0/a04eef82-fd53-41f4-9c7e-28b9ac039032.jpg?1783931544",
+   "small": "https://cards.scryfall.io/small/front/a/0/a04eef82-fd53-41f4-9c7e-28b9ac039032.jpg?1783931544"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/thb/163/underworld-rage-hound?utm_source=api"
+ },
  "unlucky witness": {
   "name": "Unlucky Witness",
   "wanted": "Unlucky Witness",
@@ -25743,6 +26761,28 @@
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/dsk/40/veteran-survivor?utm_source=api"
  },
+ "viashino pyromancer": {
+  "name": "Viashino Pyromancer",
+  "wanted": "Viashino Pyromancer",
+  "set": "m19",
+  "set_name": "Core Set 2019",
+  "collector_number": "166",
+  "released": "2018-07-13",
+  "rarity": "common",
+  "mana_cost": "{1}{R}",
+  "cmc": 2.0,
+  "type_line": "Creature — Lizard Wizard",
+  "color_identity": [
+   "R"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/a/8/a82fdb2f-b199-44ff-9615-90fc074cb8b0.jpg?1783934543",
+   "large": "https://cards.scryfall.io/large/front/a/8/a82fdb2f-b199-44ff-9615-90fc074cb8b0.jpg?1783934543",
+   "small": "https://cards.scryfall.io/small/front/a/8/a82fdb2f-b199-44ff-9615-90fc074cb8b0.jpg?1783934543"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/m19/166/viashino-pyromancer?utm_source=api"
+ },
  "vibrant outburst": {
   "name": "Vibrant Outburst",
   "wanted": "Vibrant Outburst",
@@ -26036,6 +27076,28 @@
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/eoe/125/voidforged-titan?utm_source=api"
  },
+ "volatile wanderglyph": {
+  "name": "Volatile Wanderglyph",
+  "wanted": "Volatile Wanderglyph",
+  "set": "lci",
+  "set_name": "The Lost Caverns of Ixalan",
+  "collector_number": "172",
+  "released": "2023-11-17",
+  "rarity": "common",
+  "mana_cost": "{1}{R}",
+  "cmc": 2.0,
+  "type_line": "Artifact Creature — Golem",
+  "color_identity": [
+   "R"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/2/1/2101921a-d26f-4a00-a0db-1b418f2e6b01.jpg?1783913753",
+   "large": "https://cards.scryfall.io/large/front/2/1/2101921a-d26f-4a00-a0db-1b418f2e6b01.jpg?1783913753",
+   "small": "https://cards.scryfall.io/small/front/2/1/2101921a-d26f-4a00-a0db-1b418f2e6b01.jpg?1783913753"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/lci/172/volatile-wanderglyph?utm_source=api"
+ },
  "voldaren epicure": {
   "name": "Voldaren Epicure",
   "wanted": "Voldaren Epicure",
@@ -26079,6 +27141,32 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/mid/167/voldaren-stinger?utm_source=api"
+ },
+ "voltaic visionary // volt-charged berserker": {
+  "name": "Voltaic Visionary // Volt-Charged Berserker",
+  "wanted": "Voltaic Visionary // Volt-Charged Berserker",
+  "set": "vow",
+  "set_name": "Innistrad: Crimson Vow",
+  "collector_number": "183",
+  "released": "2021-11-19",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{R}",
+  "cmc": 2.0,
+  "type_line": "Creature — Human Wizard // Creature — Human Berserker",
+  "color_identity": [
+   "R"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/a/8/a8b85386-462b-46f8-9412-fd47ed1dc1da.jpg?1783924827",
+   "large": "https://cards.scryfall.io/large/front/a/8/a8b85386-462b-46f8-9412-fd47ed1dc1da.jpg?1783924827",
+   "small": "https://cards.scryfall.io/small/front/a/8/a8b85386-462b-46f8-9412-fd47ed1dc1da.jpg?1783924827"
+  },
+  "back_image": {
+   "normal": "https://cards.scryfall.io/normal/back/a/8/a8b85386-462b-46f8-9412-fd47ed1dc1da.jpg?1783924827",
+   "large": "https://cards.scryfall.io/large/back/a/8/a8b85386-462b-46f8-9412-fd47ed1dc1da.jpg?1783924827",
+   "small": "https://cards.scryfall.io/small/back/a/8/a8b85386-462b-46f8-9412-fd47ed1dc1da.jpg?1783924827"
+  },
+  "scryfall_uri": "https://scryfall.com/card/vow/183/voltaic-visionary-volt-charged-berserker?utm_source=api"
  },
  "voltstorm angel": {
   "name": "Voltstorm Angel",
@@ -26993,6 +28081,28 @@
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/mh3/112/wurmcoil-larva?utm_source=api"
  },
+ "yavimaya steelcrusher": {
+  "name": "Yavimaya Steelcrusher",
+  "wanted": "Yavimaya Steelcrusher",
+  "set": "dmu",
+  "set_name": "Dominaria United",
+  "collector_number": "152",
+  "released": "2022-09-09",
+  "rarity": "common",
+  "mana_cost": "{1}{R}",
+  "cmc": 2.0,
+  "type_line": "Creature — Ape Warrior",
+  "color_identity": [
+   "R"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/2/5/25175622-7b68-4916-adf2-3bf2d82e8356.jpg?1783921307",
+   "large": "https://cards.scryfall.io/large/front/2/5/25175622-7b68-4916-adf2-3bf2d82e8356.jpg?1783921307",
+   "small": "https://cards.scryfall.io/small/front/2/5/25175622-7b68-4916-adf2-3bf2d82e8356.jpg?1783921307"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/dmu/152/yavimaya-steelcrusher?utm_source=api"
+ },
  "yoshimaru, scrappy stray": {
   "name": "Yoshimaru, Scrappy Stray",
   "wanted": "Yoshimaru, Scrappy Stray",
@@ -27124,6 +28234,28 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/mh2/110/young-necromancer?utm_source=api"
+ },
+ "young pyromancer": {
+  "name": "Young Pyromancer",
+  "wanted": "Young Pyromancer",
+  "set": "m14",
+  "set_name": "Magic 2014",
+  "collector_number": "163",
+  "released": "2013-07-19",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{R}",
+  "cmc": 2.0,
+  "type_line": "Creature — Human Shaman",
+  "color_identity": [
+   "R"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/e/3/e349c204-3a93-4bf7-b79a-5f5f261ea2d3.jpg?1783939908",
+   "large": "https://cards.scryfall.io/large/front/e/3/e349c204-3a93-4bf7-b79a-5f5f261ea2d3.jpg?1783939908",
+   "small": "https://cards.scryfall.io/small/front/e/3/e349c204-3a93-4bf7-b79a-5f5f261ea2d3.jpg?1783939908"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/m14/163/young-pyromancer?utm_source=api"
  },
  "young wolf": {
   "name": "Young Wolf",
@@ -27303,6 +28435,28 @@
   },
   "back_image": null,
   "scryfall_uri": "https://scryfall.com/card/lci/86/zoetic-glyph?utm_source=api"
+ },
+ "zookeeper mechan": {
+  "name": "Zookeeper Mechan",
+  "wanted": "Zookeeper Mechan",
+  "set": "eoe",
+  "set_name": "Edge of Eternities",
+  "collector_number": "170",
+  "released": "2025-08-01",
+  "rarity": "common",
+  "mana_cost": "{1}{R}",
+  "cmc": 2.0,
+  "type_line": "Artifact Creature — Robot",
+  "color_identity": [
+   "R"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/8/d/8d5cd0be-4337-4aba-a4f6-5adab7735a73.jpg?1783905942",
+   "large": "https://cards.scryfall.io/large/front/8/d/8d5cd0be-4337-4aba-a4f6-5adab7735a73.jpg?1783905942",
+   "small": "https://cards.scryfall.io/small/front/8/d/8d5cd0be-4337-4aba-a4f6-5adab7735a73.jpg?1783905942"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/eoe/170/zookeeper-mechan?utm_source=api"
  },
  "zulaport cutthroat": {
   "name": "Zulaport Cutthroat",

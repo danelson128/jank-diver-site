@@ -3,7 +3,7 @@
 Every Peasant tier list and set review video, oldest first, with what we have for it.
 `tools/video_status.py` makes this file from the repository. Do not edit it by hand.
 
-**48 videos. 25 on the site. 19 need the final tier list image. 1 needs a transcript.**
+**48 videos. 26 on the site. 18 need the final tier list image. 1 needs a transcript.**
 
 - **Tier list data:** *Export* is the file from the tier list tool. *From image* means the grades were rebuilt from the final tier list image.
 - **Final image:** a screenshot of the finished tier list, kept in `docs/tierlist-images/`.
@@ -21,7 +21,7 @@ Every Peasant tier list and set review video, oldest first, with what we have fo
 | 2026-01 ~ | [PEASANT Lorwyn Eclipsed Review · The Jank Tank Ep. 58](https://youtu.be/H5SIqLJxcAI) | — | — | — | — | No tier list: review from before the tier list format. |
 | 2026-01 ~ | [Once In A Blue Two · Peasant Cube Blue 2-Drop Creatures Tier List](https://youtu.be/-JDEvCo2RUY) | From image | [blue-2-drops-pool.webp](tierlist-images/blue-2-drops-pool.webp), [blue-2-drops.webp](tierlist-images/blue-2-drops.webp) | [blue-2-drops.txt](../transcripts/blue-2-drops.txt) | [page](https://jankdivergaming.com/tierlists/blue-2-drops/) |  |
 | 2026-02 ~ | [Paint It Black (ft. Blood Artist) · Peasant Cube Black 2-Drop Creatures Tier List](https://youtu.be/f44qbGNo9wM) | From image | [black-2-drops.webp](tierlist-images/black-2-drops.webp) | [black-2-drops.txt](../transcripts/black-2-drops.txt) | [page](https://jankdivergaming.com/tierlists/black-2-drops/) |  |
-| 2026-02 ~ | [Peasant Red 2-Drop Tier List -- Artifacts or Bust](https://youtu.be/J3GSoz-EzaI) | — | — | [red-2-drops.txt](../transcripts/red-2-drops.txt) | — | Needs the final tier list image. |
+| 2026-02 ~ | [Peasant Red 2-Drop Tier List -- Artifacts or Bust](https://youtu.be/J3GSoz-EzaI) | From image | [red-2-drops.webp](tierlist-images/red-2-drops.webp) | [red-2-drops.txt](../transcripts/red-2-drops.txt) | [page](https://jankdivergaming.com/tierlists/red-2-drops/) |  |
 | 2026-02 ~ | [On To Greener Pastures · Peasant Cube Green 2-Drop Creatures Tier List](https://youtu.be/Tu_YbmPov3k) | — | — | [green-2-drops.txt](../transcripts/green-2-drops.txt) | — | Needs the final tier list image. |
 | 2026-03 ~ | [TMN-Tier List: Ninja Turtles PEASANT Cube Review · The Jank Tank Ep. 62](https://youtu.be/erP-Kph-Vx4) | — | — | [tmnt-set-review.txt](../transcripts/tmnt-set-review.txt) | — | Needs the final tier list image. |
 | 2026-03 ~ | [Sifting Through Trash In Search Of Treasure · Peasant Cube Colorless Tier List](https://youtu.be/eTOQSOLd2DM) | — | — | [colorless.txt](../transcripts/colorless.txt) | — | Needs the final tier list image. |

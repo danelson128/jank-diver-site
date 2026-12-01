@@ -1,0 +1,528 @@
+{
+  "title": "Red 2-Drops",
+  "subtitle": "Jank Tank Tier Lists",
+  "exported": "2026-02-12T00:00:00.000Z",
+  "count": 52,
+  "cards": [
+    {
+      "name": "Choco-Comet",
+      "collector_number": "132",
+      "rarity": "uncommon",
+      "order": 0,
+      "tier": "S",
+      "mod": 0,
+      "grade": "S",
+      "rank": 1
+    },
+    {
+      "name": "Burning Prophet",
+      "collector_number": "104",
+      "rarity": "common",
+      "order": 1,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 34
+    },
+    {
+      "name": "Explosive Prodigy",
+      "collector_number": "136",
+      "rarity": "uncommon",
+      "order": 2,
+      "tier": "A",
+      "mod": 1,
+      "grade": "A+",
+      "rank": 4
+    },
+    {
+      "name": "Goblin Cratermaker",
+      "collector_number": "103",
+      "rarity": "uncommon",
+      "order": 3,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 32
+    },
+    {
+      "name": "Heartfire Immolator",
+      "collector_number": "201",
+      "rarity": "uncommon",
+      "order": 4,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 29
+    },
+    {
+      "name": "Yavimaya Steelcrusher",
+      "collector_number": "152",
+      "rarity": "common",
+      "order": 5,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 50
+    },
+    {
+      "name": "Embereth Shieldbreaker // Battle Display",
+      "collector_number": "792",
+      "rarity": "uncommon",
+      "order": 6,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 33
+    },
+    {
+      "name": "Amped Raptor",
+      "collector_number": "114",
+      "rarity": "uncommon",
+      "order": 7,
+      "tier": "S",
+      "mod": 1,
+      "grade": "S+",
+      "rank": 0
+    },
+    {
+      "name": "Ratcatcher Trainee // Pest Problem",
+      "collector_number": "144",
+      "rarity": "common",
+      "order": 8,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 27
+    },
+    {
+      "name": "Shock Brigade",
+      "collector_number": "120",
+      "rarity": "common",
+      "order": 9,
+      "tier": "B",
+      "mod": 0,
+      "grade": "B",
+      "rank": 17
+    },
+    {
+      "name": "Battle Cry Goblin",
+      "collector_number": "132",
+      "rarity": "uncommon",
+      "order": 10,
+      "tier": "B",
+      "mod": 0,
+      "grade": "B",
+      "rank": 15
+    },
+    {
+      "name": "Barbed Batterfist",
+      "collector_number": "121",
+      "rarity": "common",
+      "order": 11,
+      "tier": "B",
+      "mod": 1,
+      "grade": "B+",
+      "rank": 11
+    },
+    {
+      "name": "Hexgold Halberd",
+      "collector_number": "136",
+      "rarity": "uncommon",
+      "order": 12,
+      "tier": "B",
+      "mod": -1,
+      "grade": "B−",
+      "rank": 19
+    },
+    {
+      "name": "Mask of Immolation",
+      "collector_number": "151",
+      "rarity": "uncommon",
+      "order": 13,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 22
+    },
+    {
+      "name": "Horned Stoneseeker",
+      "collector_number": "138",
+      "rarity": "uncommon",
+      "order": 14,
+      "tier": "B",
+      "mod": 0,
+      "grade": "B",
+      "rank": 16
+    },
+    {
+      "name": "Ivora, Insatiable Heir",
+      "collector_number": "50",
+      "rarity": "uncommon",
+      "order": 15,
+      "tier": "A",
+      "mod": 1,
+      "grade": "A+",
+      "rank": 5
+    },
+    {
+      "name": "Rally at the Hornburg",
+      "collector_number": "142",
+      "rarity": "common",
+      "order": 16,
+      "tier": "B",
+      "mod": -1,
+      "grade": "B−",
+      "rank": 18
+    },
+    {
+      "name": "Goblin Instigator",
+      "collector_number": "282",
+      "rarity": "common",
+      "order": 17,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 21
+    },
+    {
+      "name": "Terrapact Intimidator",
+      "collector_number": "164",
+      "rarity": "uncommon",
+      "order": 18,
+      "tier": "A",
+      "mod": 0,
+      "grade": "A",
+      "rank": 6
+    },
+    {
+      "name": "Aether Chaser",
+      "collector_number": "76",
+      "rarity": "common",
+      "order": 19,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 23
+    },
+    {
+      "name": "Enterprising Scallywag",
+      "collector_number": "148",
+      "rarity": "uncommon",
+      "order": 20,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 26
+    },
+    {
+      "name": "Sokenzan Smelter",
+      "collector_number": "164",
+      "rarity": "uncommon",
+      "order": 21,
+      "tier": "S",
+      "mod": 0,
+      "grade": "S",
+      "rank": 2
+    },
+    {
+      "name": "Orcish Vandal",
+      "collector_number": "137",
+      "rarity": "common",
+      "order": 22,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 36
+    },
+    {
+      "name": "Sunshot Militia",
+      "collector_number": "168",
+      "rarity": "common",
+      "order": 23,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 30
+    },
+    {
+      "name": "Reckless Detective",
+      "collector_number": "141",
+      "rarity": "uncommon",
+      "order": 24,
+      "tier": "A",
+      "mod": 0,
+      "grade": "A",
+      "rank": 7
+    },
+    {
+      "name": "Scrapwork Mutt",
+      "collector_number": "164",
+      "rarity": "common",
+      "order": 25,
+      "tier": "A",
+      "mod": 0,
+      "grade": "A",
+      "rank": 8
+    },
+    {
+      "name": "Volatile Wanderglyph",
+      "collector_number": "172",
+      "rarity": "common",
+      "order": 26,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 37
+    },
+    {
+      "name": "Irreverent Gremlin",
+      "collector_number": "142",
+      "rarity": "uncommon",
+      "order": 27,
+      "tier": "B",
+      "mod": 1,
+      "grade": "B+",
+      "rank": 13
+    },
+    {
+      "name": "Flamecache Gecko",
+      "collector_number": "135",
+      "rarity": "uncommon",
+      "order": 28,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 25
+    },
+    {
+      "name": "Hobgoblin, Mantled Marauder",
+      "collector_number": "80",
+      "rarity": "uncommon",
+      "order": 29,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 31
+    },
+    {
+      "name": "Sunset Strikemaster",
+      "collector_number": "126",
+      "rarity": "uncommon",
+      "order": 30,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 46
+    },
+    {
+      "name": "Zookeeper Mechan",
+      "collector_number": "170",
+      "rarity": "common",
+      "order": 31,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 35
+    },
+    {
+      "name": "Brazen Collector",
+      "collector_number": "128",
+      "rarity": "uncommon",
+      "order": 32,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 49
+    },
+    {
+      "name": "Fire Sages",
+      "collector_number": "136",
+      "rarity": "uncommon",
+      "order": 33,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 48
+    },
+    {
+      "name": "Young Pyromancer",
+      "collector_number": "95",
+      "rarity": "uncommon",
+      "order": 34,
+      "tier": "B",
+      "mod": 1,
+      "grade": "B+",
+      "rank": 12
+    },
+    {
+      "name": "Coruscation Mage",
+      "collector_number": "131",
+      "rarity": "uncommon",
+      "order": 35,
+      "tier": "A",
+      "mod": -1,
+      "grade": "A−",
+      "rank": 9
+    },
+    {
+      "name": "Kessig Flamebreather",
+      "collector_number": "164",
+      "rarity": "common",
+      "order": 36,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 44
+    },
+    {
+      "name": "Khenra Spellspear // Gitaxian Spellstalker",
+      "collector_number": "151",
+      "rarity": "uncommon",
+      "order": 37,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 28
+    },
+    {
+      "name": "Electrostatic Infantry",
+      "collector_number": "122",
+      "rarity": "uncommon",
+      "order": 38,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 47
+    },
+    {
+      "name": "Thermo-Alchemist",
+      "collector_number": "174",
+      "rarity": "uncommon",
+      "order": 39,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 45
+    },
+    {
+      "name": "Piggy Bank",
+      "collector_number": "148",
+      "rarity": "uncommon",
+      "order": 40,
+      "tier": "A",
+      "mod": -1,
+      "grade": "A−",
+      "rank": 10
+    },
+    {
+      "name": "Careless Celebrant",
+      "collector_number": "129",
+      "rarity": "uncommon",
+      "order": 41,
+      "tier": "B",
+      "mod": -1,
+      "grade": "B−",
+      "rank": 20
+    },
+    {
+      "name": "Hobblefiend",
+      "collector_number": "152",
+      "rarity": "common",
+      "order": 42,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 51
+    },
+    {
+      "name": "Blood Aspirant",
+      "collector_number": "208",
+      "rarity": "common",
+      "order": 43,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 43
+    },
+    {
+      "name": "Shocking Sharpshooter",
+      "collector_number": "121",
+      "rarity": "uncommon",
+      "order": 44,
+      "tier": "S",
+      "mod": -1,
+      "grade": "S−",
+      "rank": 3
+    },
+    {
+      "name": "Reckless Pyrosurfer",
+      "collector_number": "133",
+      "rarity": "uncommon",
+      "order": 45,
+      "tier": "B",
+      "mod": 0,
+      "grade": "B",
+      "rank": 14
+    },
+    {
+      "name": "Cunning Coyote",
+      "collector_number": "118",
+      "rarity": "uncommon",
+      "order": 46,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 24
+    },
+    {
+      "name": "Viashino Pyromancer",
+      "collector_number": "634",
+      "rarity": "common",
+      "order": 47,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 38
+    },
+    {
+      "name": "Rimrock Knight // Boulder Rush",
+      "collector_number": "137",
+      "rarity": "common",
+      "order": 48,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 42
+    },
+    {
+      "name": "Belligerent Yearling",
+      "collector_number": "133",
+      "rarity": "uncommon",
+      "order": 49,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 41
+    },
+    {
+      "name": "Voltaic Visionary // Volt-Charged Berserker",
+      "collector_number": "183",
+      "rarity": "uncommon",
+      "order": 50,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 40
+    },
+    {
+      "name": "Underworld Rage-Hound",
+      "collector_number": "163",
+      "rarity": "common",
+      "order": 51,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 39
+    }
+  ]
+}
