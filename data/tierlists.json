@@ -176,5 +176,29 @@
     "youtube": "https://www.youtube.com/watch?v=Ch0Ny_IeTIw",
     "source": "image",
     "timestamps": true
+  },
+  {
+    "file": "red-3-drops.json",
+    "youtube": "https://www.youtube.com/watch?v=ZpSRmqn1Eu4",
+    "source": "image",
+    "timestamps": true
+  },
+  {
+    "file": "selesnya-guild-cards.json",
+    "youtube": "https://www.youtube.com/watch?v=c9X7BveYYp0",
+    "source": "image",
+    "timestamps": true
+  },
+  {
+    "file": "rakdos-guild-cards.json",
+    "youtube": "https://www.youtube.com/watch?v=CtdQg8a0EsQ",
+    "source": "image",
+    "timestamps": true
+  },
+  {
+    "file": "simic-guild-cards.json",
+    "youtube": "https://www.youtube.com/watch?v=KNkUTNFnYPM",
+    "source": "image",
+    "timestamps": true
   }
 ]

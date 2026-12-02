@@ -1,0 +1,498 @@
+{
+  "title": "Selesnya Guild Cards",
+  "subtitle": "Jank Tank Tier Lists",
+  "exported": "2026-05-22T00:00:00.000Z",
+  "count": 49,
+  "cards": [
+    {
+      "name": "Strength of the Harvest // Haven of the Harvest",
+      "collector_number": "258",
+      "rarity": "uncommon",
+      "order": 0,
+      "tier": "S",
+      "mod": 0,
+      "grade": "S",
+      "rank": 1
+    },
+    {
+      "name": "Kitchen Finks",
+      "collector_number": "229",
+      "rarity": "uncommon",
+      "order": 1,
+      "tier": "B",
+      "mod": 1,
+      "grade": "B+",
+      "rank": 3
+    },
+    {
+      "name": "Qasali Pridemage",
+      "collector_number": "75",
+      "rarity": "common",
+      "order": 2,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 38
+    },
+    {
+      "name": "Trostani's Summoner",
+      "collector_number": "110",
+      "rarity": "uncommon",
+      "order": 3,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 17
+    },
+    {
+      "name": "Good-Fortune Unicorn",
+      "collector_number": "201",
+      "rarity": "uncommon",
+      "order": 4,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 23
+    },
+    {
+      "name": "Veteran Beastrider",
+      "collector_number": "226",
+      "rarity": "uncommon",
+      "order": 5,
+      "tier": "A",
+      "mod": 0,
+      "grade": "A",
+      "rank": 2
+    },
+    {
+      "name": "Conclave Mentor",
+      "collector_number": "216",
+      "rarity": "uncommon",
+      "order": 6,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 12
+    },
+    {
+      "name": "Botanical Brawler",
+      "collector_number": "384",
+      "rarity": "uncommon",
+      "order": 7,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 18
+    },
+    {
+      "name": "Spider-Man India",
+      "collector_number": "151",
+      "rarity": "uncommon",
+      "order": 8,
+      "tier": "B",
+      "mod": 1,
+      "grade": "B+",
+      "rank": 4
+    },
+    {
+      "name": "Captured by Lagacs",
+      "collector_number": "188",
+      "rarity": "common",
+      "order": 9,
+      "tier": "B",
+      "mod": 0,
+      "grade": "B",
+      "rank": 5
+    },
+    {
+      "name": "Yotian Dissident",
+      "collector_number": "227",
+      "rarity": "uncommon",
+      "order": 10,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 10
+    },
+    {
+      "name": "Maja, Bretagard Protector",
+      "collector_number": "222",
+      "rarity": "uncommon",
+      "order": 11,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 20
+    },
+    {
+      "name": "Buried in the Garden",
+      "collector_number": "191",
+      "rarity": "uncommon",
+      "order": 12,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 29
+    },
+    {
+      "name": "Arcus Acolyte",
+      "collector_number": "185",
+      "rarity": "uncommon",
+      "order": 13,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 13
+    },
+    {
+      "name": "Renegade Rallier",
+      "collector_number": "133",
+      "rarity": "uncommon",
+      "order": 14,
+      "tier": "B",
+      "mod": 0,
+      "grade": "B",
+      "rank": 6
+    },
+    {
+      "name": "Pledge of Unity",
+      "collector_number": "210",
+      "rarity": "uncommon",
+      "order": 15,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 43
+    },
+    {
+      "name": "Haliya, Ascendant Cadet",
+      "collector_number": "218",
+      "rarity": "uncommon",
+      "order": 16,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 35
+    },
+    {
+      "name": "Burrowguard Mentor",
+      "collector_number": "206",
+      "rarity": "uncommon",
+      "order": 17,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 9
+    },
+    {
+      "name": "Cosmic Rebirth",
+      "collector_number": "28",
+      "rarity": "uncommon",
+      "order": 18,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 34
+    },
+    {
+      "name": "Trelasarra, Moon Dancer",
+      "collector_number": "236",
+      "rarity": "uncommon",
+      "order": 19,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 33
+    },
+    {
+      "name": "Sigardian Paladin",
+      "collector_number": "247",
+      "rarity": "uncommon",
+      "order": 20,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 45
+    },
+    {
+      "name": "Shanna, Sisay's Legacy",
+      "collector_number": "204",
+      "rarity": "uncommon",
+      "order": 21,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 32
+    },
+    {
+      "name": "Satyr Enchanter",
+      "collector_number": "223",
+      "rarity": "uncommon",
+      "order": 22,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 44
+    },
+    {
+      "name": "Queen Allenal of Ruadach",
+      "collector_number": "210",
+      "rarity": "uncommon",
+      "order": 23,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 42
+    },
+    {
+      "name": "Ironroot Warlord",
+      "collector_number": "209",
+      "rarity": "uncommon",
+      "order": 24,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 19
+    },
+    {
+      "name": "Fall of the Impostor",
+      "collector_number": "208",
+      "rarity": "uncommon",
+      "order": 25,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 31
+    },
+    {
+      "name": "Faithful Watchdog",
+      "collector_number": "185",
+      "rarity": "common",
+      "order": 26,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 14
+    },
+    {
+      "name": "Conclave Cavalier",
+      "collector_number": "173",
+      "rarity": "uncommon",
+      "order": 27,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 28
+    },
+    {
+      "name": "Dawnhart Wardens",
+      "collector_number": "216",
+      "rarity": "uncommon",
+      "order": 28,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 15
+    },
+    {
+      "name": "Kutzil, Malamet Exemplar",
+      "collector_number": "232",
+      "rarity": "uncommon",
+      "order": 29,
+      "tier": "S",
+      "mod": 0,
+      "grade": "S",
+      "rank": 0
+    },
+    {
+      "name": "Frodo Baggins",
+      "collector_number": "205",
+      "rarity": "uncommon",
+      "order": 30,
+      "tier": "B",
+      "mod": -1,
+      "grade": "B−",
+      "rank": 7
+    },
+    {
+      "name": "Huatli's Raptor",
+      "collector_number": "200",
+      "rarity": "uncommon",
+      "order": 31,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 39
+    },
+    {
+      "name": "Join the Dance",
+      "collector_number": "229",
+      "rarity": "uncommon",
+      "order": 32,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 21
+    },
+    {
+      "name": "Ledev Champion",
+      "collector_number": "186",
+      "rarity": "uncommon",
+      "order": 33,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 41
+    },
+    {
+      "name": "Murasa Rootgrazer",
+      "collector_number": "229",
+      "rarity": "uncommon",
+      "order": 34,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 40
+    },
+    {
+      "name": "Rinoa Heartilly",
+      "collector_number": "237",
+      "rarity": "uncommon",
+      "order": 35,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 37
+    },
+    {
+      "name": "Selesnya Charm",
+      "collector_number": "194",
+      "rarity": "uncommon",
+      "order": 36,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 30
+    },
+    {
+      "name": "Spider-Girl, Legacy Hero",
+      "collector_number": "149",
+      "rarity": "uncommon",
+      "order": 37,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 11
+    },
+    {
+      "name": "Avacyn's Pilgrim",
+      "collector_number": "170",
+      "rarity": "common",
+      "order": 38,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 16
+    },
+    {
+      "name": "Woodland Acolyte // Mend the Wilds",
+      "collector_number": "241",
+      "rarity": "uncommon",
+      "order": 39,
+      "tier": "B",
+      "mod": -1,
+      "grade": "B−",
+      "rank": 8
+    },
+    {
+      "name": "Web-Warriors",
+      "collector_number": "159",
+      "rarity": "uncommon",
+      "order": 40,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 27
+    },
+    {
+      "name": "Earth Kingdom Soldier",
+      "collector_number": "216",
+      "rarity": "common",
+      "order": 41,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 22
+    },
+    {
+      "name": "Travel Preparations",
+      "collector_number": "206",
+      "rarity": "common",
+      "order": 42,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 46
+    },
+    {
+      "name": "Dryad Militant",
+      "collector_number": "656",
+      "rarity": "uncommon",
+      "order": 43,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 25
+    },
+    {
+      "name": "Suki, Kyoshi Warrior",
+      "collector_number": "243",
+      "rarity": "uncommon",
+      "order": 44,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 36
+    },
+    {
+      "name": "Gallant Citizen",
+      "collector_number": "129",
+      "rarity": "common",
+      "order": 45,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 24
+    },
+    {
+      "name": "Strength of the Coalition",
+      "collector_number": "180",
+      "rarity": "uncommon",
+      "order": 46,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 26
+    },
+    {
+      "name": "Talisman of Unity",
+      "collector_number": "257",
+      "rarity": "uncommon",
+      "order": 47,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 47
+    },
+    {
+      "name": "Selesnya Signet",
+      "collector_number": "257",
+      "rarity": "common",
+      "order": 48,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 48
+    }
+  ]
+}

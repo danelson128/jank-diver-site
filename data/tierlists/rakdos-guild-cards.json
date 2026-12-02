@@ -1,0 +1,578 @@
+{
+  "title": "Rakdos Guild Cards",
+  "subtitle": "Jank Tank Tier Lists",
+  "exported": "2026-06-09T00:00:00.000Z",
+  "count": 57,
+  "cards": [
+    {
+      "name": "Judith, the Scourge Diva",
+      "collector_number": "185",
+      "rarity": "rare",
+      "order": 0,
+      "tier": "B",
+      "mod": 0,
+      "grade": "B",
+      "rank": 8
+    },
+    {
+      "name": "Rakdos Cackler",
+      "collector_number": "220",
+      "rarity": "uncommon",
+      "order": 1,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 54
+    },
+    {
+      "name": "Azra Oddsmaker",
+      "collector_number": "75",
+      "rarity": "uncommon",
+      "order": 2,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 16
+    },
+    {
+      "name": "Mayhem Devil",
+      "collector_number": "204",
+      "rarity": "uncommon",
+      "order": 3,
+      "tier": "S",
+      "mod": 1,
+      "grade": "S+",
+      "rank": 1
+    },
+    {
+      "name": "Bloodtithe Harvester",
+      "collector_number": "232",
+      "rarity": "uncommon",
+      "order": 4,
+      "tier": "S",
+      "mod": 0,
+      "grade": "S",
+      "rank": 2
+    },
+    {
+      "name": "Oni-Cult Anvil",
+      "collector_number": "230",
+      "rarity": "uncommon",
+      "order": 5,
+      "tier": "B",
+      "mod": 1,
+      "grade": "B+",
+      "rank": 6
+    },
+    {
+      "name": "Lagomos, Hand of Hatred",
+      "collector_number": "205",
+      "rarity": "uncommon",
+      "order": 6,
+      "tier": "B",
+      "mod": 0,
+      "grade": "B",
+      "rank": 9
+    },
+    {
+      "name": "Fire Covenant",
+      "collector_number": "54",
+      "rarity": "uncommon",
+      "order": 7,
+      "tier": "S",
+      "mod": 1,
+      "grade": "S+",
+      "rank": 0
+    },
+    {
+      "name": "Terminate",
+      "collector_number": "46",
+      "rarity": "common",
+      "order": 8,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 23
+    },
+    {
+      "name": "Stormclaw Rager",
+      "collector_number": "254",
+      "rarity": "uncommon",
+      "order": 9,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 18
+    },
+    {
+      "name": "Junkyard Genius",
+      "collector_number": "214",
+      "rarity": "uncommon",
+      "order": 10,
+      "tier": "B",
+      "mod": 1,
+      "grade": "B+",
+      "rank": 7
+    },
+    {
+      "name": "Juri, Master of the Revue",
+      "collector_number": "602",
+      "rarity": "uncommon",
+      "order": 11,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 19
+    },
+    {
+      "name": "Garna, Bloodfist of Keld",
+      "collector_number": "200",
+      "rarity": "uncommon",
+      "order": 12,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 47
+    },
+    {
+      "name": "Cranial Ram",
+      "collector_number": "180",
+      "rarity": "common",
+      "order": 13,
+      "tier": "B",
+      "mod": 1,
+      "grade": "B+",
+      "rank": 5
+    },
+    {
+      "name": "Bituminous Blast",
+      "collector_number": "34",
+      "rarity": "uncommon",
+      "order": 14,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 24
+    },
+    {
+      "name": "Sawblade Skinripper",
+      "collector_number": "231",
+      "rarity": "uncommon",
+      "order": 15,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 21
+    },
+    {
+      "name": "Rakdos Headliner",
+      "collector_number": "210",
+      "rarity": "uncommon",
+      "order": 16,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 40
+    },
+    {
+      "name": "Perforating Artist",
+      "collector_number": "124",
+      "rarity": "uncommon",
+      "order": 17,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 41
+    },
+    {
+      "name": "Garland, Knight of Cornelia // Chaos, the Endless",
+      "collector_number": "221",
+      "rarity": "uncommon",
+      "order": 18,
+      "tier": "B",
+      "mod": 0,
+      "grade": "B",
+      "rank": 10
+    },
+    {
+      "name": "Fireglass Mentor",
+      "collector_number": "213",
+      "rarity": "uncommon",
+      "order": 19,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 17
+    },
+    {
+      "name": "Fireblade Artist",
+      "collector_number": "172",
+      "rarity": "uncommon",
+      "order": 20,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 50
+    },
+    {
+      "name": "Unlicensed Disintegration",
+      "collector_number": "187",
+      "rarity": "uncommon",
+      "order": 21,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 25
+    },
+    {
+      "name": "Totentanz, Swarm Piper",
+      "collector_number": "216",
+      "rarity": "uncommon",
+      "order": 22,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 36
+    },
+    {
+      "name": "Terminal Agony",
+      "collector_number": "424",
+      "rarity": "common",
+      "order": 23,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 26
+    },
+    {
+      "name": "Slaughter-Priest of Mogis",
+      "collector_number": "227",
+      "rarity": "uncommon",
+      "order": 24,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 45
+    },
+    {
+      "name": "Disturbing Mirth",
+      "collector_number": "212",
+      "rarity": "uncommon",
+      "order": 25,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 20
+    },
+    {
+      "name": "Kardur's Vicious Return",
+      "collector_number": "217",
+      "rarity": "uncommon",
+      "order": 26,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 48
+    },
+    {
+      "name": "Kardur, Doomscourge",
+      "collector_number": "216",
+      "rarity": "uncommon",
+      "order": 27,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 49
+    },
+    {
+      "name": "Invasion of Azgol // Ashen Reaper",
+      "collector_number": "232",
+      "rarity": "uncommon",
+      "order": 28,
+      "tier": "B",
+      "mod": 0,
+      "grade": "B",
+      "rank": 11
+    },
+    {
+      "name": "Interceptor Mechan",
+      "collector_number": "220",
+      "rarity": "uncommon",
+      "order": 29,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 34
+    },
+    {
+      "name": "Swift Warkite",
+      "collector_number": "233",
+      "rarity": "uncommon",
+      "order": 30,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 42
+    },
+    {
+      "name": "Garna, the Bloodflame",
+      "collector_number": "194",
+      "rarity": "uncommon",
+      "order": 31,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 52
+    },
+    {
+      "name": "Forge Boss",
+      "collector_number": "189",
+      "rarity": "uncommon",
+      "order": 32,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 51
+    },
+    {
+      "name": "Body Dropper",
+      "collector_number": "168",
+      "rarity": "common",
+      "order": 33,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 44
+    },
+    {
+      "name": "Black Waltz No. 3",
+      "collector_number": "214",
+      "rarity": "uncommon",
+      "order": 34,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 43
+    },
+    {
+      "name": "Zoyowa Lava-Tongue",
+      "collector_number": "245",
+      "rarity": "uncommon",
+      "order": 35,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 22
+    },
+    {
+      "name": "Scarlet Spider, Kaine",
+      "collector_number": "143",
+      "rarity": "uncommon",
+      "order": 36,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 35
+    },
+    {
+      "name": "Rakdos Firewheeler",
+      "collector_number": "197",
+      "rarity": "uncommon",
+      "order": 37,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 27
+    },
+    {
+      "name": "Pyretic Rebirth",
+      "collector_number": "200",
+      "rarity": "uncommon",
+      "order": 38,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 15
+    },
+    {
+      "name": "Kalain, Reclusive Painter",
+      "collector_number": "225",
+      "rarity": "uncommon",
+      "order": 39,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 28
+    },
+    {
+      "name": "Gastal Thrillseeker",
+      "collector_number": "205",
+      "rarity": "uncommon",
+      "order": 40,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 29
+    },
+    {
+      "name": "At Knifepoint",
+      "collector_number": "193",
+      "rarity": "uncommon",
+      "order": 41,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 46
+    },
+    {
+      "name": "Angrath's Rampage",
+      "collector_number": "185",
+      "rarity": "uncommon",
+      "order": 42,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 32
+    },
+    {
+      "name": "Charforger",
+      "collector_number": "199",
+      "rarity": "uncommon",
+      "order": 43,
+      "tier": "B",
+      "mod": -1,
+      "grade": "B−",
+      "rank": 12
+    },
+    {
+      "name": "Munitions Expert",
+      "collector_number": "209",
+      "rarity": "uncommon",
+      "order": 44,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 37
+    },
+    {
+      "name": "Boggart Cursecrafter",
+      "collector_number": "206",
+      "rarity": "uncommon",
+      "order": 45,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 38
+    },
+    {
+      "name": "Eclipsed Boggart",
+      "collector_number": "217",
+      "rarity": "uncommon",
+      "order": 46,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 39
+    },
+    {
+      "name": "Murderous Redcap",
+      "collector_number": "192",
+      "rarity": "uncommon",
+      "order": 47,
+      "tier": "S",
+      "mod": -1,
+      "grade": "S−",
+      "rank": 3
+    },
+    {
+      "name": "Callous Sell-Sword // Burn Together",
+      "collector_number": "221",
+      "rarity": "uncommon",
+      "order": 48,
+      "tier": "B",
+      "mod": -1,
+      "grade": "B−",
+      "rank": 13
+    },
+    {
+      "name": "Angrath, Captain of Chaos",
+      "collector_number": "227",
+      "rarity": "uncommon",
+      "order": 49,
+      "tier": "B",
+      "mod": -1,
+      "grade": "B−",
+      "rank": 14
+    },
+    {
+      "name": "Zhao, Ruthless Admiral",
+      "collector_number": "252",
+      "rarity": "uncommon",
+      "order": 50,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 31
+    },
+    {
+      "name": "Pumpkin Bombardment",
+      "collector_number": "139",
+      "rarity": "common",
+      "order": 51,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 33
+    },
+    {
+      "name": "Footlight Fiend",
+      "collector_number": "216",
+      "rarity": "common",
+      "order": 52,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 53
+    },
+    {
+      "name": "Carnival // Carnage",
+      "collector_number": "222",
+      "rarity": "uncommon",
+      "order": 53,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 30
+    },
+    {
+      "name": "Bloodsoaked Insight // Sanguine Morass",
+      "collector_number": "252",
+      "rarity": "uncommon",
+      "order": 54,
+      "tier": "S",
+      "mod": -1,
+      "grade": "S−",
+      "rank": 4
+    },
+    {
+      "name": "Talisman of Indulgence",
+      "collector_number": "366",
+      "rarity": "uncommon",
+      "order": 55,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 55
+    },
+    {
+      "name": "Rakdos Signet",
+      "collector_number": "268",
+      "rarity": "common",
+      "order": 56,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 56
+    }
+  ]
+}

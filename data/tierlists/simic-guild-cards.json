@@ -1,0 +1,558 @@
+{
+  "title": "Simic Guild Cards",
+  "subtitle": "Jank Tank Tier Lists",
+  "exported": "2026-08-18T00:00:00.000Z",
+  "count": 55,
+  "cards": [
+    {
+      "name": "Scuttling Sentinel",
+      "collector_number": "42",
+      "rarity": "uncommon",
+      "order": 0,
+      "tier": "B",
+      "mod": 1,
+      "grade": "B+",
+      "rank": 6
+    },
+    {
+      "name": "Shardless Agent",
+      "collector_number": "104",
+      "rarity": "uncommon",
+      "order": 1,
+      "tier": "A",
+      "mod": 0,
+      "grade": "A",
+      "rank": 4
+    },
+    {
+      "name": "Coiling Oracle",
+      "collector_number": "8",
+      "rarity": "rare",
+      "order": 2,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 12
+    },
+    {
+      "name": "Brawn, Amadeus Cho",
+      "collector_number": "567",
+      "rarity": "uncommon",
+      "order": 3,
+      "tier": "A",
+      "mod": 1,
+      "grade": "A+",
+      "rank": 2
+    },
+    {
+      "name": "Trygon Prime",
+      "collector_number": "143",
+      "rarity": "uncommon",
+      "order": 4,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 13
+    },
+    {
+      "name": "Tatyova, Benthic Druid",
+      "collector_number": "206",
+      "rarity": "uncommon",
+      "order": 5,
+      "tier": "D",
+      "mod": -2,
+      "grade": "D⊘",
+      "rank": 54
+    },
+    {
+      "name": "Biomechan Engineer",
+      "collector_number": "213",
+      "rarity": "uncommon",
+      "order": 6,
+      "tier": "B",
+      "mod": 0,
+      "grade": "B",
+      "rank": 7
+    },
+    {
+      "name": "Skyserpent Seeker",
+      "collector_number": "420",
+      "rarity": "uncommon",
+      "order": 7,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 14
+    },
+    {
+      "name": "Growth Spiral",
+      "collector_number": "178",
+      "rarity": "common",
+      "order": 8,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 35
+    },
+    {
+      "name": "Ignis Scientia",
+      "collector_number": "227",
+      "rarity": "uncommon",
+      "order": 9,
+      "tier": "B",
+      "mod": -1,
+      "grade": "B−",
+      "rank": 9
+    },
+    {
+      "name": "Planar Genesis",
+      "collector_number": "198",
+      "rarity": "uncommon",
+      "order": 10,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 15
+    },
+    {
+      "name": "Proctor's Gaze",
+      "collector_number": "213",
+      "rarity": "uncommon",
+      "order": 11,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 16
+    },
+    {
+      "name": "Quandrix Cultivator",
+      "collector_number": "218",
+      "rarity": "uncommon",
+      "order": 12,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 24
+    },
+    {
+      "name": "Tatyova, Steward of Tides",
+      "collector_number": "222",
+      "rarity": "uncommon",
+      "order": 13,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 25
+    },
+    {
+      "name": "Silvan Reveler",
+      "collector_number": "163",
+      "rarity": "uncommon",
+      "order": 14,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 34
+    },
+    {
+      "name": "Repulsive Mutation",
+      "collector_number": "227",
+      "rarity": "uncommon",
+      "order": 15,
+      "tier": "A",
+      "mod": 2,
+      "grade": "A★",
+      "rank": 1
+    },
+    {
+      "name": "Trygon Predator",
+      "collector_number": "133",
+      "rarity": "uncommon",
+      "order": 16,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 17
+    },
+    {
+      "name": "Frilled Mystic",
+      "collector_number": "174",
+      "rarity": "uncommon",
+      "order": 17,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 37
+    },
+    {
+      "name": "Decisive Denial",
+      "collector_number": "177",
+      "rarity": "uncommon",
+      "order": 18,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 38
+    },
+    {
+      "name": "Quandrix Charm",
+      "collector_number": "217",
+      "rarity": "uncommon",
+      "order": 19,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 26
+    },
+    {
+      "name": "Simic Charm",
+      "collector_number": "195",
+      "rarity": "uncommon",
+      "order": 20,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 39
+    },
+    {
+      "name": "Merfolk Skydiver",
+      "collector_number": "205",
+      "rarity": "uncommon",
+      "order": 21,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 36
+    },
+    {
+      "name": "Maraleaf Pixie",
+      "collector_number": "196",
+      "rarity": "uncommon",
+      "order": 22,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 20
+    },
+    {
+      "name": "Cuboid Colony",
+      "collector_number": "183",
+      "rarity": "uncommon",
+      "order": 23,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 27
+    },
+    {
+      "name": "Sharktocrab",
+      "collector_number": "206",
+      "rarity": "uncommon",
+      "order": 24,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 40
+    },
+    {
+      "name": "Fractal Tender",
+      "collector_number": "190",
+      "rarity": "uncommon",
+      "order": 25,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 41
+    },
+    {
+      "name": "Ant-Man, Colony Commander",
+      "collector_number": "201",
+      "rarity": "uncommon",
+      "order": 26,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 28
+    },
+    {
+      "name": "Imoti, Celebrant of Bounty",
+      "collector_number": "280",
+      "rarity": "uncommon",
+      "order": 27,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 18
+    },
+    {
+      "name": "Lessons from Life",
+      "collector_number": "155",
+      "rarity": "uncommon",
+      "order": 28,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 10
+    },
+    {
+      "name": "Make Your Own Luck",
+      "collector_number": "218",
+      "rarity": "uncommon",
+      "order": 29,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 42
+    },
+    {
+      "name": "Urban Evolution",
+      "collector_number": "204",
+      "rarity": "uncommon",
+      "order": 30,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 53
+    },
+    {
+      "name": "Eureka Moment",
+      "collector_number": "184",
+      "rarity": "common",
+      "order": 31,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 43
+    },
+    {
+      "name": "Gretchen Titchwillow",
+      "collector_number": "223",
+      "rarity": "uncommon",
+      "order": 32,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 44
+    },
+    {
+      "name": "River Hoopoe",
+      "collector_number": "143",
+      "rarity": "uncommon",
+      "order": 33,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 29
+    },
+    {
+      "name": "Parcelbeast",
+      "collector_number": "199",
+      "rarity": "uncommon",
+      "order": 34,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 19
+    },
+    {
+      "name": "Kiora's Follower",
+      "collector_number": "150",
+      "rarity": "uncommon",
+      "order": 35,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 45
+    },
+    {
+      "name": "Hermitic Herbalist",
+      "collector_number": "226",
+      "rarity": "uncommon",
+      "order": 36,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 11
+    },
+    {
+      "name": "Kishla Skimmer",
+      "collector_number": "201",
+      "rarity": "uncommon",
+      "order": 37,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 21
+    },
+    {
+      "name": "Auroral Procession",
+      "collector_number": "169",
+      "rarity": "uncommon",
+      "order": 38,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 30
+    },
+    {
+      "name": "Vilespawn Spider",
+      "collector_number": "250",
+      "rarity": "uncommon",
+      "order": 39,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 31
+    },
+    {
+      "name": "Winterthorn Blessing",
+      "collector_number": "251",
+      "rarity": "uncommon",
+      "order": 40,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 32
+    },
+    {
+      "name": "Oblivious Bookworm",
+      "collector_number": "225",
+      "rarity": "uncommon",
+      "order": 41,
+      "tier": "A",
+      "mod": 0,
+      "grade": "A",
+      "rank": 5
+    },
+    {
+      "name": "Lilysplash Mentor",
+      "collector_number": "222",
+      "rarity": "uncommon",
+      "order": 42,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 46
+    },
+    {
+      "name": "Wavesifter",
+      "collector_number": "217",
+      "rarity": "common",
+      "order": 43,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 33
+    },
+    {
+      "name": "Combine Chrysalis",
+      "collector_number": "191",
+      "rarity": "uncommon",
+      "order": 44,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 22
+    },
+    {
+      "name": "Neoform",
+      "collector_number": "206",
+      "rarity": "uncommon",
+      "order": 45,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 47
+    },
+    {
+      "name": "Colossal Skyturtle",
+      "collector_number": "216",
+      "rarity": "uncommon",
+      "order": 46,
+      "tier": "B",
+      "mod": 0,
+      "grade": "B",
+      "rank": 8
+    },
+    {
+      "name": "Kiora, Behemoth Beckoner",
+      "collector_number": "232",
+      "rarity": "uncommon",
+      "order": 47,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 48
+    },
+    {
+      "name": "Ant-Man, Reformed Rogue",
+      "collector_number": "739",
+      "rarity": "uncommon",
+      "order": 48,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 23
+    },
+    {
+      "name": "Ongoing Investigation",
+      "collector_number": "77",
+      "rarity": "uncommon",
+      "order": 49,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 49
+    },
+    {
+      "name": "Whirlwing Stormbrood // Dynamic Soar",
+      "collector_number": "234",
+      "rarity": "uncommon",
+      "order": 50,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 50
+    },
+    {
+      "name": "Joint Exploration",
+      "collector_number": "56",
+      "rarity": "uncommon",
+      "order": 51,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 51
+    },
+    {
+      "name": "Mirkwood Nurturer",
+      "collector_number": "160",
+      "rarity": "common",
+      "order": 52,
+      "tier": "A",
+      "mod": 0,
+      "grade": "A",
+      "rank": 3
+    },
+    {
+      "name": "Thranduil, Sindarin Liege // Silvan Rally",
+      "collector_number": "166",
+      "rarity": "uncommon",
+      "order": 53,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 52
+    },
+    {
+      "name": "Drowner of Truth // Drowned Jungle",
+      "collector_number": "253",
+      "rarity": "uncommon",
+      "order": 54,
+      "tier": "S",
+      "mod": 0,
+      "grade": "S",
+      "rank": 0
+    }
+  ]
+}

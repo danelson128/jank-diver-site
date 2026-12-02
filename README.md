@@ -85,6 +85,7 @@ When a tier list has no export, it is rebuilt from the final tier list image (`d
 - **+ and −:** from the card's position in its tier, left to right: the left third is +, the right third is −. A tier with one or two cards gets no + or −.
 - **The transcript can change + and −** only when the hosts agree ("top of B", "bottom of C", "high C", "low A") and it matches where the card is in the image. "Top" and "bottom" mean the upper or lower part of the tier, not only the first or last card. One host's opinion that does not match the image does not change the grade.
 - **Printings:** for Through the Omenpaths cards, use the Spider-Man printing.
+- **Screenshots from the tier list tool itself** show + and − directly: thin divider lines split each tier into +, plain and − groups (cards flow left to right, row by row, and a divider can fall unseen at a line break), ★ marks a + card and ⊘ a − card. Use those groups instead of position.
 
 ## Card timestamps
 

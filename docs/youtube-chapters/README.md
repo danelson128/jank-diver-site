@@ -37,6 +37,10 @@ Each `.txt` file in this folder is a list of chapters for one video: one line pe
 | [Gruul War Crimes (Gruul)](https://youtu.be/TAOkvxklXVQ) | `gruul-guild-cards.txt` |
 | [The Bouncy House of Doom (Blue 3-Drop Creatures)](https://youtu.be/Qbu_bl4L2DA) | `blue-3-drops.txt` |
 | [Which Secrets of Strixhaven Cards Make The Grade? (Jank Tank Ep. 66)](https://youtu.be/Ch0Ny_IeTIw) | `secrets-of-strixhaven-set-review.txt` |
+| [Pingers, Flingers, and Broken Goblins Galore (Red 3-Drop Creatures)](https://youtu.be/ZpSRmqn1Eu4) | `red-3-drops.txt` |
+| [A Token Attempt At Ranking GW Cards (Selesnya)](https://youtu.be/c9X7BveYYp0) | `selesnya-guild-cards.txt` |
+| [Rakdos Is Cracked In Half (Rakdos)](https://youtu.be/CtdQg8a0EsQ) | `rakdos-guild-cards.txt` |
+| [Go Big Or Go Home (Simic)](https://youtu.be/KNkUTNFnYPM) | `simic-guild-cards.txt` |
 
 **Some videos already have chapters on YouTube** (for example Reality Fracture, The Hobbit and Orzhov). They seem to be YouTube's automatic chapters: the card names are spelled loosely, and in long videos the times drift several minutes away from where each card is actually introduced. The files here replace them with exact times.
 

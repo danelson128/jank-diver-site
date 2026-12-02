@@ -1,0 +1,508 @@
+{
+  "title": "Red 3-Drop Creatures",
+  "subtitle": "Jank Tank Tier Lists",
+  "exported": "2026-05-07T00:00:00.000Z",
+  "count": 50,
+  "cards": [
+    {
+      "name": "Toggo, Goblin Weaponsmith",
+      "collector_number": "204",
+      "rarity": "uncommon",
+      "order": 0,
+      "tier": "B",
+      "mod": -1,
+      "grade": "B−",
+      "rank": 14
+    },
+    {
+      "name": "Imperial Recruiter",
+      "collector_number": "113",
+      "rarity": "uncommon",
+      "order": 1,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 31
+    },
+    {
+      "name": "Fire Imp",
+      "collector_number": "126",
+      "rarity": "uncommon",
+      "order": 2,
+      "tier": "A",
+      "mod": 0,
+      "grade": "A",
+      "rank": 3
+    },
+    {
+      "name": "Samurai's Katana",
+      "collector_number": "154",
+      "rarity": "uncommon",
+      "order": 3,
+      "tier": "S",
+      "mod": 0,
+      "grade": "S",
+      "rank": 1
+    },
+    {
+      "name": "Spiteful Prankster",
+      "collector_number": "26",
+      "rarity": "uncommon",
+      "order": 4,
+      "tier": "B",
+      "mod": 0,
+      "grade": "B",
+      "rank": 9
+    },
+    {
+      "name": "Anax, Hardened in the Forge",
+      "collector_number": "204",
+      "rarity": "uncommon",
+      "order": 5,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 48
+    },
+    {
+      "name": "Hordeling Outburst",
+      "collector_number": "111",
+      "rarity": "uncommon",
+      "order": 6,
+      "tier": "B",
+      "mod": 0,
+      "grade": "B",
+      "rank": 10
+    },
+    {
+      "name": "Weftstalker Ardent",
+      "collector_number": "169",
+      "rarity": "uncommon",
+      "order": 7,
+      "tier": "A",
+      "mod": 1,
+      "grade": "A+",
+      "rank": 2
+    },
+    {
+      "name": "Molten Gatekeeper",
+      "collector_number": "128",
+      "rarity": "common",
+      "order": 8,
+      "tier": "B",
+      "mod": 1,
+      "grade": "B+",
+      "rank": 6
+    },
+    {
+      "name": "Gut, True Soul Zealot",
+      "collector_number": "180",
+      "rarity": "uncommon",
+      "order": 9,
+      "tier": "S",
+      "mod": 0,
+      "grade": "S",
+      "rank": 0
+    },
+    {
+      "name": "Anep, Vizier of Hazoret",
+      "collector_number": "46",
+      "rarity": "uncommon",
+      "order": 10,
+      "tier": "A",
+      "mod": -1,
+      "grade": "A−",
+      "rank": 4
+    },
+    {
+      "name": "Ahn-Crop Crasher",
+      "collector_number": "117",
+      "rarity": "uncommon",
+      "order": 11,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 15
+    },
+    {
+      "name": "Tibalt, Rakish Instigator",
+      "collector_number": "146",
+      "rarity": "uncommon",
+      "order": 12,
+      "tier": "B",
+      "mod": 0,
+      "grade": "B",
+      "rank": 11
+    },
+    {
+      "name": "Superior Foes of Spider-Man",
+      "collector_number": "96",
+      "rarity": "uncommon",
+      "order": 13,
+      "tier": "B",
+      "mod": 0,
+      "grade": "B",
+      "rank": 8
+    },
+    {
+      "name": "Skittering Precursor",
+      "collector_number": "137",
+      "rarity": "uncommon",
+      "order": 14,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 16
+    },
+    {
+      "name": "Reckless Bushwhacker",
+      "collector_number": "116",
+      "rarity": "uncommon",
+      "order": 15,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 46
+    },
+    {
+      "name": "Plundering Barbarian",
+      "collector_number": "158",
+      "rarity": "common",
+      "order": 16,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 22
+    },
+    {
+      "name": "Guttersnipe",
+      "collector_number": "196",
+      "rarity": "uncommon",
+      "order": 17,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 49
+    },
+    {
+      "name": "Grishnákh, Brash Instigator",
+      "collector_number": "134",
+      "rarity": "uncommon",
+      "order": 18,
+      "tier": "B",
+      "mod": -1,
+      "grade": "B−",
+      "rank": 12
+    },
+    {
+      "name": "Glimpse the Impossible",
+      "collector_number": "124",
+      "rarity": "common",
+      "order": 19,
+      "tier": "B",
+      "mod": 1,
+      "grade": "B+",
+      "rank": 7
+    },
+    {
+      "name": "Giant Cindermaw",
+      "collector_number": "136",
+      "rarity": "uncommon",
+      "order": 20,
+      "tier": "B",
+      "mod": -1,
+      "grade": "B−",
+      "rank": 13
+    },
+    {
+      "name": "Book of Mazarbul",
+      "collector_number": "116",
+      "rarity": "uncommon",
+      "order": 21,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 17
+    },
+    {
+      "name": "Bogardan Dragonheart",
+      "collector_number": "120",
+      "rarity": "common",
+      "order": 22,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 43
+    },
+    {
+      "name": "Valduk, Keeper of the Flame",
+      "collector_number": "148",
+      "rarity": "uncommon",
+      "order": 23,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 44
+    },
+    {
+      "name": "Thopter Engineer",
+      "collector_number": "165",
+      "rarity": "uncommon",
+      "order": 24,
+      "tier": "B",
+      "mod": 1,
+      "grade": "B+",
+      "rank": 5
+    },
+    {
+      "name": "Stromkirk Occultist",
+      "collector_number": "146",
+      "rarity": "rare",
+      "order": 25,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 24
+    },
+    {
+      "name": "Skophos Reaver",
+      "collector_number": "140",
+      "rarity": "common",
+      "order": 26,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 25
+    },
+    {
+      "name": "Queen Brahne",
+      "collector_number": "149",
+      "rarity": "uncommon",
+      "order": 27,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 47
+    },
+    {
+      "name": "Magmakin Artillerist",
+      "collector_number": "137",
+      "rarity": "common",
+      "order": 28,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 42
+    },
+    {
+      "name": "Goblin Surprise",
+      "collector_number": "16",
+      "rarity": "uncommon",
+      "order": 29,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 41
+    },
+    {
+      "name": "General Kreat, the Boltbringer",
+      "collector_number": "48",
+      "rarity": "uncommon",
+      "order": 30,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 26
+    },
+    {
+      "name": "Founding of Omashu",
+      "collector_number": "116",
+      "rarity": "uncommon",
+      "order": 31,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 40
+    },
+    {
+      "name": "Crime Novelist",
+      "collector_number": "121",
+      "rarity": "uncommon",
+      "order": 32,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 39
+    },
+    {
+      "name": "Arcbound Tracker",
+      "collector_number": "112",
+      "rarity": "common",
+      "order": 33,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 27
+    },
+    {
+      "name": "Bolt Hound",
+      "collector_number": "131",
+      "rarity": "uncommon",
+      "order": 34,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 45
+    },
+    {
+      "name": "Captain Lannery Storm",
+      "collector_number": "158",
+      "rarity": "rare",
+      "order": 35,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 20
+    },
+    {
+      "name": "Cleon, Merry Champion",
+      "collector_number": "47",
+      "rarity": "uncommon",
+      "order": 36,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 21
+    },
+    {
+      "name": "Dreamstalker Manticore",
+      "collector_number": "131",
+      "rarity": "uncommon",
+      "order": 37,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 36
+    },
+    {
+      "name": "Fear of Being Hunted",
+      "collector_number": "134",
+      "rarity": "uncommon",
+      "order": 38,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 38
+    },
+    {
+      "name": "Furnace Punisher",
+      "collector_number": "132",
+      "rarity": "uncommon",
+      "order": 39,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 28
+    },
+    {
+      "name": "Gearbane Orangutan",
+      "collector_number": "129",
+      "rarity": "common",
+      "order": 40,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 23
+    },
+    {
+      "name": "Gila Courser",
+      "collector_number": "124",
+      "rarity": "uncommon",
+      "order": 41,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 29
+    },
+    {
+      "name": "Harnesser of Storms",
+      "collector_number": "137",
+      "rarity": "uncommon",
+      "order": 42,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 37
+    },
+    {
+      "name": "Plundering Pirate",
+      "collector_number": "160",
+      "rarity": "common",
+      "order": 43,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 35
+    },
+    {
+      "name": "Prickly Pair",
+      "collector_number": "137",
+      "rarity": "common",
+      "order": 44,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 34
+    },
+    {
+      "name": "Scalestorm Summoner",
+      "collector_number": "144",
+      "rarity": "uncommon",
+      "order": 45,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 19
+    },
+    {
+      "name": "Scytheclaw Raptor",
+      "collector_number": "165",
+      "rarity": "uncommon",
+      "order": 46,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 32
+    },
+    {
+      "name": "Valor Singer",
+      "collector_number": "165",
+      "rarity": "common",
+      "order": 47,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 33
+    },
+    {
+      "name": "Weaver of Lightning",
+      "collector_number": "149",
+      "rarity": "uncommon",
+      "order": 48,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 18
+    },
+    {
+      "name": "Zurgo's Vanguard",
+      "collector_number": "133",
+      "rarity": "uncommon",
+      "order": 49,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 30
+    }
+  ]
+}
