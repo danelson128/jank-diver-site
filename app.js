@@ -43,7 +43,7 @@
   const tsLink = (list, card, label = "") => {
     const t = cardTime(list, card);
     return t == null || !list.youtube ? "" :
-      `<a class="ts" href="${ytWatch(list.youtube, t)}" target="_blank" rel="noopener" title="Watch ${esc(card.name)} in the review">▶ ${label}${fmtTime(t)}</a>`;
+      `<a class="ts" href="${ytWatch(list.youtube, t)}" target="_blank" rel="noopener" data-v="${list.youtube}" data-t="${t}" title="Play ${esc(card.name)} in the review">▶ ${label}${fmtTime(t)}</a>`;
   };
   const ytThumb = (id) => `https://i.ytimg.com/vi/${id}/mqdefault.jpg`;
 
@@ -404,24 +404,21 @@
         ${list.youtube
           ? `<a class="yt" href="${ytWatch(list.youtube)}" target="_blank" rel="noopener">▶ Watch</a>
              <span>${esc(list.videoTitle || list.title)}</span>
-             <button class="btn-outline" style="margin-left:auto;font-size:.95rem;padding:4px 12px" id="embed-toggle">Play here</button>`
+             <button class="btn-outline" style="margin-left:auto;font-size:.95rem;padding:4px 12px" id="embed-toggle">${P.list === list ? "Close player" : "Play here"}</button>`
           : `<span class="muted">Video coming soon.</span>`}
         ${list.description ? `<span class="muted">${esc(list.description)}</span>` : ""}
       </div>
-      <div id="embed-slot"></div>
+      <div id="embed-slot" class="embed-slot${P.list === list ? " open" : ""}">${P.list === list ? `<div class="embed-space"></div>` : ""}</div>
       ${mode === "order" ? orderHTML : `<div class="board">${rowsHTML}</div>`}
       <div class="legend" style="margin-top:10px">${rarities.map((r) => `<span style="--c:var(--r-${r})">${r}</span>`).join("")}</div>`;
 
     document.getElementById("list-picker").addEventListener("change", (e) => {
       location.hash = `#/tierlist/${e.target.value}${mode === "cards" ? "" : `?view=${mode}`}`;
     });
+    state.current = list;
     const toggle = document.getElementById("embed-toggle");
-    if (toggle) toggle.addEventListener("click", () => {
-      const slot = document.getElementById("embed-slot");
-      const open = !slot.innerHTML;
-      slot.innerHTML = open ? `<div class="embed-wrap"><iframe src="https://www.youtube-nocookie.com/embed/${list.youtube}?autoplay=1" title="${esc(list.title)} video" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>` : "";
-      toggle.textContent = open ? "Close player" : "Play here";
-    });
+    if (toggle) toggle.addEventListener("click", () => (P.list === list ? closePlayer() : playAt(list, null)));
+    if (P.list === list) attachPlayer();
 
     // Dim cards that do not match the in-list search or the rarity filter.
     const input = document.getElementById("in-list");
@@ -457,7 +454,7 @@
         <a href="#/tierlist/${list.slug}?card=${encodeURIComponent(card.name)}">${esc(list.title)}</a>
         <span class="date">${fmtDate(list.date, list.dateApprox)}</span>
         ${!list.youtube ? `<span class="date">video coming soon</span>`
-          : cardTime(list, card) != null ? `<a class="watch" href="${ytWatch(list.youtube, cardTime(list, card))}" target="_blank" rel="noopener">▶ Watch review at ${fmtTime(cardTime(list, card))}</a>`
+          : cardTime(list, card) != null ? `<a class="watch" href="${ytWatch(list.youtube, cardTime(list, card))}" target="_blank" rel="noopener" data-v="${list.youtube}" data-t="${cardTime(list, card)}">▶ Watch review at ${fmtTime(cardTime(list, card))}</a>`
           : `<a class="watch" href="${ytWatch(list.youtube)}" target="_blank" rel="noopener">▶ Watch review</a>`}
       </div>`).join("");
   }
@@ -566,6 +563,141 @@
     });
   }
 
+  /* ---------- Video player on the tier list page ---------- */
+  // One YouTube player for the open tier list. It sits over the placeholder under the
+  // watch bar (#embed-slot .embed-space). When that placeholder scrolls out of view, the
+  // player docks: bottom right on desktop, full width at the bottom on phones. It lives
+  // outside #app, so switching between the Cards, Names and Episode order views keeps it
+  // playing. Timestamp links seek it instead of opening YouTube (a normal click only;
+  // Ctrl/Cmd-click and middle-click still open YouTube).
+
+  const P = { list: null, yt: null, ready: false, pending: null, docked: false, io: null };
+  const playerEl = document.createElement("div");
+  playerEl.className = "player";
+  playerEl.hidden = true;
+  playerEl.innerHTML = `
+    <div class="player-bar">
+      <span class="player-title"></span>
+      <a class="player-yt" target="_blank" rel="noopener" title="Open on YouTube">YouTube</a>
+      <button type="button" class="player-close" aria-label="Close player" title="Close player">✕</button>
+    </div>
+    <div class="player-frame"></div>`;
+  document.body.appendChild(playerEl);
+  const frame = playerEl.querySelector(".player-frame");
+  playerEl.querySelector(".player-close").addEventListener("click", () => closePlayer());
+  // Keep the YouTube link at the current moment of the video.
+  playerEl.querySelector(".player-yt").addEventListener("click", (e) => {
+    const t = P.ready && P.yt?.getCurrentTime ? Math.floor(P.yt.getCurrentTime()) : null;
+    e.currentTarget.href = ytWatch(P.list.youtube, t);
+  });
+
+  // The YouTube IFrame API, loaded the first time the player opens. null if it fails.
+  let ytApi = null;
+  const loadYT = () => ytApi || (ytApi = new Promise((resolve) => {
+    if (window.YT?.Player) return resolve(window.YT);
+    const prev = window.onYouTubeIframeAPIReady;
+    window.onYouTubeIframeAPIReady = () => { prev?.(); resolve(window.YT); };
+    const s = document.createElement("script");
+    s.src = "https://www.youtube.com/iframe_api";
+    s.onerror = () => resolve(null);
+    document.head.appendChild(s);
+    setTimeout(() => resolve(window.YT?.Player ? window.YT : null), 8000);
+  }));
+
+  // Without the API: a plain embed. Seeking reloads it at the new time.
+  const plainEmbed = (t) => {
+    frame.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${P.list.youtube}?autoplay=1&playsinline=1&rel=0${t ? `&start=${t}` : ""}" title="${esc(P.list.title)} video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
+  };
+
+  function playAt(list, t) {
+    if (P.list === list) {
+      if (t == null) return;
+      if (P.yt && P.ready) { P.yt.seekTo(t, true); P.yt.playVideo(); }
+      else if (P.yt) P.pending = t;
+      else plainEmbed(t);
+      return;
+    }
+    closePlayer();
+    P.list = list;
+    playerEl.querySelector(".player-title").textContent = list.title;
+    playerEl.querySelector(".player-yt").href = ytWatch(list.youtube);
+    frame.innerHTML = `<div class="player-target"></div>`;
+    const slot = document.getElementById("embed-slot");
+    if (slot) { slot.classList.add("open"); slot.innerHTML = `<div class="embed-space"></div>`; }
+    const toggle = document.getElementById("embed-toggle");
+    if (toggle) toggle.textContent = "Close player";
+    playerEl.hidden = false;
+    attachPlayer();
+    loadYT().then((YT) => {
+      if (P.list !== list) return;
+      if (!YT) return plainEmbed(t);
+      P.yt = new YT.Player(frame.querySelector(".player-target"), {
+        host: "https://www.youtube-nocookie.com",
+        videoId: list.youtube,
+        playerVars: { autoplay: 1, playsinline: 1, rel: 0, start: t || 0 },
+        events: {
+          onReady: (e) => {
+            P.ready = true;
+            e.target.playVideo();
+            if (P.pending != null) { e.target.seekTo(P.pending, true); P.pending = null; }
+          },
+        },
+      });
+    });
+  }
+
+  function closePlayer() {
+    P.io?.disconnect();
+    try { P.yt?.destroy(); } catch (_) { /* already gone */ }
+    Object.assign(P, { list: null, yt: null, ready: false, pending: null, io: null });
+    frame.innerHTML = "";
+    playerEl.hidden = true;
+    setDocked(false);
+    const slot = document.getElementById("embed-slot");
+    if (slot) { slot.classList.remove("open"); slot.innerHTML = ""; }
+    const toggle = document.getElementById("embed-toggle");
+    if (toggle) toggle.textContent = "Play here";
+  }
+
+  function setDocked(on) {
+    P.docked = on;
+    playerEl.classList.toggle("docked", on);
+    document.body.classList.toggle("player-docked", on);
+    placePlayer();
+  }
+
+  // Put the player over the placeholder, or let the docked CSS place it.
+  function placePlayer() {
+    const space = document.querySelector("#embed-slot .embed-space");
+    if (!P.list || P.docked || !space) { playerEl.style.cssText = ""; return; }
+    const r = space.getBoundingClientRect();
+    playerEl.style.cssText = `top:${r.top + scrollY}px;left:${r.left + scrollX}px;width:${r.width}px`;
+  }
+
+  // Watch the placeholder: dock the player while it is hidden under the header or off screen.
+  function attachPlayer() {
+    P.io?.disconnect();
+    const space = document.querySelector("#embed-slot .embed-space");
+    if (!space) return;
+    const header = document.querySelector(".site-header")?.offsetHeight || 0;
+    P.io = new IntersectionObserver(([en]) => setDocked(!en.isIntersecting), { rootMargin: `-${header}px 0px 0px 0px` });
+    P.io.observe(space);
+    placePlayer();
+  }
+  new ResizeObserver(() => placePlayer()).observe(app);
+  window.addEventListener("resize", placePlayer);
+
+  // A plain click on a timestamp for the video of this page plays it here.
+  document.addEventListener("click", (e) => {
+    const a = e.target.closest("a[data-t][data-v]");
+    if (!a || e.defaultPrevented || e.button !== 0 || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+    const list = state.current;
+    if (!list || a.dataset.v !== list.youtube) return;
+    e.preventDefault();
+    closeCard();
+    playAt(list, Number(a.dataset.t));
+  });
+
   /* ---------- Router ---------- */
 
   const brandSub = document.getElementById("brand-sub");
@@ -575,6 +707,8 @@
     const [path, qs] = (location.hash.slice(1) || "/").split("?");
     const params = new URLSearchParams(qs || "");
     const parts = path.split("/").filter(Boolean);
+    state.current = null;
+    if (P.list && !(parts[0] === "tierlist" && decodeURIComponent(parts[1] || "") === P.list.slug)) closePlayer();
     const section = parts[0] === "tierlist" ? "tierlists" : parts[0];
     document.querySelectorAll("[data-nav]").forEach((a) => a.classList.toggle("active", a.dataset.nav === section));
     const titles = { videos: "Videos", tierlists: "Tier Lists", search: "Card Search" };
