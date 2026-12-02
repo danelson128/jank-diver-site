@@ -3,7 +3,7 @@
 Every Peasant tier list and set review video, oldest first, with what we have for it.
 `tools/video_status.py` makes this file from the repository. Do not edit it by hand.
 
-**48 videos. 41 on the site. 3 need the final tier list image. 1 needs a transcript.**
+**48 videos. 41 on the site. 0 need the final tier list image. 0 need a transcript.**
 
 - **Tier list data:** *Export* is the file from the tier list tool. *From image* means the grades were rebuilt from the final tier list image.
 - **Final image:** a screenshot of the finished tier list, kept in `docs/tierlist-images/`.
@@ -13,9 +13,9 @@ Every Peasant tier list and set review video, oldest first, with what we have fo
 | Date | Video | Tier list data | Final image | Transcript | On site | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2025-08 ~ | [PEASANT Edge of Eternities Review · The Jank Tank Bonus Ep. 12](https://youtu.be/hmvqJwEivMk) | — | — | — | — | No tier list: review from before the tier list format. |
-| 2025-08 ~ | [Kor Skyfisher Tier List (The Jank Tank Companion Video)](https://youtu.be/-Yvo3_Z_DOg) | — | — | [kor-skyfisher.txt](../transcripts/kor-skyfisher.txt) | — | Needs the final tier list image. |
+| 2025-08 ~ | [Kor Skyfisher Tier List (The Jank Tank Companion Video)](https://youtu.be/-Yvo3_Z_DOg) | — | — | [kor-skyfisher.txt](../transcripts/kor-skyfisher.txt) | — | Not in the series: made with a looser method. |
 | 2025-10 ~ | [PEASANT Spider-Man Review · The Jank Tank Bonus Ep. 14](https://youtu.be/A4oVTPfYkzk) | — | — | — | — | No tier list: review from before the tier list format. |
-| 2025-11 ~ | [Peasant MDFC Tier List](https://youtu.be/wpplCIZ4LWA) | — | — | [mdfc.txt](../transcripts/mdfc.txt) | — | Needs the final tier list image. |
+| 2025-11 ~ | [Peasant MDFC Tier List](https://youtu.be/wpplCIZ4LWA) | — | — | [mdfc.txt](../transcripts/mdfc.txt) | — | Not in the series: made with a looser method. |
 | 2025-12 ~ | [PEASANT Avatar: The Last Airbender Review · The Jank Tank Ep. 54](https://youtu.be/daG6nj58RV8) | — | — | — | — | No tier list: review from before the tier list format. |
 | 2026-01 ~ | [Peasant White 2-Drop Tier List · Invasion of the Objects](https://youtu.be/8PqY9BJFOzw) | From image | [white-2-drops.webp](tierlist-images/white-2-drops.webp) | [white-2-drops.txt](../transcripts/white-2-drops.txt) | [page](https://jankdivergaming.com/tierlists/white-2-drops/) |  |
 | 2026-01 ~ | [PEASANT Lorwyn Eclipsed Review · The Jank Tank Ep. 58](https://youtu.be/H5SIqLJxcAI) | — | — | — | — | No tier list: review from before the tier list format. |
@@ -26,7 +26,7 @@ Every Peasant tier list and set review video, oldest first, with what we have fo
 | 2026-03 ~ | [TMN-Tier List: Ninja Turtles PEASANT Cube Review · The Jank Tank Ep. 62](https://youtu.be/erP-Kph-Vx4) | From image | [tmnt-set-review.webp](tierlist-images/tmnt-set-review.webp) | [tmnt-set-review.txt](../transcripts/tmnt-set-review.txt) | [page](https://jankdivergaming.com/tierlists/tmnt-set-review/) |  |
 | 2026-03 ~ | [Sifting Through Trash In Search Of Treasure · Peasant Cube Colorless Tier List](https://youtu.be/eTOQSOLd2DM) | From image | [colorless.webp](tierlist-images/colorless.webp) | [colorless.txt](../transcripts/colorless.txt) | [page](https://jankdivergaming.com/tierlists/colorless/) |  |
 | 2026-03 ~ | [Welcome to Token Town · Peasant White 3-Drop Creatures Tier List](https://youtu.be/MdQv5uLU1YE) | From image | [white-3-drops.webp](tierlist-images/white-3-drops.webp) | [white-3-drops.txt](../transcripts/white-3-drops.txt) | [page](https://jankdivergaming.com/tierlists/white-3-drops/) |  |
-| 2026-04 ~ | [Who's the Dreadmawest Dreadmaw of them All? · Peasant Dreadmaw Tier-List](https://youtu.be/BqVkrNvyd94) | — | — | — | — | Needs the final tier list image. Needs the transcript. |
+| 2026-04 ~ | [Who's the Dreadmawest Dreadmaw of them All? · Peasant Dreadmaw Tier-List](https://youtu.be/BqVkrNvyd94) | — | — | — | — | Not in the series: a joke tier list. |
 | 2026-04 ~ | [Gruul War Crimes · Peasant RG Cube Tier List](https://youtu.be/TAOkvxklXVQ) | From image | [gruul-guild-cards.webp](tierlist-images/gruul-guild-cards.webp) | [gruul-guild-cards.txt](../transcripts/gruul-guild-cards.txt) | [page](https://jankdivergaming.com/tierlists/gruul-guild-cards/) |  |
 | 2026-04 ~ | [The Bouncy House of Doom · Peasant Blue 3-Drop Creatures Tier List](https://youtu.be/Qbu_bl4L2DA) | From image | [blue-3-drops.webp](tierlist-images/blue-3-drops.webp) | [blue-3-drops.txt](../transcripts/blue-3-drops.txt) | [page](https://jankdivergaming.com/tierlists/blue-3-drops/) |  |
 | 2026-04 ~ | [Taking A Look In The Dimirror · Peasant Blue-Black Cube Tier List](https://youtu.be/yBBzZj8_pVw) | From image | [dimir-guild-cards.webp](tierlist-images/dimir-guild-cards.webp) | [dimir-guild-cards.txt](../transcripts/dimir-guild-cards.txt) | [page](https://jankdivergaming.com/tierlists/dimir-guild-cards/) |  |

@@ -26,6 +26,13 @@ SITE = "https://jankdivergaming.com"
 # tier list (the TMNT review, Ep. 62, was the first one done as a tier list).
 NO_TIER_LIST = {"hmvqJwEivMk", "A4oVTPfYkzk", "daG6nj58RV8", "H5SIqLJxcAI"}
 
+# Tier list videos that are not part of the main series. They do not go on the site.
+NOT_IN_SERIES = {
+    "BqVkrNvyd94": "Not in the series: a joke tier list.",
+    "-Yvo3_Z_DOg": "Not in the series: made with a looser method.",
+    "wpplCIZ4LWA": "Not in the series: made with a looser method.",
+}
+
 
 def video_id(url):
     m = re.search(r"(?:v=|youtu\.be/|shorts/)([\w-]{11})", url or "")
@@ -77,6 +84,8 @@ def main():
         note = ""
         if v["id"] in NO_TIER_LIST:
             note = "No tier list: review from before the tier list format."
+        elif v["id"] in NOT_IN_SERIES:
+            note = NOT_IN_SERIES[v["id"]]
         elif not e:
             if not imgs:
                 note = "Needs the final tier list image."
