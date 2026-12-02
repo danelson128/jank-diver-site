@@ -41,6 +41,10 @@ Each `.txt` file in this folder is a list of chapters for one video: one line pe
 | [A Token Attempt At Ranking GW Cards (Selesnya)](https://youtu.be/c9X7BveYYp0) | `selesnya-guild-cards.txt` |
 | [Rakdos Is Cracked In Half (Rakdos)](https://youtu.be/CtdQg8a0EsQ) | `rakdos-guild-cards.txt` |
 | [Go Big Or Go Home (Simic)](https://youtu.be/KNkUTNFnYPM) | `simic-guild-cards.txt` |
+| [Is It Easy Being Green After All? (Green 3-Drop Creatures)](https://youtu.be/imR1R6FAjY4) | `green-3-drops.txt` |
+| [Blink And You'll Miss These Blue-White Bangers (Azorius)](https://youtu.be/_G-5WlNSySw) | `azorius-guild-cards.txt` |
+| [The Doom Blade Immunity Club (Black 3-Drop Creatures)](https://youtu.be/JkRZU2kQRvs) | `black-3-drops.txt` |
+| [Join The Golgari Safari (Golgari)](https://youtu.be/SN1xbsWXXrA) | `golgari-guild-cards.txt` |
 
 **Some videos already have chapters on YouTube** (for example Reality Fracture, The Hobbit and Orzhov). They seem to be YouTube's automatic chapters: the card names are spelled loosely, and in long videos the times drift several minutes away from where each card is actually introduced. The files here replace them with exact times.
 

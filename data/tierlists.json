@@ -200,5 +200,29 @@
     "youtube": "https://www.youtube.com/watch?v=KNkUTNFnYPM",
     "source": "image",
     "timestamps": true
+  },
+  {
+    "file": "golgari-guild-cards.json",
+    "youtube": "https://www.youtube.com/watch?v=SN1xbsWXXrA",
+    "source": "image",
+    "timestamps": true
+  },
+  {
+    "file": "black-3-drops.json",
+    "youtube": "https://www.youtube.com/watch?v=JkRZU2kQRvs",
+    "source": "image",
+    "timestamps": true
+  },
+  {
+    "file": "azorius-guild-cards.json",
+    "youtube": "https://www.youtube.com/watch?v=_G-5WlNSySw",
+    "source": "image",
+    "timestamps": true
+  },
+  {
+    "file": "green-3-drops.json",
+    "youtube": "https://www.youtube.com/watch?v=imR1R6FAjY4",
+    "source": "image",
+    "timestamps": true
   }
 ]

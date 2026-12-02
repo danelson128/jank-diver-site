@@ -1,0 +1,568 @@
+{
+  "title": "Black 3-Drop Creatures",
+  "subtitle": "Jank Tank Tier Lists",
+  "exported": "2026-07-10T00:00:00.000Z",
+  "count": 56,
+  "cards": [
+    {
+      "name": "Yahenni, Undying Partisan",
+      "collector_number": "74",
+      "rarity": "rare",
+      "order": 0,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 29
+    },
+    {
+      "name": "Hypnotic Specter",
+      "collector_number": "112",
+      "rarity": "uncommon",
+      "order": 1,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 55
+    },
+    {
+      "name": "Bone Shredder",
+      "collector_number": "49",
+      "rarity": "uncommon",
+      "order": 2,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 30
+    },
+    {
+      "name": "Morbid Opportunist",
+      "collector_number": "113",
+      "rarity": "uncommon",
+      "order": 3,
+      "tier": "A",
+      "mod": 1,
+      "grade": "A+",
+      "rank": 2
+    },
+    {
+      "name": "Thought-Stalker Warlock",
+      "collector_number": "118",
+      "rarity": "uncommon",
+      "order": 4,
+      "tier": "A",
+      "mod": 0,
+      "grade": "A",
+      "rank": 3
+    },
+    {
+      "name": "Vampire Nighthawk",
+      "collector_number": "116",
+      "rarity": "uncommon",
+      "order": 5,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 31
+    },
+    {
+      "name": "Bastion of Remembrance",
+      "collector_number": "160",
+      "rarity": "uncommon",
+      "order": 6,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 21
+    },
+    {
+      "name": "Night Clubber",
+      "collector_number": "89",
+      "rarity": "uncommon",
+      "order": 7,
+      "tier": "S",
+      "mod": 0,
+      "grade": "S",
+      "rank": 0
+    },
+    {
+      "name": "Fell Stinger",
+      "collector_number": "406",
+      "rarity": "uncommon",
+      "order": 8,
+      "tier": "B",
+      "mod": 0,
+      "grade": "B",
+      "rank": 8
+    },
+    {
+      "name": "Faller's Faithful",
+      "collector_number": "100",
+      "rarity": "uncommon",
+      "order": 9,
+      "tier": "B",
+      "mod": 0,
+      "grade": "B",
+      "rank": 7
+    },
+    {
+      "name": "Mindless Conscription",
+      "collector_number": "101",
+      "rarity": "uncommon",
+      "order": 10,
+      "tier": "B",
+      "mod": 1,
+      "grade": "B+",
+      "rank": 6
+    },
+    {
+      "name": "Al Bhed Salvagers",
+      "collector_number": "88",
+      "rarity": "uncommon",
+      "order": 11,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 23
+    },
+    {
+      "name": "Fire Navy Trebuchet",
+      "collector_number": "100",
+      "rarity": "uncommon",
+      "order": 12,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 28
+    },
+    {
+      "name": "Phyrexian Rager",
+      "collector_number": "99",
+      "rarity": "common",
+      "order": 13,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 52
+    },
+    {
+      "name": "Vengeful Rebel",
+      "collector_number": "73",
+      "rarity": "uncommon",
+      "order": 14,
+      "tier": "S",
+      "mod": 0,
+      "grade": "S",
+      "rank": 1
+    },
+    {
+      "name": "Weaponcraft Enthusiast",
+      "collector_number": "105",
+      "rarity": "uncommon",
+      "order": 15,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 27
+    },
+    {
+      "name": "Susurian Voidborn",
+      "collector_number": "118",
+      "rarity": "uncommon",
+      "order": 16,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 24
+    },
+    {
+      "name": "Skullport Merchant",
+      "collector_number": "149",
+      "rarity": "uncommon",
+      "order": 17,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 12
+    },
+    {
+      "name": "Nantuko Husk",
+      "collector_number": "159",
+      "rarity": "common",
+      "order": 18,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 50
+    },
+    {
+      "name": "Arnyn, Deathbloom Botanist",
+      "collector_number": "74",
+      "rarity": "uncommon",
+      "order": 19,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 25
+    },
+    {
+      "name": "Soulcoil Viper",
+      "collector_number": "120",
+      "rarity": "uncommon",
+      "order": 20,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 46
+    },
+    {
+      "name": "Plaguecrafter",
+      "collector_number": "82",
+      "rarity": "uncommon",
+      "order": 21,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 15
+    },
+    {
+      "name": "Lord Skitter's Butcher",
+      "collector_number": "99",
+      "rarity": "uncommon",
+      "order": 22,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 11
+    },
+    {
+      "name": "Liliana's Devotee",
+      "collector_number": "109",
+      "rarity": "uncommon",
+      "order": 23,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 45
+    },
+    {
+      "name": "Grimdancer",
+      "collector_number": "90",
+      "rarity": "uncommon",
+      "order": 24,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 32
+    },
+    {
+      "name": "Gravelighter",
+      "collector_number": "98",
+      "rarity": "uncommon",
+      "order": 25,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 16
+    },
+    {
+      "name": "Gorging Vulture",
+      "collector_number": "102",
+      "rarity": "common",
+      "order": 26,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 49
+    },
+    {
+      "name": "Fang, Fearless l'Cie",
+      "collector_number": "99",
+      "rarity": "uncommon",
+      "order": 27,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 33
+    },
+    {
+      "name": "Experimental Confectioner",
+      "collector_number": "314",
+      "rarity": "uncommon",
+      "order": 28,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 14
+    },
+    {
+      "name": "Dunland Crebain",
+      "collector_number": "82",
+      "rarity": "common",
+      "order": 29,
+      "tier": "B",
+      "mod": -1,
+      "grade": "B−",
+      "rank": 9
+    },
+    {
+      "name": "Dark Knight's Greatsword",
+      "collector_number": "95",
+      "rarity": "uncommon",
+      "order": 30,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 20
+    },
+    {
+      "name": "Cornered by Black Mages",
+      "collector_number": "93",
+      "rarity": "common",
+      "order": 31,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 19
+    },
+    {
+      "name": "Bloodthirsty Aerialist",
+      "collector_number": "91",
+      "rarity": "uncommon",
+      "order": 32,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 48
+    },
+    {
+      "name": "Bleeding Edge",
+      "collector_number": "78",
+      "rarity": "uncommon",
+      "order": 33,
+      "tier": "A",
+      "mod": -1,
+      "grade": "A−",
+      "rank": 4
+    },
+    {
+      "name": "Voracious Vermin",
+      "collector_number": "116",
+      "rarity": "common",
+      "order": 34,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 47
+    },
+    {
+      "name": "Unscrupulous Contractor",
+      "collector_number": "112",
+      "rarity": "uncommon",
+      "order": 35,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 13
+    },
+    {
+      "name": "Toll of the Invasion",
+      "collector_number": "108",
+      "rarity": "common",
+      "order": 36,
+      "tier": "B",
+      "mod": -1,
+      "grade": "B−",
+      "rank": 10
+    },
+    {
+      "name": "Seer of Stolen Sight",
+      "collector_number": "330",
+      "rarity": "uncommon",
+      "order": 37,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 22
+    },
+    {
+      "name": "Raffine's Silencer",
+      "collector_number": "90",
+      "rarity": "uncommon",
+      "order": 38,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 17
+    },
+    {
+      "name": "Popular Egotist",
+      "collector_number": "114",
+      "rarity": "uncommon",
+      "order": 39,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 44
+    },
+    {
+      "name": "Ozox, the Clattering King",
+      "collector_number": "44",
+      "rarity": "uncommon",
+      "order": 40,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 42
+    },
+    {
+      "name": "Infernal Vessel",
+      "collector_number": "63",
+      "rarity": "uncommon",
+      "order": 41,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 43
+    },
+    {
+      "name": "Gurgling Anointer",
+      "collector_number": "104",
+      "rarity": "uncommon",
+      "order": 42,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 41
+    },
+    {
+      "name": "Graveblade Marauder",
+      "collector_number": "101",
+      "rarity": "rare",
+      "order": 43,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 40
+    },
+    {
+      "name": "Vault Plunderer",
+      "collector_number": "114",
+      "rarity": "common",
+      "order": 44,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 51
+    },
+    {
+      "name": "Vampire Spawn",
+      "collector_number": "123",
+      "rarity": "common",
+      "order": 45,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 26
+    },
+    {
+      "name": "Sweettooth Witch",
+      "collector_number": "111",
+      "rarity": "common",
+      "order": 46,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 34
+    },
+    {
+      "name": "Swarm, Being of Bees",
+      "collector_number": "69",
+      "rarity": "common",
+      "order": 47,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 35
+    },
+    {
+      "name": "Silversmote Ghoul",
+      "collector_number": "122",
+      "rarity": "uncommon",
+      "order": 48,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 36
+    },
+    {
+      "name": "Poisoner's Apprentice",
+      "collector_number": "92",
+      "rarity": "uncommon",
+      "order": 49,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 18
+    },
+    {
+      "name": "No Way Out",
+      "collector_number": "116",
+      "rarity": "common",
+      "order": 50,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 37
+    },
+    {
+      "name": "Markov Baron",
+      "collector_number": "14",
+      "rarity": "uncommon",
+      "order": 51,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 38
+    },
+    {
+      "name": "Hour of Victory",
+      "collector_number": "91",
+      "rarity": "uncommon",
+      "order": 52,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 53
+    },
+    {
+      "name": "Gray Slaad // Entropic Decay",
+      "collector_number": "129",
+      "rarity": "common",
+      "order": 53,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 54
+    },
+    {
+      "name": "Compleated Huntmaster",
+      "collector_number": "96",
+      "rarity": "uncommon",
+      "order": 54,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 39
+    },
+    {
+      "name": "Boggart Trawler // Boggart Bog",
+      "collector_number": "243",
+      "rarity": "uncommon",
+      "order": 55,
+      "tier": "B",
+      "mod": 1,
+      "grade": "B+",
+      "rank": 5
+    }
+  ]
+}

@@ -1,0 +1,608 @@
+{
+  "title": "Green 3-Drop Creatures",
+  "subtitle": "Jank Tank Tier Lists",
+  "exported": "2026-06-15T00:00:00.000Z",
+  "count": 60,
+  "cards": [
+    {
+      "name": "Rishkar, Peema Renegade",
+      "collector_number": "122",
+      "rarity": "rare",
+      "order": 0,
+      "tier": "B",
+      "mod": 0,
+      "grade": "B",
+      "rank": 7
+    },
+    {
+      "name": "Call of the Herd",
+      "collector_number": "231",
+      "rarity": "rare",
+      "order": 1,
+      "tier": "B",
+      "mod": 0,
+      "grade": "B",
+      "rank": 8
+    },
+    {
+      "name": "Splinterfright",
+      "collector_number": "217",
+      "rarity": "uncommon",
+      "order": 2,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 58
+    },
+    {
+      "name": "Eternal Witness",
+      "collector_number": "86",
+      "rarity": "uncommon",
+      "order": 3,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 19
+    },
+    {
+      "name": "Jewel Thief",
+      "collector_number": "151",
+      "rarity": "common",
+      "order": 4,
+      "tier": "B",
+      "mod": 1,
+      "grade": "B+",
+      "rank": 5
+    },
+    {
+      "name": "Tireless Provisioner",
+      "collector_number": "180",
+      "rarity": "uncommon",
+      "order": 5,
+      "tier": "B",
+      "mod": 1,
+      "grade": "B+",
+      "rank": 4
+    },
+    {
+      "name": "Reclamation Sage",
+      "collector_number": "194",
+      "rarity": "uncommon",
+      "order": 6,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 29
+    },
+    {
+      "name": "Llanowar Visionary",
+      "collector_number": "193",
+      "rarity": "common",
+      "order": 7,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 27
+    },
+    {
+      "name": "Sutina, Speaker of the Tajuru",
+      "collector_number": "56",
+      "rarity": "uncommon",
+      "order": 8,
+      "tier": "A",
+      "mod": 0,
+      "grade": "A",
+      "rank": 2
+    },
+    {
+      "name": "Scurry Oak",
+      "collector_number": "172",
+      "rarity": "uncommon",
+      "order": 9,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 16
+    },
+    {
+      "name": "Summon: Fenrir",
+      "collector_number": "203",
+      "rarity": "uncommon",
+      "order": 10,
+      "tier": "S",
+      "mod": 0,
+      "grade": "S",
+      "rank": 0
+    },
+    {
+      "name": "Under the Skin",
+      "collector_number": "203",
+      "rarity": "uncommon",
+      "order": 11,
+      "tier": "A",
+      "mod": 0,
+      "grade": "A",
+      "rank": 3
+    },
+    {
+      "name": "Evolution Witness",
+      "collector_number": "424",
+      "rarity": "common",
+      "order": 12,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 26
+    },
+    {
+      "name": "Evolution Sage",
+      "collector_number": "159",
+      "rarity": "uncommon",
+      "order": 13,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 56
+    },
+    {
+      "name": "Thrashing Brontodon",
+      "collector_number": "148",
+      "rarity": "uncommon",
+      "order": 14,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 55
+    },
+    {
+      "name": "Quina, Qu Gourmet",
+      "collector_number": "194",
+      "rarity": "uncommon",
+      "order": 15,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 12
+    },
+    {
+      "name": "Eldrazi Repurposer",
+      "collector_number": "150",
+      "rarity": "common",
+      "order": 16,
+      "tier": "S",
+      "mod": 0,
+      "grade": "S",
+      "rank": 1
+    },
+    {
+      "name": "Imperious Perfect",
+      "collector_number": "220",
+      "rarity": "uncommon",
+      "order": 17,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 15
+    },
+    {
+      "name": "Peregrin Took",
+      "collector_number": "181",
+      "rarity": "uncommon",
+      "order": 18,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 13
+    },
+    {
+      "name": "Stickytongue Sentinel",
+      "collector_number": "193",
+      "rarity": "common",
+      "order": 19,
+      "tier": "B",
+      "mod": -1,
+      "grade": "B−",
+      "rank": 9
+    },
+    {
+      "name": "Kami of Whispered Hopes",
+      "collector_number": "196",
+      "rarity": "uncommon",
+      "order": 20,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 54
+    },
+    {
+      "name": "Springbloom Druid",
+      "collector_number": "181",
+      "rarity": "common",
+      "order": 21,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 51
+    },
+    {
+      "name": "Atzocan Archer",
+      "collector_number": "176",
+      "rarity": "uncommon",
+      "order": 22,
+      "tier": "B",
+      "mod": 1,
+      "grade": "B+",
+      "rank": 6
+    },
+    {
+      "name": "Champion of Dusan",
+      "collector_number": "137",
+      "rarity": "common",
+      "order": 23,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 22
+    },
+    {
+      "name": "Eccentric Farmer",
+      "collector_number": "185",
+      "rarity": "common",
+      "order": 24,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 49
+    },
+    {
+      "name": "Rambling Possum",
+      "collector_number": "176",
+      "rarity": "uncommon",
+      "order": 25,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 23
+    },
+    {
+      "name": "The Hunger Tide Rises",
+      "collector_number": "158",
+      "rarity": "uncommon",
+      "order": 26,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 24
+    },
+    {
+      "name": "Galactic Wayfarer",
+      "collector_number": "185",
+      "rarity": "common",
+      "order": 27,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 14
+    },
+    {
+      "name": "Meltstrider Eulogist",
+      "collector_number": "197",
+      "rarity": "uncommon",
+      "order": 28,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 47
+    },
+    {
+      "name": "Sage of the Fang",
+      "collector_number": "155",
+      "rarity": "uncommon",
+      "order": 29,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 30
+    },
+    {
+      "name": "Topiary Lecturer",
+      "collector_number": "165",
+      "rarity": "uncommon",
+      "order": 30,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 53
+    },
+    {
+      "name": "Clifftop Lookout",
+      "collector_number": "168",
+      "rarity": "uncommon",
+      "order": 31,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 25
+    },
+    {
+      "name": "Elvish Rejuvenator",
+      "collector_number": "180",
+      "rarity": "common",
+      "order": 32,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 52
+    },
+    {
+      "name": "Emil, Vastlands Roamer",
+      "collector_number": "146",
+      "rarity": "uncommon",
+      "order": 33,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 44
+    },
+    {
+      "name": "Earthbending Student",
+      "collector_number": "249",
+      "rarity": "uncommon",
+      "order": 34,
+      "tier": "B",
+      "mod": -1,
+      "grade": "B−",
+      "rank": 10
+    },
+    {
+      "name": "Toph, the Blind Bandit",
+      "collector_number": "198",
+      "rarity": "uncommon",
+      "order": 35,
+      "tier": "B",
+      "mod": -1,
+      "grade": "B−",
+      "rank": 11
+    },
+    {
+      "name": "Loathsome Chimera",
+      "collector_number": "177",
+      "rarity": "common",
+      "order": 36,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 50
+    },
+    {
+      "name": "Ambush Wolf",
+      "collector_number": "98",
+      "rarity": "common",
+      "order": 37,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 45
+    },
+    {
+      "name": "Beastbond Outcaster",
+      "collector_number": "154",
+      "rarity": "uncommon",
+      "order": 38,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 17
+    },
+    {
+      "name": "Eager Trufflesnout",
+      "collector_number": "102",
+      "rarity": "uncommon",
+      "order": 39,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 38
+    },
+    {
+      "name": "Hound Tamer // Untamed Pup",
+      "collector_number": "187",
+      "rarity": "uncommon",
+      "order": 40,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 59
+    },
+    {
+      "name": "Leatherback Baloth",
+      "collector_number": "107",
+      "rarity": "uncommon",
+      "order": 41,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 41
+    },
+    {
+      "name": "Loaming Shaman",
+      "collector_number": "87",
+      "rarity": "rare",
+      "order": 42,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 43
+    },
+    {
+      "name": "Manglehorn",
+      "collector_number": "175",
+      "rarity": "uncommon",
+      "order": 43,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 31
+    },
+    {
+      "name": "Spineseeker Centipede",
+      "collector_number": "199",
+      "rarity": "common",
+      "order": 44,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 40
+    },
+    {
+      "name": "Trickster's Elk",
+      "collector_number": "175",
+      "rarity": "uncommon",
+      "order": 45,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 39
+    },
+    {
+      "name": "Undercellar Myconid",
+      "collector_number": "259",
+      "rarity": "common",
+      "order": 46,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 21
+    },
+    {
+      "name": "Argothian Opportunist",
+      "collector_number": "167",
+      "rarity": "common",
+      "order": 47,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 48
+    },
+    {
+      "name": "Boon Satyr",
+      "collector_number": "152",
+      "rarity": "rare",
+      "order": 48,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 46
+    },
+    {
+      "name": "Chomping Changeling",
+      "collector_number": "172",
+      "rarity": "uncommon",
+      "order": 49,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 28
+    },
+    {
+      "name": "Contagious Vorrac",
+      "collector_number": "164",
+      "rarity": "common",
+      "order": 50,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 18
+    },
+    {
+      "name": "Curious Forager",
+      "collector_number": "169",
+      "rarity": "uncommon",
+      "order": 51,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 32
+    },
+    {
+      "name": "Dawnhart Mentor",
+      "collector_number": "179",
+      "rarity": "uncommon",
+      "order": 52,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 37
+    },
+    {
+      "name": "Defiant Survivor",
+      "collector_number": "175",
+      "rarity": "uncommon",
+      "order": 53,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 42
+    },
+    {
+      "name": "Fierce Empath",
+      "collector_number": "119",
+      "rarity": "common",
+      "order": 54,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 36
+    },
+    {
+      "name": "Hollow Scavenger // Bakery Raid",
+      "collector_number": "174",
+      "rarity": "common",
+      "order": 55,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 34
+    },
+    {
+      "name": "Lurking Roper",
+      "collector_number": "194",
+      "rarity": "uncommon",
+      "order": 56,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 35
+    },
+    {
+      "name": "Outcaster Greenblade",
+      "collector_number": "172",
+      "rarity": "uncommon",
+      "order": 57,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 33
+    },
+    {
+      "name": "Somberwald Sage",
+      "collector_number": "215",
+      "rarity": "uncommon",
+      "order": 58,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 57
+    },
+    {
+      "name": "Twin-Silk Spider",
+      "collector_number": "188",
+      "rarity": "common",
+      "order": 59,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 20
+    }
+  ]
+}

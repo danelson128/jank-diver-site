@@ -1,0 +1,478 @@
+{
+  "title": "Azorius Guild Cards",
+  "subtitle": "Jank Tank Tier Lists",
+  "exported": "2026-07-06T00:00:00.000Z",
+  "count": 47,
+  "cards": [
+    {
+      "name": "Migratory Route",
+      "collector_number": "38",
+      "rarity": "uncommon",
+      "order": 0,
+      "tier": "B",
+      "mod": 1,
+      "grade": "B+",
+      "rank": 6
+    },
+    {
+      "name": "Mistmeadow Witch",
+      "collector_number": "144",
+      "rarity": "uncommon",
+      "order": 1,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 42
+    },
+    {
+      "name": "Kangee, Sky Warden",
+      "collector_number": "603",
+      "rarity": "uncommon",
+      "order": 2,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 39
+    },
+    {
+      "name": "Soulherder",
+      "collector_number": "214",
+      "rarity": "uncommon",
+      "order": 3,
+      "tier": "A",
+      "mod": 1,
+      "grade": "A+",
+      "rank": 1
+    },
+    {
+      "name": "Reflector Mage",
+      "collector_number": "157",
+      "rarity": "uncommon",
+      "order": 4,
+      "tier": "A",
+      "mod": 0,
+      "grade": "A",
+      "rank": 2
+    },
+    {
+      "name": "Cloudblazer",
+      "collector_number": "176",
+      "rarity": "uncommon",
+      "order": 5,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 45
+    },
+    {
+      "name": "Elite Guardmage",
+      "collector_number": "195",
+      "rarity": "uncommon",
+      "order": 6,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 14
+    },
+    {
+      "name": "Station Monitor",
+      "collector_number": "230",
+      "rarity": "uncommon",
+      "order": 7,
+      "tier": "B",
+      "mod": 1,
+      "grade": "B+",
+      "rank": 7
+    },
+    {
+      "name": "Empyrean Eagle",
+      "collector_number": "208",
+      "rarity": "uncommon",
+      "order": 8,
+      "tier": "B",
+      "mod": 0,
+      "grade": "B",
+      "rank": 8
+    },
+    {
+      "name": "Oji, the Exquisite Blade",
+      "collector_number": "290",
+      "rarity": "uncommon",
+      "order": 9,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 23
+    },
+    {
+      "name": "Sharae of Numbing Depths",
+      "collector_number": "213",
+      "rarity": "uncommon",
+      "order": 10,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 22
+    },
+    {
+      "name": "No More Lies",
+      "collector_number": "221",
+      "rarity": "uncommon",
+      "order": 11,
+      "tier": "B",
+      "mod": -1,
+      "grade": "B−",
+      "rank": 11
+    },
+    {
+      "name": "Watcher of the Spheres",
+      "collector_number": "227",
+      "rarity": "uncommon",
+      "order": 12,
+      "tier": "B",
+      "mod": 0,
+      "grade": "B",
+      "rank": 9
+    },
+    {
+      "name": "Voyage Home",
+      "collector_number": "227",
+      "rarity": "uncommon",
+      "order": 13,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 19
+    },
+    {
+      "name": "SP//dr, Piloted by Peni",
+      "collector_number": "147",
+      "rarity": "uncommon",
+      "order": 14,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 20
+    },
+    {
+      "name": "Prince Imrahil the Fair",
+      "collector_number": "219",
+      "rarity": "uncommon",
+      "order": 15,
+      "tier": "B",
+      "mod": 0,
+      "grade": "B",
+      "rank": 10
+    },
+    {
+      "name": "Lyev Skyknight",
+      "collector_number": "179",
+      "rarity": "uncommon",
+      "order": 16,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 37
+    },
+    {
+      "name": "Air Nomad Legacy",
+      "collector_number": "206",
+      "rarity": "uncommon",
+      "order": 17,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 17
+    },
+    {
+      "name": "Wraith, Vicious Vigilante",
+      "collector_number": "160",
+      "rarity": "uncommon",
+      "order": 18,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 40
+    },
+    {
+      "name": "Vega, the Watcher",
+      "collector_number": "233",
+      "rarity": "uncommon",
+      "order": 19,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 35
+    },
+    {
+      "name": "Tidus, Blitzball Star",
+      "collector_number": "512",
+      "rarity": "uncommon",
+      "order": 20,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 36
+    },
+    {
+      "name": "Thunderclap Wyvern",
+      "collector_number": "218",
+      "rarity": "uncommon",
+      "order": 21,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 18
+    },
+    {
+      "name": "Staggering Insight",
+      "collector_number": "228",
+      "rarity": "uncommon",
+      "order": 22,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 15
+    },
+    {
+      "name": "Raff, Weatherlight Stalwart",
+      "collector_number": "212",
+      "rarity": "uncommon",
+      "order": 23,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 13
+    },
+    {
+      "name": "Raff Capashen, Ship's Mage",
+      "collector_number": "202",
+      "rarity": "uncommon",
+      "order": 24,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 34
+    },
+    {
+      "name": "Plumecreed Mentor",
+      "collector_number": "228",
+      "rarity": "uncommon",
+      "order": 25,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 33
+    },
+    {
+      "name": "Master's Guide-Mural // Master's Manufactory",
+      "collector_number": "233",
+      "rarity": "uncommon",
+      "order": 26,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 25
+    },
+    {
+      "name": "High Alert",
+      "collector_number": "182",
+      "rarity": "uncommon",
+      "order": 27,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 43
+    },
+    {
+      "name": "Faithful Mending",
+      "collector_number": "221",
+      "rarity": "uncommon",
+      "order": 28,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 31
+    },
+    {
+      "name": "Chrome Courier",
+      "collector_number": "190",
+      "rarity": "common",
+      "order": 29,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 24
+    },
+    {
+      "name": "Azorius Charm",
+      "collector_number": "145",
+      "rarity": "uncommon",
+      "order": 30,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 27
+    },
+    {
+      "name": "Gremlin Tamer",
+      "collector_number": "215",
+      "rarity": "uncommon",
+      "order": 31,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 16
+    },
+    {
+      "name": "Devoted Grafkeeper // Departed Soulkeeper",
+      "collector_number": "218",
+      "rarity": "uncommon",
+      "order": 32,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 26
+    },
+    {
+      "name": "Momentary Blink",
+      "collector_number": "29",
+      "rarity": "common",
+      "order": 33,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 46
+    },
+    {
+      "name": "Sun-Spider, Nimble Webber",
+      "collector_number": "154",
+      "rarity": "uncommon",
+      "order": 34,
+      "tier": "A",
+      "mod": -1,
+      "grade": "A−",
+      "rank": 4
+    },
+    {
+      "name": "Sokka, Lateral Strategist",
+      "collector_number": "241",
+      "rarity": "uncommon",
+      "order": 35,
+      "tier": "A",
+      "mod": 0,
+      "grade": "A",
+      "rank": 3
+    },
+    {
+      "name": "Threadbind Clique // Rip the Seams",
+      "collector_number": "239",
+      "rarity": "uncommon",
+      "order": 36,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 30
+    },
+    {
+      "name": "Judge's Familiar",
+      "collector_number": "218",
+      "rarity": "uncommon",
+      "order": 37,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 32
+    },
+    {
+      "name": "Skyward Spider",
+      "collector_number": "146",
+      "rarity": "common",
+      "order": 38,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 21
+    },
+    {
+      "name": "Protect the Negotiators",
+      "collector_number": "62",
+      "rarity": "uncommon",
+      "order": 39,
+      "tier": "A",
+      "mod": -1,
+      "grade": "A−",
+      "rank": 5
+    },
+    {
+      "name": "Jubilant Skybonder",
+      "collector_number": "223",
+      "rarity": "uncommon",
+      "order": 40,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 38
+    },
+    {
+      "name": "Dovin, Hand of Control",
+      "collector_number": "229",
+      "rarity": "uncommon",
+      "order": 41,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 44
+    },
+    {
+      "name": "Depose // Deploy",
+      "collector_number": "225",
+      "rarity": "uncommon",
+      "order": 42,
+      "tier": "B",
+      "mod": -1,
+      "grade": "B−",
+      "rank": 12
+    },
+    {
+      "name": "Farm // Market",
+      "collector_number": "148",
+      "rarity": "uncommon",
+      "order": 43,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 41
+    },
+    {
+      "name": "Talisman of Progress",
+      "collector_number": "367",
+      "rarity": "uncommon",
+      "order": 44,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 29
+    },
+    {
+      "name": "Suppression Ray // Orderly Plaza",
+      "collector_number": "260",
+      "rarity": "uncommon",
+      "order": 45,
+      "tier": "A",
+      "mod": 1,
+      "grade": "A+",
+      "rank": 0
+    },
+    {
+      "name": "Azorius Signet",
+      "collector_number": "215",
+      "rarity": "uncommon",
+      "order": 46,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 28
+    }
+  ]
+}

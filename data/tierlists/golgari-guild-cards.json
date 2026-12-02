@@ -1,0 +1,568 @@
+{
+  "title": "Golgari Guild Cards",
+  "subtitle": "Jank Tank Tier Lists",
+  "exported": "2026-07-20T00:00:00.000Z",
+  "count": 56,
+  "cards": [
+    {
+      "name": "Baloth Null",
+      "collector_number": "152",
+      "rarity": "uncommon",
+      "order": 0,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 33
+    },
+    {
+      "name": "Elves of Deep Shadow",
+      "collector_number": "161",
+      "rarity": "common",
+      "order": 1,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 53
+    },
+    {
+      "name": "Lotleth Troll",
+      "collector_number": "177",
+      "rarity": "rare",
+      "order": 2,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 30
+    },
+    {
+      "name": "Honest Rutstein",
+      "collector_number": "207",
+      "rarity": "uncommon",
+      "order": 3,
+      "tier": "S",
+      "mod": 1,
+      "grade": "S+",
+      "rank": 0
+    },
+    {
+      "name": "Broodspinner",
+      "collector_number": "211",
+      "rarity": "uncommon",
+      "order": 4,
+      "tier": "A",
+      "mod": 1,
+      "grade": "A+",
+      "rank": 3
+    },
+    {
+      "name": "Insidious Roots",
+      "collector_number": "208",
+      "rarity": "uncommon",
+      "order": 5,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 23
+    },
+    {
+      "name": "Vinereap Mentor",
+      "collector_number": "238",
+      "rarity": "uncommon",
+      "order": 6,
+      "tier": "A",
+      "mod": 0,
+      "grade": "A",
+      "rank": 4
+    },
+    {
+      "name": "Rise of the Witch-king",
+      "collector_number": "221",
+      "rarity": "uncommon",
+      "order": 7,
+      "tier": "B",
+      "mod": -1,
+      "grade": "B−",
+      "rank": 15
+    },
+    {
+      "name": "Grisly Salvage",
+      "collector_number": "165",
+      "rarity": "common",
+      "order": 8,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 35
+    },
+    {
+      "name": "Binding the Old Gods",
+      "collector_number": "206",
+      "rarity": "uncommon",
+      "order": 9,
+      "tier": "B",
+      "mod": 0,
+      "grade": "B",
+      "rank": 9
+    },
+    {
+      "name": "Slimefoot, the Stowaway",
+      "collector_number": "205",
+      "rarity": "uncommon",
+      "order": 10,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 52
+    },
+    {
+      "name": "Skyfisher Spider",
+      "collector_number": "221",
+      "rarity": "uncommon",
+      "order": 11,
+      "tier": "B",
+      "mod": 1,
+      "grade": "B+",
+      "rank": 7
+    },
+    {
+      "name": "Rotwidow Pack",
+      "collector_number": "212",
+      "rarity": "uncommon",
+      "order": 12,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 51
+    },
+    {
+      "name": "Nyx Weaver",
+      "collector_number": "153",
+      "rarity": "uncommon",
+      "order": 13,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 50
+    },
+    {
+      "name": "Greta, Sweettooth Scourge",
+      "collector_number": "205",
+      "rarity": "uncommon",
+      "order": 14,
+      "tier": "B",
+      "mod": 0,
+      "grade": "B",
+      "rank": 11
+    },
+    {
+      "name": "Cloud of Darkness",
+      "collector_number": "217",
+      "rarity": "uncommon",
+      "order": 15,
+      "tier": "B",
+      "mod": 1,
+      "grade": "B+",
+      "rank": 6
+    },
+    {
+      "name": "Back for More",
+      "collector_number": "177",
+      "rarity": "uncommon",
+      "order": 16,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 21
+    },
+    {
+      "name": "Akawalli, the Seething Tower",
+      "collector_number": "220",
+      "rarity": "uncommon",
+      "order": 17,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 49
+    },
+    {
+      "name": "Acolyte of Affliction",
+      "collector_number": "206",
+      "rarity": "uncommon",
+      "order": 18,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 48
+    },
+    {
+      "name": "Teacher's Pest",
+      "collector_number": "238",
+      "rarity": "uncommon",
+      "order": 19,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 47
+    },
+    {
+      "name": "Skull Prophet",
+      "collector_number": "206",
+      "rarity": "uncommon",
+      "order": 20,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 46
+    },
+    {
+      "name": "Seedship Broodtender",
+      "collector_number": "227",
+      "rarity": "uncommon",
+      "order": 21,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 16
+    },
+    {
+      "name": "Savvy Hunter",
+      "collector_number": "271",
+      "rarity": "uncommon",
+      "order": 22,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 17
+    },
+    {
+      "name": "Moldervine Reclamation",
+      "collector_number": "214",
+      "rarity": "uncommon",
+      "order": 23,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 54
+    },
+    {
+      "name": "Lluwen, Exchange Student // Pest Friend",
+      "collector_number": "199",
+      "rarity": "uncommon",
+      "order": 24,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 22
+    },
+    {
+      "name": "Gloomshrieker",
+      "collector_number": "219",
+      "rarity": "uncommon",
+      "order": 25,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 27
+    },
+    {
+      "name": "Exdeath, Void Warlock // Neo Exdeath, Dimension's End",
+      "collector_number": "220",
+      "rarity": "uncommon",
+      "order": 26,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 28
+    },
+    {
+      "name": "Essenceknit Scholar",
+      "collector_number": "187",
+      "rarity": "uncommon",
+      "order": 27,
+      "tier": "A",
+      "mod": -1,
+      "grade": "A−",
+      "rank": 5
+    },
+    {
+      "name": "Drag to the Roots",
+      "collector_number": "213",
+      "rarity": "uncommon",
+      "order": 28,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 31
+    },
+    {
+      "name": "Diregraf Rebirth",
+      "collector_number": "220",
+      "rarity": "uncommon",
+      "order": 29,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 44
+    },
+    {
+      "name": "Cursed Wombat",
+      "collector_number": "181",
+      "rarity": "uncommon",
+      "order": 30,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 29
+    },
+    {
+      "name": "Catacomb Sifter",
+      "collector_number": "201",
+      "rarity": "uncommon",
+      "order": 31,
+      "tier": "B",
+      "mod": 1,
+      "grade": "B+",
+      "rank": 8
+    },
+    {
+      "name": "Broodheart Engine",
+      "collector_number": "193",
+      "rarity": "uncommon",
+      "order": 32,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 20
+    },
+    {
+      "name": "Bortuk Bonerattle",
+      "collector_number": "197",
+      "rarity": "uncommon",
+      "order": 33,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 34
+    },
+    {
+      "name": "Witherbloom Charm",
+      "collector_number": "244",
+      "rarity": "uncommon",
+      "order": 34,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 36
+    },
+    {
+      "name": "Wardens of the Cycle",
+      "collector_number": "125",
+      "rarity": "uncommon",
+      "order": 35,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D",
+      "rank": 45
+    },
+    {
+      "name": "Tainted Treats",
+      "collector_number": "170",
+      "rarity": "uncommon",
+      "order": 36,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 24
+    },
+    {
+      "name": "Pizza Face, Gastromancer",
+      "collector_number": "163",
+      "rarity": "uncommon",
+      "order": 37,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−",
+      "rank": 55
+    },
+    {
+      "name": "Old Man Willow",
+      "collector_number": "217",
+      "rarity": "uncommon",
+      "order": 38,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 19
+    },
+    {
+      "name": "Kraul Whipcracker",
+      "collector_number": "213",
+      "rarity": "uncommon",
+      "order": 39,
+      "tier": "B",
+      "mod": 0,
+      "grade": "B",
+      "rank": 12
+    },
+    {
+      "name": "Elvish Vatkeeper",
+      "collector_number": "223",
+      "rarity": "uncommon",
+      "order": 40,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 25
+    },
+    {
+      "name": "Spider Spawning",
+      "collector_number": "203",
+      "rarity": "uncommon",
+      "order": 41,
+      "tier": "B",
+      "mod": 0,
+      "grade": "B",
+      "rank": 10
+    },
+    {
+      "name": "Ravenous Squirrel",
+      "collector_number": "211",
+      "rarity": "uncommon",
+      "order": 42,
+      "tier": "B",
+      "mod": -1,
+      "grade": "B−",
+      "rank": 13
+    },
+    {
+      "name": "Life // Death",
+      "collector_number": "216",
+      "rarity": "uncommon",
+      "order": 43,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C",
+      "rank": 26
+    },
+    {
+      "name": "Tear Asunder",
+      "collector_number": "183",
+      "rarity": "uncommon",
+      "order": 44,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 32
+    },
+    {
+      "name": "Disruptive Stormbrood // Petty Revenge",
+      "collector_number": "178",
+      "rarity": "uncommon",
+      "order": 45,
+      "tier": "S",
+      "mod": 0,
+      "grade": "S",
+      "rank": 1
+    },
+    {
+      "name": "Long Feng, Grand Secretariat",
+      "collector_number": "233",
+      "rarity": "uncommon",
+      "order": 46,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 37
+    },
+    {
+      "name": "Urborg Repossession",
+      "collector_number": "114",
+      "rarity": "common",
+      "order": 47,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−",
+      "rank": 38
+    },
+    {
+      "name": "Vraska, Swarm's Eminence",
+      "collector_number": "236",
+      "rarity": "uncommon",
+      "order": 48,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 43
+    },
+    {
+      "name": "Lord Dregg, Insect Invader",
+      "collector_number": "65",
+      "rarity": "uncommon",
+      "order": 49,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 42
+    },
+    {
+      "name": "Gingerbread Hunter // Puny Snack",
+      "collector_number": "227",
+      "rarity": "uncommon",
+      "order": 50,
+      "tier": "B",
+      "mod": -1,
+      "grade": "B−",
+      "rank": 14
+    },
+    {
+      "name": "Ice Cream Kitty",
+      "collector_number": "150",
+      "rarity": "common",
+      "order": 51,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 41
+    },
+    {
+      "name": "Badlands Revival",
+      "collector_number": "194",
+      "rarity": "uncommon",
+      "order": 52,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+",
+      "rank": 18
+    },
+    {
+      "name": "Revitalizing Repast // Old-Growth Grove",
+      "collector_number": "256",
+      "rarity": "uncommon",
+      "order": 53,
+      "tier": "S",
+      "mod": -1,
+      "grade": "S−",
+      "rank": 2
+    },
+    {
+      "name": "Golgari Signet",
+      "collector_number": "262",
+      "rarity": "common",
+      "order": 54,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 39
+    },
+    {
+      "name": "Talisman of Resilience",
+      "collector_number": "234",
+      "rarity": "uncommon",
+      "order": 55,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+",
+      "rank": 40
+    }
+  ]
+}
