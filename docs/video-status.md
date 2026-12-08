@@ -3,7 +3,7 @@
 Every Peasant tier list and set review video, oldest first, with what we have for it.
 `tools/video_status.py` makes this file from the repository. Do not edit it by hand.
 
-**48 videos. 41 on the site. 0 need the final tier list image. 0 need a transcript.**
+**49 videos. 42 on the site. 0 need the final tier list image. 0 need a transcript.**
 
 - **Tier list data:** *Export* is the file from the tier list tool. *From image* means the grades were rebuilt from the final tier list image.
 - **Final image:** a screenshot of the finished tier list, kept in `docs/tierlist-images/`.
@@ -60,3 +60,4 @@ Every Peasant tier list and set review video, oldest first, with what we have fo
 | 2026-11-16 | [Ungodly Token Spam · White 4-Drop Creatures Peasant Cube Tier List](https://youtu.be/UqPPTdFnV24) | Export | — | [white-4-drops.txt](../transcripts/white-4-drops.txt) | [page](https://jankdivergaming.com/tierlists/white-4-drops/) |  |
 | 2026-11-23 | [The Best Counterspells Are... White Cards?? · White Peasant Cube Instants/Sorceries Tier List](https://youtu.be/z3fKedykAiQ) | Export | — | [white-instants-and-sorceries.txt](../transcripts/white-instants-and-sorceries.txt) | [page](https://jankdivergaming.com/tierlists/white-instants-and-sorceries/) |  |
 | 2026-11-30 | [Unbelievablue Noncreature Spells · Blue Peasant Cube Artifacts/Enchantments Tier List](https://youtu.be/ODLYj42FU20) | Export | — | [blue-noncreature-permanents.txt](../transcripts/blue-noncreature-permanents.txt) | [page](https://jankdivergaming.com/tierlists/blue-noncreature-permanents/) |  |
+| 2026-12-07 | [Slim Pickings For Blue Mages · Blue 4-Drop Creatures Peasant Cube Tier List](https://youtu.be/8z6gJ0rWaZg) | Export | — | [blue-4-drops.txt](../transcripts/blue-4-drops.txt) | [page](https://jankdivergaming.com/tierlists/blue-4-drops/) |  |

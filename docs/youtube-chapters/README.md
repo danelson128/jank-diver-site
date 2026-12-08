@@ -45,6 +45,7 @@ Each `.txt` file in this folder is a list of chapters for one video: one line pe
 | [Blink And You'll Miss These Blue-White Bangers (Azorius)](https://youtu.be/_G-5WlNSySw) | `azorius-guild-cards.txt` |
 | [The Doom Blade Immunity Club (Black 3-Drop Creatures)](https://youtu.be/JkRZU2kQRvs) | `black-3-drops.txt` |
 | [Join The Golgari Safari (Golgari)](https://youtu.be/SN1xbsWXXrA) | `golgari-guild-cards.txt` |
+| [Slim Pickings For Blue Mages (Blue 4-Drop Creatures)](https://youtu.be/8z6gJ0rWaZg) | `blue-4-drops.txt` |
 
 **Some videos already have chapters on YouTube** (for example Reality Fracture, The Hobbit and Orzhov). They seem to be YouTube's automatic chapters: the card names are spelled loosely, and in long videos the times drift several minutes away from where each card is actually introduced. The files here replace them with exact times.
 

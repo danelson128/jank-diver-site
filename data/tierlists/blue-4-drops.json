@@ -1,0 +1,358 @@
+{
+  "title": "Blue 4-Drop Creatures",
+  "subtitle": "Jank Tank Tier Lists",
+  "exported": "2026-12-07T14:32:08.481Z",
+  "count": 35,
+  "cards": [
+    {
+      "name": "Wing Splicer",
+      "cubes": 10,
+      "collector_number": "50",
+      "rarity": "uncommon",
+      "order": 0,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C"
+    },
+    {
+      "name": "Clone",
+      "cubes": 6,
+      "collector_number": "51",
+      "rarity": "uncommon",
+      "order": 1,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D"
+    },
+    {
+      "name": "Lyla, Holographic Assistant",
+      "cubes": 4,
+      "collector_number": "7",
+      "rarity": "uncommon",
+      "order": 2,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D"
+    },
+    {
+      "name": "Whirler Rogue",
+      "cubes": 61,
+      "collector_number": "83",
+      "rarity": "uncommon",
+      "order": 3,
+      "tier": "S",
+      "mod": 1,
+      "grade": "S+"
+    },
+    {
+      "name": "Cynette, Jelly Drover",
+      "cubes": 29,
+      "collector_number": "35",
+      "rarity": "uncommon",
+      "order": 4,
+      "tier": "S",
+      "mod": 1,
+      "grade": "S+"
+    },
+    {
+      "name": "Talrand's Invocation",
+      "cubes": 24,
+      "collector_number": "73",
+      "rarity": "uncommon",
+      "order": 5,
+      "tier": "A",
+      "mod": 0,
+      "grade": "A"
+    },
+    {
+      "name": "Kasmina, Enigmatic Mentor",
+      "cubes": 23,
+      "collector_number": "56",
+      "rarity": "uncommon",
+      "order": 6,
+      "tier": "B",
+      "mod": 0,
+      "grade": "B"
+    },
+    {
+      "name": "Outlaw Stitcher",
+      "cubes": 3,
+      "collector_number": "59",
+      "rarity": "uncommon",
+      "order": 7,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−"
+    },
+    {
+      "name": "Murmuring Mystic",
+      "cubes": 39,
+      "collector_number": "45",
+      "rarity": "uncommon",
+      "order": 8,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+"
+    },
+    {
+      "name": "Whispering Wizard",
+      "cubes": 0,
+      "collector_number": "88",
+      "rarity": "uncommon",
+      "order": 9,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C"
+    },
+    {
+      "name": "Tanufel Rimespeaker",
+      "cubes": 1,
+      "collector_number": "77",
+      "rarity": "uncommon",
+      "order": 10,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−"
+    },
+    {
+      "name": "Traxos, Academy Guardian",
+      "cubes": 11,
+      "collector_number": "222",
+      "rarity": "uncommon",
+      "order": 11,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−"
+    },
+    {
+      "name": "Serpentine Curve",
+      "cubes": 2,
+      "collector_number": "52",
+      "rarity": "common",
+      "order": 12,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D"
+    },
+    {
+      "name": "Micromancer",
+      "cubes": 13,
+      "collector_number": "57",
+      "rarity": "uncommon",
+      "order": 13,
+      "tier": "B",
+      "mod": -1,
+      "grade": "B−"
+    },
+    {
+      "name": "Archaeomancer",
+      "cubes": 12,
+      "collector_number": "41",
+      "rarity": "common",
+      "order": 14,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−"
+    },
+    {
+      "name": "Organ Hoarder",
+      "cubes": 7,
+      "collector_number": "66",
+      "rarity": "common",
+      "order": 15,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−"
+    },
+    {
+      "name": "Transplant Theorist",
+      "cubes": 3,
+      "collector_number": "73",
+      "rarity": "uncommon",
+      "order": 16,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+"
+    },
+    {
+      "name": "Ray Fillet, Man Ray",
+      "cubes": 3,
+      "collector_number": "49",
+      "rarity": "uncommon",
+      "order": 17,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−"
+    },
+    {
+      "name": "Ensign Pavel Chekov",
+      "cubes": 0,
+      "collector_number": "57",
+      "rarity": "uncommon",
+      "order": 18,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C"
+    },
+    {
+      "name": "Splash Lasher",
+      "cubes": 3,
+      "collector_number": "73",
+      "rarity": "uncommon",
+      "order": 19,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+"
+    },
+    {
+      "name": "Mist Raven",
+      "cubes": 3,
+      "collector_number": "67",
+      "rarity": "common",
+      "order": 20,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−"
+    },
+    {
+      "name": "Moonsnare Specialist",
+      "cubes": 1,
+      "collector_number": "70",
+      "rarity": "common",
+      "order": 21,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+"
+    },
+    {
+      "name": "Ninja of the Deep Hours",
+      "cubes": 22,
+      "collector_number": "44",
+      "rarity": "common",
+      "order": 22,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−"
+    },
+    {
+      "name": "Bigfin Bouncer",
+      "cubes": 0,
+      "collector_number": "31",
+      "rarity": "common",
+      "order": 23,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−"
+    },
+    {
+      "name": "A.I.M. Scientists",
+      "cubes": 2,
+      "collector_number": "44",
+      "rarity": "common",
+      "order": 24,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D"
+    },
+    {
+      "name": "Meneldor, Swift Savior",
+      "cubes": 9,
+      "collector_number": "62",
+      "rarity": "uncommon",
+      "order": 25,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D"
+    },
+    {
+      "name": "Moonblade Shinobi",
+      "cubes": 2,
+      "collector_number": "59",
+      "rarity": "common",
+      "order": 26,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+"
+    },
+    {
+      "name": "Copycrook",
+      "cubes": 4,
+      "collector_number": "55",
+      "rarity": "uncommon",
+      "order": 27,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+"
+    },
+    {
+      "name": "Mister Fantastic, Reed Richards",
+      "cubes": 2,
+      "collector_number": "66",
+      "rarity": "uncommon",
+      "order": 28,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C"
+    },
+    {
+      "name": "Teo, Spirited Glider",
+      "cubes": 2,
+      "collector_number": "74",
+      "rarity": "uncommon",
+      "order": 29,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+"
+    },
+    {
+      "name": "Glimmerburst",
+      "cubes": 0,
+      "collector_number": "62",
+      "rarity": "common",
+      "order": 30,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+"
+    },
+    {
+      "name": "Oneirophage",
+      "cubes": 3,
+      "collector_number": "60",
+      "rarity": "uncommon",
+      "order": 31,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−"
+    },
+    {
+      "name": "Sabotage Strategist",
+      "cubes": 1,
+      "collector_number": "59",
+      "rarity": "uncommon",
+      "order": 32,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D"
+    },
+    {
+      "name": "Tide Skimmer",
+      "cubes": 0,
+      "collector_number": "79",
+      "rarity": "uncommon",
+      "order": 33,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D"
+    },
+    {
+      "name": "Pestered Wellguard",
+      "cubes": 0,
+      "collector_number": "63",
+      "rarity": "uncommon",
+      "order": 34,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−"
+    }
+  ]
+}
