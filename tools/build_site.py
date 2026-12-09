@@ -15,6 +15,8 @@ What it makes, next to a copy of the normal site:
   tierlists/<slug>/index.html  one page per tier list
   tierlists/index.html         all tier lists
   top-cards/index.html         cards whose most recent grade is S or A (see TOP)
+  cubes/<slug>/index.html      each cube in data/cubes.json as a tier list of its most recent grades
+  cubes/index.html             our cubes
   data/card-pages.json         card name -> page slug (the app links to the pages with it)
   sitemap.xml, robots.txt, 404.html
 
@@ -43,6 +45,7 @@ RARITY = ["common", "uncommon", "rare", "mythic"]
 
 # The page of cards whose most recent grade is S or A. Change the name here only.
 TOP = {"path": "/top-cards/", "title": "S & A Tier Cards"}
+CUBES = {"path": "/cubes/", "title": "Our Cubes"}
 SECTIONS = [("W", "White"), ("U", "Blue"), ("B", "Black"), ("R", "Red"), ("G", "Green"), ("M", "Multicolor"), ("C", "Colorless")]
 
 
@@ -197,6 +200,7 @@ def page(site, *, title, description, path, image="", sub="", body, scripts=""):
         <a href="/#/videos">Videos</a>
         <a href="/#/tierlists"{' class="active"' if sub == 'Tier Lists' else ''}>Tier Lists</a>
         <a href="/#/search"{' class="active"' if sub == 'Cards' else ''}>Card Search</a>
+        <a href="{CUBES['path']}"{' class="active"' if sub == CUBES['title'] else ''}>{CUBES['title']}</a>
       </nav>
       {f'<a class="btn-outline discord-btn" href="{E(links["Discord"])}" target="_blank" rel="noopener">Discord</a>' if links.get("Discord") else ""}
     </div>
@@ -400,6 +404,22 @@ def section_of(list_title, info):
     return "C" if not ci else ("M" if len(ci) > 1 else ci[0])
 
 
+SECTION_SCRIPT = """  <script>
+    (function () {
+      var seg = document.getElementById("sections");
+      seg.addEventListener("click", function (e) {
+        var b = e.target.closest("button");
+        if (!b) return;
+        seg.querySelectorAll("button").forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); });
+        document.querySelectorAll(".top-board .art-card").forEach(function (a) {
+          a.hidden = !!b.dataset.s && a.dataset.s !== b.dataset.s;
+        });
+      });
+    })();
+  </script>
+"""
+
+
 def top_page(site, cards, slugs, index):
     # entries[0] is the most recent grade: lists are sorted newest first.
     top = []
@@ -433,25 +453,120 @@ def top_page(site, cards, slugs, index):
     <div class="board top-board">
 {chr(10).join(rows)}
     </div>"""
-    scripts = """  <script>
-    (function () {
-      var seg = document.getElementById("sections");
-      seg.addEventListener("click", function (e) {
-        var b = e.target.closest("button");
-        if (!b) return;
-        seg.querySelectorAll("button").forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); });
-        document.querySelectorAll(".top-board .art-card").forEach(function (a) {
-          a.hidden = !!b.dataset.s && a.dataset.s !== b.dataset.s;
-        });
-      });
-    })();
-  </script>
-"""
+    scripts = SECTION_SCRIPT
     best = ", ".join(c["name"] for _, c, _ in sorted(top, key=lambda x: grade_index(x[1]))[:4])
     image = ((cards.get(norm(best.split(", ")[0])) or {}).get("image") or {}).get("large", "") if top else ""
     return page(site, title=f"{TOP['title']}: Peasant Cube | Jank Diver Gaming",
                 description=f"The {len(top)} Peasant Cube cards Jank Diver Gaming most recently graded S or A for cube equity, including {best}.",
                 path=TOP["path"], image=image, sub="Tier Lists", body=body, scripts=scripts)
+
+
+def load_cubes():
+    """The cubes in data/cubes.json, as saved by tools/fetch_cubes.py."""
+    f = DATA / "cubes.json"
+    out = []
+    for m in json.loads(f.read_text()) if f.exists() else []:
+        cf = DATA / "cubes" / f"{m['slug']}.json"
+        if cf.exists():
+            out.append({"slug": m["slug"], **json.loads(cf.read_text())})
+    return out
+
+
+def scryfall_img(sid):
+    return f"https://cards.scryfall.io/normal/front/{sid[0]}/{sid[1]}/{sid}.jpg" if len(sid) > 2 else ""
+
+
+def cube_rows(cube, cards, index):
+    """(card, list, graded card, section) for each card in the cube. Cube Cobra can give
+    only the front face of a two-faced card, so the front face is also a match."""
+    front = {}
+    for key, e in index.items():
+        front.setdefault(norm(e["name"].split(" // ")[0]), key)
+    rows = []
+    for x in cube["cards"]:
+        key = norm(x["name"])
+        key = key if key in index else front.get(norm(x["name"].split(" // ")[0]))
+        if key:
+            l, c = index[key]["entries"][0]
+            sec = section_of(l["title"], cards.get(key) or {"color_identity": x["color_identity"]})
+            rows.append((x, l, c, key, sec))
+        else:
+            rows.append((x, None, None, None, section_of("", {"color_identity": x["color_identity"]})))
+    return rows
+
+
+def cube_counts(rows):
+    n = {t: 0 for t in TIERS + ["?"]}
+    for _, _, c, _, _ in rows:
+        n[c["tier"] if c else "?"] += 1
+    return n
+
+
+def cube_page(site, cards, slugs, index, cube):
+    rows = cube_rows(cube, cards, index)
+    order = [code for code, _ in SECTIONS]
+    board = []
+    for t in TIERS + ["?"]:
+        cs = [r for r in rows if (r[2]["tier"] if r[2] else "?") == t]
+        if not cs:
+            continue
+        tiles = []
+        if t == "?":
+            cs.sort(key=lambda r: (order.index(r[4]), r[0]["cmc"] or 0, slugify(r[0]["name"])))
+            for x, _, _, _, sec in cs:
+                pic = f'<img src="{E(scryfall_img(x["scryfall_id"]))}" alt="{E(x["name"])}" loading="lazy">' if x["scryfall_id"] else E(x["name"])
+                href = f' href="{E(x["scryfall_uri"])}" target="_blank" rel="noopener"' if x["scryfall_uri"] else ""
+                tiles.append(f"""<a class="art-card" data-s="{sec}"{href} title="{E(x['name'])}: not graded yet">
+            <span class="img">{pic}</span></a>""")
+        else:
+            cs.sort(key=lambda r: (grade_index(r[2]), order.index(r[4]), slugify(r[0]["name"])))
+            for x, l, c, key, sec in cs:
+                pic = f'<img src="{E(scryfall_img(x["scryfall_id"]))}" alt="{E(x["name"])}" loading="lazy">' if x["scryfall_id"] else img(cards, c["name"])
+                tiles.append(f"""<a class="art-card" data-s="{sec}" href="/cards/{slugs[key]}/" title="{E(c['name'])}: {E(grade_label(c))} in {E(l['title'])}">
+            <span class="img">{pic}</span><span class="g" style="background:{grade_color(grade_index(c))}">{E(grade_label(c))}</span>
+            <span class="src">{E(l['title'])} · {E(fmt_date(l['date'], l['approx']))}</span></a>""")
+        label = t if t != "?" else "Not graded"
+        color = grade_color(TIERS.index(t) * 3 + 1) if t != "?" else "var(--line)"
+        board.append(f"""      <div class="grade-row{' ungraded' if t == '?' else ''}">
+        <div class="grade-label" style="border-color:{color}">{label}</div>
+        <div class="art-chips">{"".join(tiles)}</div>
+      </div>""")
+    counts = {code: sum(r[4] == code for r in rows) for code, _ in SECTIONS}
+    buttons = f'<button type="button" data-s="" aria-pressed="true">All <span class="n">{len(rows)}</span></button>' + "".join(
+        f'<button type="button" data-s="{code}" aria-pressed="false">{name} <span class="n">{counts[code]}</span></button>'
+        for code, name in SECTIONS if counts[code])
+    path = f"{CUBES['path']}{cube['slug']}/"
+    body = f"""    <nav class="crumbs mono" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="{CUBES['path']}">{CUBES['title']}</a> › <span>{E(cube['name'])}</span></nav>
+    <div class="page-head"><div><h1>{E(cube['name'])}</h1>
+      <p class="mono">{len(rows)} cards · each card shows its most recent grade</p></div>
+      <a class="btn-outline" href="{E(cube['url'])}" target="_blank" rel="noopener">View on Cube Cobra</a></div>
+    <div class="top-filter"><span class="label">Section</span><div class="seg" id="sections">{buttons}</div></div>
+    <div class="board top-board">
+{chr(10).join(board)}
+    </div>"""
+    return page(site, title=f"{cube['name']}: Tier List | Jank Diver Gaming",
+                description=f"Every card in {cube['name']}, a {len(rows)}-card Peasant cube, sorted by Jank Diver Gaming's most recent grade.",
+                path=path, sub=CUBES["title"], body=body, scripts=SECTION_SCRIPT)
+
+
+def cubes_index(site, cards, index, cubes):
+    items = []
+    for cube in cubes:
+        n = cube_counts(cube_rows(cube, cards, index))
+        split = " · ".join(f"{t} {n[t]}" for t in TIERS if n[t]) + f" · Not graded {n['?']}"
+        items.append(f"""      <a class="cube-item" href="{CUBES['path']}{cube['slug']}/">
+        <strong>{E(cube['name'])}</strong>
+        <span class="mono">{len(cube['cards'])} cards</span>
+        <span class="mono muted">{split}</span>
+      </a>""")
+    body = f"""    <nav class="crumbs mono" aria-label="Breadcrumb"><a href="/">Home</a> › <span>{CUBES['title']}</span></nav>
+    <div class="page-head"><div><h1>{CUBES['title']}</h1></div></div>
+    <div class="cube-list">
+{chr(10).join(items)}
+    </div>"""
+    return page(site, title=f"{CUBES['title']} | Jank Diver Gaming",
+                description="Jank Diver Gaming's Peasant cubes, as tier lists of our most recent grades.",
+                path=CUBES["path"], sub=CUBES["title"], body=body)
 
 
 def not_found(site):
@@ -499,9 +614,13 @@ def build(out):
         write(f"tierlists/{l['slug']}/index.html", tierlist_page(site, cards, slugs, l))
     write("tierlists/index.html", lists_index(site, cards, lists))
     write(TOP["path"].strip("/") + "/index.html", top_page(site, cards, slugs, index))
+    cubes = load_cubes()
+    for cube in cubes:
+        write(f"{CUBES['path'].strip('/')}/{cube['slug']}/index.html", cube_page(site, cards, slugs, index, cube))
+    write(CUBES["path"].strip("/") + "/index.html", cubes_index(site, cards, index, cubes))
     write("404.html", not_found(site))
 
-    urls = ["/", "/cards/", "/tierlists/", TOP["path"]] + [f"/tierlists/{l['slug']}/" for l in lists] + [f"/cards/{s}/" for s in sorted(owner)]
+    urls = ["/", "/cards/", "/tierlists/", TOP["path"], CUBES["path"]] + [f"{CUBES['path']}{c['slug']}/" for c in cubes] + [f"/tierlists/{l['slug']}/" for l in lists] + [f"/cards/{s}/" for s in sorted(owner)]
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
           + "".join(f"  <url><loc>{E(base + u)}</loc></url>\n" for u in urls) + "</urlset>\n")
     write("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {base}/sitemap.xml\n")

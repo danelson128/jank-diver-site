@@ -1,0 +1,3700 @@
+{
+ "name": "Jank Diver Peasant Cube",
+ "cubecobra": "jdgp",
+ "url": "https://cubecobra.com/cube/list/jdgp",
+ "fetched": "2026-12-09",
+ "cards": [
+  {
+   "name": "Elite Interceptor",
+   "scryfall_id": "2970683e-e69c-42cb-a067-34abd56fb42b",
+   "color_identity": [
+    "W"
+   ],
+   "type": "Creature — Human Wizard",
+   "cmc": 1,
+   "scryfall_uri": "https://scryfall.com/card/sos/12/elite-interceptor-rejoinder"
+  },
+  {
+   "name": "Leonardo, Leader in Blue",
+   "scryfall_id": "d6eaae35-d513-43d8-be2d-b97c15e25937",
+   "color_identity": [
+    "W"
+   ],
+   "type": "Legendary Creature — Mutant Ninja Turtle",
+   "cmc": 1,
+   "scryfall_uri": "https://scryfall.com/card/tmt/16/leonardo-leader-in-blue"
+  },
+  {
+   "name": "Momo, Playful Pet",
+   "scryfall_id": "9350bf4a-fa12-4867-b31f-1f1394d99571",
+   "color_identity": [
+    "W"
+   ],
+   "type": "Legendary Creature — Lemur Bat Ally",
+   "cmc": 1,
+   "scryfall_uri": "https://scryfall.com/card/tla/30/momo-playful-pet"
+  },
+  {
+   "name": "Novice Inspector",
+   "scryfall_id": "0ad38866-fc5f-4f62-89c1-afc0f50765aa",
+   "color_identity": [
+    "W"
+   ],
+   "type": "Creature — Human Detective",
+   "cmc": 1,
+   "scryfall_uri": "https://scryfall.com/card/mkm/29/novice-inspector"
+  },
+  {
+   "name": "Nurturing Pixie",
+   "scryfall_id": "0fe155f6-888b-41a0-a9a0-be7bea998718",
+   "color_identity": [
+    "W"
+   ],
+   "type": "Creature — Faerie Rogue",
+   "cmc": 1,
+   "scryfall_uri": "https://scryfall.com/card/otj/20/nurturing-pixie"
+  },
+  {
+   "name": "Ruin-Lurker Bat",
+   "scryfall_id": "d6bedf13-c2bc-4e5d-aba3-3c0d5495a9bb",
+   "color_identity": [
+    "W"
+   ],
+   "type": "Creature — Bat",
+   "cmc": 1,
+   "scryfall_uri": "https://scryfall.com/card/lci/33/ruin-lurker-bat"
+  },
+  {
+   "name": "Steadfast Unicorn",
+   "scryfall_id": "5a93d9c2-2ff3-4f51-918c-577260aa08fc",
+   "color_identity": [
+    "W"
+   ],
+   "type": "Creature — Unicorn",
+   "cmc": 1,
+   "scryfall_uri": "https://scryfall.com/card/hbg/104/steadfast-unicorn"
+  },
+  {
+   "name": "Thraben Inspector",
+   "scryfall_id": "c9dca1ec-c5cb-4ddf-893c-e95249a288f1",
+   "color_identity": [
+    "W"
+   ],
+   "type": "Creature — Human Soldier",
+   "cmc": 1,
+   "scryfall_uri": "https://scryfall.com/card/ha4/3/thraben-inspector"
+  },
+  {
+   "name": "Clarion Spirit",
+   "scryfall_id": "86a4c348-1012-4339-960a-c7bc7fd84fbb",
+   "color_identity": [
+    "W"
+   ],
+   "type": "Creature — Spirit",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/khm/6/clarion-spirit"
+  },
+  {
+   "name": "Gloryheath Lynx",
+   "scryfall_id": "ea3ac678-8b74-4865-a896-c42692c02341",
+   "color_identity": [
+    "W"
+   ],
+   "type": "Creature — Cat Mount",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/dft/14/gloryheath-lynx"
+  },
+  {
+   "name": "Lita, Little Orphan Amphibian",
+   "scryfall_id": "9fbaabb5-e981-4cbf-888c-46449412711f",
+   "color_identity": [
+    "W"
+   ],
+   "type": "Legendary Creature — Mutant Ninja Turtle",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/tmt/19/lita-little-orphan-amphibian"
+  },
+  {
+   "name": "Norn's Inquisitor",
+   "scryfall_id": "d387b608-ba4e-49c8-bd81-37594290a352",
+   "color_identity": [
+    "W"
+   ],
+   "type": "Creature — Phyrexian Knight",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/mom/29/norns-inquisitor"
+  },
+  {
+   "name": "Splitskin Doll",
+   "scryfall_id": "0453be94-e59b-48f1-a488-7a9fd96a627e",
+   "color_identity": [
+    "W"
+   ],
+   "type": "Artifact Creature — Toy",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/dsk/33/splitskin-doll"
+  },
+  {
+   "name": "Sunpearl Kirin",
+   "scryfall_id": "18292b9c-0f42-4ce2-8b85-35d06cf45a63",
+   "color_identity": [
+    "W"
+   ],
+   "type": "Creature — Kirin",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/tdm/29/sunpearl-kirin"
+  },
+  {
+   "name": "Teyo, Lightshield Expert",
+   "scryfall_id": "5f7521d7-9f1f-4f03-b2ea-dd2a1b1e4e5b",
+   "color_identity": [
+    "W"
+   ],
+   "type": "Legendary Creature — Human Cleric",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/fra/204/teyo-lightshield-expert"
+  },
+  {
+   "name": "Water Tribe Rallier",
+   "scryfall_id": "4e744b6c-1c2f-451a-818a-5ee7785b5213",
+   "color_identity": [
+    "W"
+   ],
+   "type": "Creature — Human Soldier Ally",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/tla/42/water-tribe-rallier"
+  },
+  {
+   "name": "Annex Sentry",
+   "scryfall_id": "04baad61-1b51-4602-9e33-0de4a9f34793",
+   "color_identity": [
+    "W"
+   ],
+   "type": "Artifact Creature — Phyrexian Cleric",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/one/2/annex-sentry"
+  },
+  {
+   "name": "Combat Thresher",
+   "scryfall_id": "74dfabfd-e13b-4512-a733-abe514be6404",
+   "color_identity": [
+    "W"
+   ],
+   "type": "Artifact Creature — Construct",
+   "cmc": 7,
+   "scryfall_uri": "https://scryfall.com/card/bro/35/combat-thresher"
+  },
+  {
+   "name": "Dalkovan Packbeasts",
+   "scryfall_id": "4df7b253-6107-47d6-b650-cb4d3e0aec6b",
+   "color_identity": [
+    "W"
+   ],
+   "type": "Creature — Ox",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/tdm/7/dalkovan-packbeasts"
+  },
+  {
+   "name": "Hologram Janeway",
+   "scryfall_id": "02d29047-a7b8-43fb-8b90-b35ba34da5f9",
+   "color_identity": [
+    "W"
+   ],
+   "type": "Legendary Artifact Creature — Illusion Officer",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/trk/21/hologram-janeway"
+  },
+  {
+   "name": "Hop to It",
+   "scryfall_id": "ee7207f8-5daa-42af-aeea-7a489047110b",
+   "color_identity": [
+    "W"
+   ],
+   "type": "Sorcery",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/blb/16/hop-to-it"
+  },
+  {
+   "name": "Rescue Girl, First Responder",
+   "scryfall_id": "699874e3-1ccf-4a6c-8371-61040de82d08",
+   "color_identity": [
+    "W"
+   ],
+   "type": "Legendary Creature — Human Cleric",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/fra/202/rescue-girl-first-responder"
+  },
+  {
+   "name": "Aang, the Last Airbender",
+   "scryfall_id": "245e008c-e073-443f-9592-6f628c0026ec",
+   "color_identity": [
+    "W"
+   ],
+   "type": "Legendary Creature — Human Avatar Ally",
+   "cmc": 4,
+   "scryfall_uri": "https://scryfall.com/card/tla/4/aang-the-last-airbender"
+  },
+  {
+   "name": "Delivery Moogle",
+   "scryfall_id": "f58840dc-c641-4092-8b67-9c0d449af715",
+   "color_identity": [
+    "W"
+   ],
+   "type": "Creature — Moogle",
+   "cmc": 4,
+   "scryfall_uri": "https://scryfall.com/card/fin/15/delivery-moogle"
+  },
+  {
+   "name": "Okoye, Dora Milaje Leader",
+   "scryfall_id": "2c89acf5-20f0-4441-b96f-2c5cacd685fb",
+   "color_identity": [
+    "W"
+   ],
+   "type": "Legendary Creature — Human Warrior Hero",
+   "cmc": 4,
+   "scryfall_uri": "https://scryfall.com/card/msh/27/okoye-dora-milaje-leader"
+  },
+  {
+   "name": "Spider-UK",
+   "scryfall_id": "6beb4548-1fab-4b9e-bf24-f7b9aadecc87",
+   "color_identity": [
+    "W"
+   ],
+   "type": "Legendary Creature — Spider Human Hero",
+   "cmc": 4,
+   "scryfall_uri": "https://scryfall.com/card/spm/17/spider-uk"
+  },
+  {
+   "name": "Starfield Shepherd",
+   "scryfall_id": "1226e575-aa78-4c68-be1d-6e5c2dc6315b",
+   "color_identity": [
+    "W"
+   ],
+   "type": "Creature — Angel",
+   "cmc": 5,
+   "scryfall_uri": "https://scryfall.com/card/eoe/37/starfield-shepherd"
+  },
+  {
+   "name": "Fight as One",
+   "scryfall_id": "5c62ea13-9bd5-46ce-a861-68cf9a2c6f8c",
+   "color_identity": [
+    "W"
+   ],
+   "type": "Instant",
+   "cmc": 1,
+   "scryfall_uri": "https://scryfall.com/card/iko/12/fight-as-one"
+  },
+  {
+   "name": "Getaway Glamer",
+   "scryfall_id": "69689049-a704-4f16-84ee-4d5d915028ec",
+   "color_identity": [
+    "W"
+   ],
+   "type": "Instant",
+   "cmc": 1,
+   "scryfall_uri": "https://scryfall.com/card/otj/14/getaway-glamer"
+  },
+  {
+   "name": "Kabira Takedown",
+   "scryfall_id": "366e9845-019d-47cc-adb8-8fbbaad35b6d",
+   "color_identity": [
+    "W"
+   ],
+   "type": "Instant",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/znr/19/kabira-takedown-kabira-plateau"
+  },
+  {
+   "name": "Pride of Conquerors",
+   "scryfall_id": "ff0a769c-6602-4f6f-a388-f5aa15fb3c90",
+   "color_identity": [
+    "W"
+   ],
+   "type": "Instant",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/rix/17/pride-of-conquerors"
+  },
+  {
+   "name": "Reprieve",
+   "scryfall_id": "1bd3fa8a-6c50-4f7f-9ae3-0810eec5e3db",
+   "color_identity": [
+    "W"
+   ],
+   "type": "Instant",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/ltr/26/reprieve"
+  },
+  {
+   "name": "Thraben Charm",
+   "scryfall_id": "dd28a646-f38f-4cdf-948c-969cd979e5e6",
+   "color_identity": [
+    "W"
+   ],
+   "type": "Instant",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/mh3/45/thraben-charm"
+  },
+  {
+   "name": "Airbending Lesson",
+   "scryfall_id": "e2bcd0a6-e94d-4a21-a334-a57459c1b8cc",
+   "color_identity": [
+    "W"
+   ],
+   "type": "Instant — Lesson",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/tla/8/airbending-lesson"
+  },
+  {
+   "name": "Rally the Monastery",
+   "scryfall_id": "b56e0037-8143-4c13-83e1-0c3f44e685ea",
+   "color_identity": [
+    "W"
+   ],
+   "type": "Instant",
+   "cmc": 4,
+   "scryfall_uri": "https://scryfall.com/card/tdm/19/rally-the-monastery"
+  },
+  {
+   "name": "Hexhaven Battalion",
+   "scryfall_id": "3b6ac80e-c726-4bd0-893a-e666041a04a6",
+   "color_identity": [
+    "W"
+   ],
+   "type": "Sorcery",
+   "cmc": 6,
+   "scryfall_uri": "https://scryfall.com/card/fra/12/hexhaven-battalion"
+  },
+  {
+   "name": "Portable Hole",
+   "scryfall_id": "80fca8c0-ae3e-439e-b202-228b9f360e9a",
+   "color_identity": [
+    "W"
+   ],
+   "type": "Artifact",
+   "cmc": 1,
+   "scryfall_uri": "https://scryfall.com/card/afr/33/portable-hole"
+  },
+  {
+   "name": "Carrot Cake",
+   "scryfall_id": "eb03bb4f-8b4b-417e-bfc6-294cd2186b2e",
+   "color_identity": [
+    "W"
+   ],
+   "type": "Artifact — Food",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/blb/7/carrot-cake"
+  },
+  {
+   "name": "Citizen's Crowbar",
+   "scryfall_id": "b68896f5-1e13-400a-a327-b6c6f00858b7",
+   "color_identity": [
+    "W"
+   ],
+   "type": "Artifact — Equipment",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/snc/8/citizens-crowbar"
+  },
+  {
+   "name": "Clay-Fired Bricks",
+   "scryfall_id": "8aece300-656b-4e0d-a45f-aa7feaff0a4e",
+   "color_identity": [
+    "W"
+   ],
+   "type": "Artifact",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/lci/6/clay-fired-bricks-cosmium-kiln"
+  },
+  {
+   "name": "Dragoon's Lance",
+   "scryfall_id": "96630531-8eb7-4e3e-8d63-60c562a5571b",
+   "color_identity": [
+    "W"
+   ],
+   "type": "Artifact — Equipment",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/fin/17/dragoons-lance"
+  },
+  {
+   "name": "Spring-Loaded Sawblades",
+   "scryfall_id": "24417388-f2bb-4783-bdce-264774531838",
+   "color_identity": [
+    "W"
+   ],
+   "type": "Artifact",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/lci/36/spring-loaded-sawblades-bladewheel-chariot"
+  },
+  {
+   "name": "Malfunctioning Holodeck",
+   "scryfall_id": "0faeffee-bb07-4b9d-8cdd-e9731bbd2396",
+   "color_identity": [
+    "W"
+   ],
+   "type": "Artifact",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/trk/22/malfunctioning-holodeck"
+  },
+  {
+   "name": "Builder's Talent",
+   "scryfall_id": "15fa581a-724e-4196-a9a3-ff84c54bdb7d",
+   "color_identity": [
+    "W"
+   ],
+   "type": "Enchantment — Class",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/blb/5/builders-talent"
+  },
+  {
+   "name": "Case of the Gateway Express",
+   "scryfall_id": "0862bf07-8a76-4e80-bba2-20d22f8eee30",
+   "color_identity": [
+    "W"
+   ],
+   "type": "Enchantment — Case",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/mkm/8/case-of-the-gateway-express"
+  },
+  {
+   "name": "Journey to Nowhere",
+   "scryfall_id": "442bb671-8b23-4e3b-bf39-18152a68887e",
+   "color_identity": [
+    "W"
+   ],
+   "type": "Enchantment",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/otp/3/journey-to-nowhere"
+  },
+  {
+   "name": "Michiko's Reign of Truth",
+   "scryfall_id": "74f12c23-5c15-4ae6-8f4d-c5e6c1878817",
+   "color_identity": [
+    "W"
+   ],
+   "type": "Enchantment — Saga",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/neo/29/michikos-reign-of-truth-portrait-of-michiko"
+  },
+  {
+   "name": "Ossification",
+   "scryfall_id": "0da03224-c1af-438f-96c2-b0e41e1070b7",
+   "color_identity": [
+    "W"
+   ],
+   "type": "Enchantment — Aura",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/one/26/ossification"
+  },
+  {
+   "name": "The Mountain-king's Return",
+   "scryfall_id": "68f4893d-e9a5-4f89-ade3-9ab78a834ad5",
+   "color_identity": [
+    "W"
+   ],
+   "type": "Enchantment — Saga",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/hob/22/the-mountain-kings-return"
+  },
+  {
+   "name": "The Princess Takes Flight",
+   "scryfall_id": "dad7bd06-22e4-40f8-bda9-bcdbb2d8f632",
+   "color_identity": [
+    "W"
+   ],
+   "type": "Enchantment — Saga",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/woe/23/the-princess-takes-flight"
+  },
+  {
+   "name": "Witch Enchanter",
+   "scryfall_id": "62061e7c-cf19-4f03-b8fa-2bdba62d6b0b",
+   "color_identity": [
+    "W"
+   ],
+   "type": "Creature — Human Warlock",
+   "cmc": 4,
+   "scryfall_uri": "https://scryfall.com/card/mh3/239/witch-enchanter-witch-blessed-meadow"
+  },
+  {
+   "name": "Cogwork Wrestler",
+   "scryfall_id": "a9d329ad-6b19-4aa7-a53f-38c7b76c4c96",
+   "color_identity": [
+    "U"
+   ],
+   "type": "Artifact Creature — Gnome",
+   "cmc": 1,
+   "scryfall_uri": "https://scryfall.com/card/lci/49/cogwork-wrestler"
+  },
+  {
+   "name": "Gran-Gran",
+   "scryfall_id": "fa434b41-e5f7-4989-865a-95db67b05cb1",
+   "color_identity": [
+    "U"
+   ],
+   "type": "Legendary Creature — Human Peasant Ally",
+   "cmc": 1,
+   "scryfall_uri": "https://scryfall.com/card/tla/54/gran-gran"
+  },
+  {
+   "name": "Spyglass Siren",
+   "scryfall_id": "41e54343-95e5-4dc4-9f18-e4a415fe5e0a",
+   "color_identity": [
+    "U"
+   ],
+   "type": "Creature — Siren Pirate",
+   "cmc": 1,
+   "scryfall_uri": "https://scryfall.com/card/lci/78/spyglass-siren"
+  },
+  {
+   "name": "Data, New Life",
+   "scryfall_id": "96b7e757-c64d-48c8-bd9c-caad5f3c78fb",
+   "color_identity": [
+    "U"
+   ],
+   "type": "Legendary Artifact Creature — Android Scientist",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/trk/52/data-new-life"
+  },
+  {
+   "name": "Emrakul's Messenger",
+   "scryfall_id": "f0f818d7-320c-47b9-a083-40007f3d91ea",
+   "color_identity": [
+    "U"
+   ],
+   "type": "Creature — Eldrazi Faerie Rogue",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/mh3/61/emrakuls-messenger"
+  },
+  {
+   "name": "Fblthp, Impossibly Lost",
+   "scryfall_id": "a3a2edbb-d144-4670-acad-17316cea98d2",
+   "color_identity": [
+    "U"
+   ],
+   "type": "Legendary Creature — Homunculus",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/fra/213/fblthp-impossibly-lost"
+  },
+  {
+   "name": "Floodpits Drowner",
+   "scryfall_id": "a6a62aa3-8edb-4000-8ebd-15ec4b00eed7",
+   "color_identity": [
+    "U"
+   ],
+   "type": "Creature — Merfolk",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/dsk/59/floodpits-drowner"
+  },
+  {
+   "name": "Forecasting Fortune Teller",
+   "scryfall_id": "023e7ad4-6af0-4f29-a716-27a313974227",
+   "color_identity": [
+    "U"
+   ],
+   "type": "Creature — Human Advisor Ally",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/tla/51/forecasting-fortune-teller"
+  },
+  {
+   "name": "Geist of Saint Thalia",
+   "scryfall_id": "9c334530-0880-46b5-a358-9603eee3cecf",
+   "color_identity": [
+    "U"
+   ],
+   "type": "Legendary Creature — Spirit Cleric",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/fra/214/geist-of-saint-thalia"
+  },
+  {
+   "name": "Glamer Gifter",
+   "scryfall_id": "bd764dd4-2395-4138-ac29-260eac1aeaae",
+   "color_identity": [
+    "U"
+   ],
+   "type": "Creature — Faerie Wizard",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/ecl/49/glamer-gifter"
+  },
+  {
+   "name": "Mischievous Mystic",
+   "scryfall_id": "20d89cec-528b-4b2a-87db-e11ce0000622",
+   "color_identity": [
+    "U"
+   ],
+   "type": "Creature — Human Wizard",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/fdn/47/mischievous-mystic"
+  },
+  {
+   "name": "Plumecreed Escort",
+   "scryfall_id": "f71320ed-2f30-49ce-bcb0-19aebba3f0e8",
+   "color_identity": [
+    "U"
+   ],
+   "type": "Creature — Bird Scout",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/blb/65/plumecreed-escort"
+  },
+  {
+   "name": "Rescue, Pepper Potts",
+   "scryfall_id": "5292644f-b15b-4964-ba82-e37383f88eb8",
+   "color_identity": [
+    "U"
+   ],
+   "type": "Legendary Artifact Creature — Human Hero",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/msc/882/rescue-pepper-potts"
+  },
+  {
+   "name": "Shi'ar Soldier",
+   "scryfall_id": "7fb26734-efbf-4d0b-9fcc-63a2db68adba",
+   "color_identity": [
+    "U"
+   ],
+   "type": "Creature — Shi'ar Soldier",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/msc/637/shiar-soldier"
+  },
+  {
+   "name": "Shoreline Looter",
+   "scryfall_id": "d5bf8cf0-419a-4dc9-9342-aad55c1af05a",
+   "color_identity": [
+    "U"
+   ],
+   "type": "Creature — Rat Rogue",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/blb/70/shoreline-looter"
+  },
+  {
+   "name": "Alirios, Enraptured",
+   "scryfall_id": "26f9ebbe-3791-4d19-88d2-d5de95faff48",
+   "color_identity": [
+    "U"
+   ],
+   "type": "Legendary Creature — Human",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/thb/42/alirios-enraptured"
+  },
+  {
+   "name": "Codecracker Hound",
+   "scryfall_id": "6723b891-6013-4ec6-b439-2233d270dc48",
+   "color_identity": [
+    "U"
+   ],
+   "type": "Creature — Dog",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/eoe/50/codecracker-hound"
+  },
+  {
+   "name": "Justice, Vance Astrovik",
+   "scryfall_id": "f1448731-d50e-4b9c-8eb2-3d85c21516c6",
+   "color_identity": [
+    "U"
+   ],
+   "type": "Legendary Creature — Mutant Hero",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/msh/61/justice-vance-astrovik"
+  },
+  {
+   "name": "Uthros Psionicist",
+   "scryfall_id": "e23cc5fd-afe4-480c-8858-ed80a082584e",
+   "color_identity": [
+    "U"
+   ],
+   "type": "Creature — Jellyfish Scientist",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/eoe/84/uthros-psionicist"
+  },
+  {
+   "name": "Ensign Pavel Chekov",
+   "scryfall_id": "f483991b-5291-42a8-89c3-f51629530bb1",
+   "color_identity": [
+    "U"
+   ],
+   "type": "Legendary Creature — Human Pilot",
+   "cmc": 4,
+   "scryfall_uri": "https://scryfall.com/card/trk/533/ensign-pavel-chekov"
+  },
+  {
+   "name": "Whirler Rogue",
+   "scryfall_id": "3547e067-97a9-4500-8a0b-3b0321cf2846",
+   "color_identity": [
+    "U"
+   ],
+   "type": "Creature — Human Rogue Artificer",
+   "cmc": 4,
+   "scryfall_uri": "https://scryfall.com/card/ha5/9/whirler-rogue"
+  },
+  {
+   "name": "Benevolent River Spirit",
+   "scryfall_id": "7ffb79cd-d170-4047-89c8-6e85188f30da",
+   "color_identity": [
+    "U"
+   ],
+   "type": "Creature — Spirit",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/tla/45/benevolent-river-spirit"
+  },
+  {
+   "name": "Metalhead",
+   "scryfall_id": "3c2d8b09-8694-45ab-be01-f8dc17378cf0",
+   "color_identity": [
+    "R",
+    "U"
+   ],
+   "type": "Legendary Artifact Creature — Robot Turtle",
+   "cmc": 5,
+   "scryfall_uri": "https://scryfall.com/card/tmt/44/metalhead"
+  },
+  {
+   "name": "Victor Timely, Wily Tycoon",
+   "scryfall_id": "60178b2b-a049-4254-b754-b56910cece84",
+   "color_identity": [
+    "U"
+   ],
+   "type": "Legendary Creature — Human Artificer Villain",
+   "cmc": 5,
+   "scryfall_uri": "https://scryfall.com/card/msc/642/victor-timely-wily-tycoon"
+  },
+  {
+   "name": "Eddymurk Crab",
+   "scryfall_id": "e6d45abe-4962-47d9-a54e-7e623ea8647c",
+   "color_identity": [
+    "U"
+   ],
+   "type": "Creature — Elemental Crab",
+   "cmc": 7,
+   "scryfall_uri": "https://scryfall.com/card/blb/48/eddymurk-crab"
+  },
+  {
+   "name": "Kasmina, Enigmatic Mentor",
+   "scryfall_id": "c77d9454-a78c-4063-ad66-46b2f5a030aa",
+   "color_identity": [
+    "U"
+   ],
+   "type": "Legendary Planeswalker — Kasmina",
+   "cmc": 4,
+   "scryfall_uri": "https://scryfall.com/card/war/56/kasmina-enigmatic-mentor"
+  },
+  {
+   "name": "Brainstorm",
+   "scryfall_id": "baeb0421-b7af-44cd-a7f6-7daaa3dcaa38",
+   "color_identity": [
+    "U"
+   ],
+   "type": "Instant",
+   "cmc": 1,
+   "scryfall_uri": "https://scryfall.com/card/2xm/44/brainstorm"
+  },
+  {
+   "name": "Spell Snare",
+   "scryfall_id": "08f23119-6977-4d89-9f11-cf3e5aea1792",
+   "color_identity": [
+    "U"
+   ],
+   "type": "Instant",
+   "cmc": 1,
+   "scryfall_uri": "https://scryfall.com/card/plst/DIS-33/spell-snare"
+  },
+  {
+   "name": "Counterspell",
+   "scryfall_id": "0c9a7cb0-5bff-48ff-b620-2838816ac9b5",
+   "color_identity": [
+    "U"
+   ],
+   "type": "Instant",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/ema/43/counterspell"
+  },
+  {
+   "name": "Deduce",
+   "scryfall_id": "7cbb17af-e17e-438a-ad72-0c942e6706b6",
+   "color_identity": [
+    "U"
+   ],
+   "type": "Instant",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/mkm/52/deduce"
+  },
+  {
+   "name": "Lose Focus",
+   "scryfall_id": "985bdb0c-ce6c-4506-8163-76f3b2fdf5fb",
+   "color_identity": [
+    "U"
+   ],
+   "type": "Instant",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/mh2/49/lose-focus"
+  },
+  {
+   "name": "Mana Leak",
+   "scryfall_id": "179236d9-6fe2-4db6-bdfb-f851e8d531a2",
+   "color_identity": [
+    "U"
+   ],
+   "type": "Instant",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/2x2/58/mana-leak"
+  },
+  {
+   "name": "Remand",
+   "scryfall_id": "36de9999-8d0a-4174-8e38-549bacdc128b",
+   "color_identity": [
+    "U"
+   ],
+   "type": "Instant",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/j25/349/remand"
+  },
+  {
+   "name": "We Say Thee Nay!",
+   "scryfall_id": "13b70321-75bd-4d44-b9f6-5f062a5dda0f",
+   "color_identity": [
+    "U"
+   ],
+   "type": "Instant — Arcane",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/msh/82/we-say-thee-nay!"
+  },
+  {
+   "name": "Faebloom Trick",
+   "scryfall_id": "0c3bee8f-f5be-4404-a696-c902637799c3",
+   "color_identity": [
+    "U"
+   ],
+   "type": "Instant",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/fdn/38/faebloom-trick"
+  },
+  {
+   "name": "Swallowed by Leviathan",
+   "scryfall_id": "2270642d-fe2a-4265-aff0-a24a43ebe0a1",
+   "color_identity": [
+    "U"
+   ],
+   "type": "Instant",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/fin/79/swallowed-by-leviathan"
+  },
+  {
+   "name": "This Town Ain't Big Enough",
+   "scryfall_id": "bb206e27-da4d-4abe-9d8c-6d18c5f2f52a",
+   "color_identity": [
+    "U"
+   ],
+   "type": "Instant",
+   "cmc": 5,
+   "scryfall_uri": "https://scryfall.com/card/otj/74/this-town-aint-big-enough"
+  },
+  {
+   "name": "Hard Evidence",
+   "scryfall_id": "501599d6-1072-4124-b05d-01f96de153f3",
+   "color_identity": [
+    "U"
+   ],
+   "type": "Sorcery",
+   "cmc": 1,
+   "scryfall_uri": "https://scryfall.com/card/mh2/46/hard-evidence"
+  },
+  {
+   "name": "Open Communications",
+   "scryfall_id": "8eeec269-13f0-4923-9f13-e995acd73e00",
+   "color_identity": [
+    "U"
+   ],
+   "type": "Sorcery",
+   "cmc": 1,
+   "scryfall_uri": "https://scryfall.com/card/trk/76/open-communications"
+  },
+  {
+   "name": "Vulcan Mind-Meld",
+   "scryfall_id": "dd6c0c12-01b8-4f68-9401-7430a7f94bf7",
+   "color_identity": [
+    "U"
+   ],
+   "type": "Sorcery",
+   "cmc": 1,
+   "scryfall_uri": "https://scryfall.com/card/trk/88/vulcan-mind-meld"
+  },
+  {
+   "name": "Stock Up",
+   "scryfall_id": "0a786855-6eb4-42c0-a528-4842db46809d",
+   "color_identity": [
+    "U"
+   ],
+   "type": "Sorcery",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/dft/67/stock-up"
+  },
+  {
+   "name": "Deem Inferior",
+   "scryfall_id": "cc0835c7-58ca-4f16-984a-c590ce6a229a",
+   "color_identity": [
+    "U"
+   ],
+   "type": "Sorcery",
+   "cmc": 4,
+   "scryfall_uri": "https://scryfall.com/card/mh3/57/deem-inferior"
+  },
+  {
+   "name": "Cryogen Relic",
+   "scryfall_id": "7bfb33b6-e2bf-498f-8c58-ae21a840cf75",
+   "color_identity": [
+    "U"
+   ],
+   "type": "Artifact",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/eoe/52/cryogen-relic"
+  },
+  {
+   "name": "Invasion Submersible",
+   "scryfall_id": "af5299f5-1633-4c07-ade5-fd47e29ea4aa",
+   "color_identity": [
+    "U"
+   ],
+   "type": "Artifact — Vehicle",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/tla/57/invasion-submersible"
+  },
+  {
+   "name": "The Modern Age",
+   "scryfall_id": "ee60a8e9-3201-4a7e-8aa4-2c5e1042c8a5",
+   "color_identity": [
+    "U"
+   ],
+   "type": "Enchantment — Saga",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/neo/66/the-modern-age-vector-glider"
+  },
+  {
+   "name": "Anthropological Mission",
+   "scryfall_id": "93b458aa-a928-48ef-b685-1306cc65ad06",
+   "color_identity": [
+    "U"
+   ],
+   "type": "Enchantment",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/trk/46/anthropological-mission"
+  },
+  {
+   "name": "Plan for All Outcomes",
+   "scryfall_id": "c4effc17-0d0e-423a-b5f2-597ea6c71f67",
+   "color_identity": [
+    "U"
+   ],
+   "type": "Enchantment",
+   "cmc": 4,
+   "scryfall_uri": "https://scryfall.com/card/fra/35/plan-for-all-outcomes"
+  },
+  {
+   "name": "The Bath Song",
+   "scryfall_id": "fb11c04f-6f17-4da4-bbf6-0bd09de6e544",
+   "color_identity": [
+    "U"
+   ],
+   "type": "Enchantment — Saga",
+   "cmc": 4,
+   "scryfall_uri": "https://scryfall.com/card/ltr/40/the-bath-song"
+  },
+  {
+   "name": "Behold the Unspeakable",
+   "scryfall_id": "e4d52701-e0dc-474e-b08f-88147200d210",
+   "color_identity": [
+    "U"
+   ],
+   "type": "Enchantment — Saga",
+   "cmc": 5,
+   "scryfall_uri": "https://scryfall.com/card/neo/48/behold-the-unspeakable-vision-of-the-unspeakable"
+  },
+  {
+   "name": "Bottomless Pool // Locker Room",
+   "scryfall_id": "606fe87c-d17b-4fa7-8e82-e7002d8229ef",
+   "color_identity": [
+    "U"
+   ],
+   "type": "Enchantment — Room",
+   "cmc": 6,
+   "scryfall_uri": "https://scryfall.com/card/dsk/43/bottomless-pool-locker-room"
+  },
+  {
+   "name": "Lórien Revealed",
+   "scryfall_id": "0ce44270-a684-4489-9077-521456e6dfaa",
+   "color_identity": [
+    "U"
+   ],
+   "type": "Sorcery",
+   "cmc": 5,
+   "scryfall_uri": "https://scryfall.com/card/ltr/60/l%C3%B3rien-revealed"
+  },
+  {
+   "name": "Cult Conscript",
+   "scryfall_id": "fed77513-94ab-44e2-b9a1-30ba927cd6ee",
+   "color_identity": [
+    "B"
+   ],
+   "type": "Creature — Skeleton Warrior",
+   "cmc": 1,
+   "scryfall_uri": "https://scryfall.com/card/dmu/88/cult-conscript"
+  },
+  {
+   "name": "Okiba Reckoner Raid",
+   "scryfall_id": "4f0582b4-d951-4450-b158-4a34109e48cd",
+   "color_identity": [
+    "B"
+   ],
+   "type": "Enchantment — Saga",
+   "cmc": 1,
+   "scryfall_uri": "https://scryfall.com/card/neo/117/okiba-reckoner-raid-nezumi-road-captain"
+  },
+  {
+   "name": "Relentless Drednok",
+   "scryfall_id": "ce538db8-373d-4554-821e-cd96e795e37a",
+   "color_identity": [
+    "B"
+   ],
+   "type": "Artifact Creature — Robot",
+   "cmc": 1,
+   "scryfall_uri": "https://scryfall.com/card/trk/124/relentless-drednok"
+  },
+  {
+   "name": "Retrofitted Transmogrant",
+   "scryfall_id": "12c1b83d-710b-4680-855a-02ba1f72abf0",
+   "color_identity": [
+    "B"
+   ],
+   "type": "Artifact Creature — Zombie",
+   "cmc": 1,
+   "scryfall_uri": "https://scryfall.com/card/mh3/106/retrofitted-transmogrant"
+  },
+  {
+   "name": "Shambling Ghast",
+   "scryfall_id": "d96198a7-dd19-4940-bf8f-23135011fc84",
+   "color_identity": [
+    "B"
+   ],
+   "type": "Creature — Zombie",
+   "cmc": 1,
+   "scryfall_uri": "https://scryfall.com/card/afr/119/shambling-ghast"
+  },
+  {
+   "name": "Snarling Gorehound",
+   "scryfall_id": "93ab3e11-8584-406f-b9ae-9e1df4396cbc",
+   "color_identity": [
+    "B"
+   ],
+   "type": "Creature — Dog",
+   "cmc": 1,
+   "scryfall_uri": "https://scryfall.com/card/mkm/105/snarling-gorehound"
+  },
+  {
+   "name": "Acquisitions Expert",
+   "scryfall_id": "281336c7-ca7c-4c91-bdfb-d253a965cb7c",
+   "color_identity": [
+    "B"
+   ],
+   "type": "Creature — Human Rogue",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/znr/89/acquisitions-expert"
+  },
+  {
+   "name": "Ashnod's Harvester",
+   "scryfall_id": "58baa977-16c1-4983-8343-dbd65e98ddb7",
+   "color_identity": [
+    "B"
+   ],
+   "type": "Artifact Creature — Construct",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/bro/117/ashnods-harvester"
+  },
+  {
+   "name": "Deep-Cavern Bat",
+   "scryfall_id": "69c68c95-b788-43b1-9f22-1b22c5a00b25",
+   "color_identity": [
+    "B"
+   ],
+   "type": "Creature — Bat",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/lci/102/deep-cavern-bat"
+  },
+  {
+   "name": "Desolation Prowler",
+   "scryfall_id": "63c87009-ff1b-44b9-88b1-e26219094c67",
+   "color_identity": [
+    "B"
+   ],
+   "type": "Creature — Wolf",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/hob/64/desolation-prowler"
+  },
+  {
+   "name": "Dunbarrow Revivalist",
+   "scryfall_id": "c80c171e-f1bb-4d2f-80a3-fcadf1e324fd",
+   "color_identity": [
+    "B"
+   ],
+   "type": "Creature — Human Warlock",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/ywoe/7/dunbarrow-revivalist"
+  },
+  {
+   "name": "Gollum the Abandoned",
+   "scryfall_id": "50d91ef3-6f5d-4255-8d47-be731b5dad30",
+   "color_identity": [
+    "B"
+   ],
+   "type": "Legendary Creature — Halfling Horror",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/hob/72/gollum-the-abandoned"
+  },
+  {
+   "name": "Iron-Shield Elf",
+   "scryfall_id": "9e0140b2-0185-4adb-b365-2611ce89a0e2",
+   "color_identity": [
+    "B"
+   ],
+   "type": "Creature — Elf Warrior",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/ecl/108/iron-shield-elf"
+  },
+  {
+   "name": "Marionette Apprentice",
+   "scryfall_id": "d16f8670-f038-400a-83e7-a53a7f8c47ac",
+   "color_identity": [
+    "B"
+   ],
+   "type": "Creature — Human Artificer",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/mh3/100/marionette-apprentice"
+  },
+  {
+   "name": "Umbral Collar Zealot",
+   "scryfall_id": "bbcc1d84-9772-475d-924a-75bb54c9bc20",
+   "color_identity": [
+    "B"
+   ],
+   "type": "Creature — Human Cleric",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/eoe/123/umbral-collar-zealot"
+  },
+  {
+   "name": "Wreckage Wickerfolk",
+   "scryfall_id": "aeff3db7-81ac-4c51-9954-bc1dbcb8c4e3",
+   "color_identity": [
+    "B"
+   ],
+   "type": "Artifact Creature — Scarecrow",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/dft/110/wreckage-wickerfolk"
+  },
+  {
+   "name": "Morbid Opportunist",
+   "scryfall_id": "5f0440bc-807a-4425-8707-e74f468b2ca7",
+   "color_identity": [
+    "B"
+   ],
+   "type": "Creature — Human Rogue",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/tdc/188/morbid-opportunist"
+  },
+  {
+   "name": "Thought-Stalker Warlock",
+   "scryfall_id": "42e80284-d489-493b-ae92-95b742d07cb3",
+   "color_identity": [
+    "B"
+   ],
+   "type": "Creature — Lizard Warlock",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/blb/118/thought-stalker-warlock"
+  },
+  {
+   "name": "Vengeful Rebel",
+   "scryfall_id": "6e34edfc-77fc-43b5-bad6-1c4c2a76c8c3",
+   "color_identity": [
+    "B"
+   ],
+   "type": "Creature — Aetherborn Warrior",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/aer/73/vengeful-rebel"
+  },
+  {
+   "name": "Blastoneuron",
+   "scryfall_id": "c1855a4c-c7d1-407c-b134-4c43968cbdd3",
+   "color_identity": [
+    "B"
+   ],
+   "type": "Creature — Jellyfish Leech",
+   "cmc": 4,
+   "scryfall_uri": "https://scryfall.com/card/trk/96/blastoneuron"
+  },
+  {
+   "name": "Chupacabra Echo",
+   "scryfall_id": "bdd8eed6-91da-4454-a5e3-7bbfac614f47",
+   "color_identity": [
+    "B"
+   ],
+   "type": "Creature — Beast Horror Spirit",
+   "cmc": 4,
+   "scryfall_uri": "https://scryfall.com/card/lci/97/chupacabra-echo"
+  },
+  {
+   "name": "Refurbished Familiar",
+   "scryfall_id": "b338e078-629c-4cac-bd1d-e1f0a132728d",
+   "color_identity": [
+    "B"
+   ],
+   "type": "Artifact Creature — Zombie Rat",
+   "cmc": 4,
+   "scryfall_uri": "https://scryfall.com/card/mh3/105/refurbished-familiar"
+  },
+  {
+   "name": "Archfiend of Sorrows",
+   "scryfall_id": "22eb0d3c-41e6-4e3f-8f5b-52850ab2301c",
+   "color_identity": [
+    "B"
+   ],
+   "type": "Creature — Demon",
+   "cmc": 7,
+   "scryfall_uri": "https://scryfall.com/card/plst/MH2-74/archfiend-of-sorrows"
+  },
+  {
+   "name": "Hollow Marauder",
+   "scryfall_id": "df2913d5-57c7-4f9b-bc96-8a46beef2563",
+   "color_identity": [
+    "B"
+   ],
+   "type": "Creature — Specter Rogue",
+   "cmc": 7,
+   "scryfall_uri": "https://scryfall.com/card/otj/90/hollow-marauder"
+  },
+  {
+   "name": "Cut Down",
+   "scryfall_id": "753db072-5d6a-4f37-8f7d-255572ecd3bd",
+   "color_identity": [
+    "B"
+   ],
+   "type": "Instant",
+   "cmc": 1,
+   "scryfall_uri": "https://scryfall.com/card/dmu/89/cut-down"
+  },
+  {
+   "name": "Fungal Infection",
+   "scryfall_id": "727a589a-2248-478f-825f-932bfb456675",
+   "color_identity": [
+    "B"
+   ],
+   "type": "Instant",
+   "cmc": 1,
+   "scryfall_uri": "https://scryfall.com/card/j22/416/fungal-infection"
+  },
+  {
+   "name": "Bitter Triumph",
+   "scryfall_id": "05bdd22c-3e11-4c29-bdfa-d3dfc0e90a9f",
+   "color_identity": [
+    "B"
+   ],
+   "type": "Instant",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/lci/91/bitter-triumph"
+  },
+  {
+   "name": "Candy Grapple",
+   "scryfall_id": "190d97bc-dbef-496d-9bd1-b785bdf8a964",
+   "color_identity": [
+    "B"
+   ],
+   "type": "Instant",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/woe/83/candy-grapple"
+  },
+  {
+   "name": "Dark Deed",
+   "scryfall_id": "49e36cac-3999-40b3-91b3-85af4fded679",
+   "color_identity": [
+    "B"
+   ],
+   "type": "Instant",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/msh/93/dark-deed"
+  },
+  {
+   "name": "Deadly Dispute",
+   "scryfall_id": "7373fe95-ad1c-44b9-8c7f-464ce8cbffc6",
+   "color_identity": [
+    "B"
+   ],
+   "type": "Instant",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/afr/94/deadly-dispute"
+  },
+  {
+   "name": "Feed the Cycle",
+   "scryfall_id": "7e017ff8-2936-4a1b-bece-00004cfbad06",
+   "color_identity": [
+    "B"
+   ],
+   "type": "Instant",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/blb/94/feed-the-cycle"
+  },
+  {
+   "name": "Power Word Kill",
+   "scryfall_id": "395b6ce4-143f-4eed-b565-98aa3d6208ef",
+   "color_identity": [
+    "B"
+   ],
+   "type": "Instant",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/afr/114/power-word-kill"
+  },
+  {
+   "name": "End of the Hunt",
+   "scryfall_id": "0809b51a-6a05-4f18-9bf4-1b8382da648f",
+   "color_identity": [
+    "B"
+   ],
+   "type": "Sorcery",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/sos/81/end-of-the-hunt"
+  },
+  {
+   "name": "Pattern Buffer Preservation",
+   "scryfall_id": "23166580-9676-4025-916b-864568c2e59d",
+   "color_identity": [
+    "B"
+   ],
+   "type": "Sorcery",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/trk/123/pattern-buffer-preservation"
+  },
+  {
+   "name": "Tasteful Offering",
+   "scryfall_id": "bf6d5001-a84e-48b7-8167-b94aa92690ac",
+   "color_identity": [
+    "B"
+   ],
+   "type": "Sorcery",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/yblb/12/tasteful-offering"
+  },
+  {
+   "name": "Back for Seconds",
+   "scryfall_id": "660845b5-96fa-4484-822b-aa0508801306",
+   "color_identity": [
+    "B"
+   ],
+   "type": "Sorcery",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/woe/80/back-for-seconds"
+  },
+  {
+   "name": "Gnashing of Teeth",
+   "scryfall_id": "5d485d70-c7b9-40a4-9089-5e7f1c2b9213",
+   "color_identity": [
+    "B"
+   ],
+   "type": "Sorcery",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/hob/69/gnashing-of-teeth"
+  },
+  {
+   "name": "Lively Dirge",
+   "scryfall_id": "0c35a0d3-12f7-46f3-a6b3-02a490d45ca0",
+   "color_identity": [
+    "B"
+   ],
+   "type": "Sorcery",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/otj/93/lively-dirge"
+  },
+  {
+   "name": "Grim Bauble",
+   "scryfall_id": "9bfdf60a-6f67-4872-8961-d63776b192c3",
+   "color_identity": [
+    "B"
+   ],
+   "type": "Artifact",
+   "cmc": 1,
+   "scryfall_uri": "https://scryfall.com/card/dft/88/grim-bauble"
+  },
+  {
+   "name": "Black Mage's Rod",
+   "scryfall_id": "35e8f140-055f-4fc7-a765-fb030d828214",
+   "color_identity": [
+    "B"
+   ],
+   "type": "Artifact — Equipment",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/fin/90/black-mages-rod"
+  },
+  {
+   "name": "Dubious Delicacy",
+   "scryfall_id": "153265b4-0ca4-4245-9226-dd1a083ec91c",
+   "color_identity": [
+    "B"
+   ],
+   "type": "Artifact — Food",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/eoe/96/dubious-delicacy"
+  },
+  {
+   "name": "Hopeless Nightmare",
+   "scryfall_id": "2c2ee817-9ca9-4f09-bc71-7994c19a9470",
+   "color_identity": [
+    "B"
+   ],
+   "type": "Enchantment",
+   "cmc": 1,
+   "scryfall_uri": "https://scryfall.com/card/woe/95/hopeless-nightmare"
+  },
+  {
+   "name": "Nowhere to Run",
+   "scryfall_id": "fee60e9d-9ee7-444a-88f3-c1929e1888fb",
+   "color_identity": [
+    "B"
+   ],
+   "type": "Enchantment",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/dsk/111/nowhere-to-run"
+  },
+  {
+   "name": "The Witch's Vanity",
+   "scryfall_id": "47ca4926-b5ac-405a-8b58-f8db6df400ff",
+   "color_identity": [
+    "B"
+   ],
+   "type": "Enchantment — Saga",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/woe/119/the-witchs-vanity"
+  },
+  {
+   "name": "Elspeth's Nightmare",
+   "scryfall_id": "9ecb1fd2-74e1-4981-bbc9-dc4a7e0fb7b1",
+   "color_identity": [
+    "B"
+   ],
+   "type": "Enchantment — Saga",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/plst/THB-91/elspeths-nightmare"
+  },
+  {
+   "name": "Mindless Conscription",
+   "scryfall_id": "1af5b195-101a-4265-98a7-522a968cf218",
+   "color_identity": [
+    "B"
+   ],
+   "type": "Enchantment",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/mh3/101/mindless-conscription"
+  },
+  {
+   "name": "Way of the Deathbringer",
+   "scryfall_id": "12dd46b2-e892-4660-b120-55766fd4d878",
+   "color_identity": [
+    "B"
+   ],
+   "type": "Legendary Enchantment",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/fra/238/way-of-the-deathbringer"
+  },
+  {
+   "name": "Defiled Crypt // Cadaver Lab",
+   "scryfall_id": "d94fb4da-0d3f-4d84-966b-914b84b23289",
+   "color_identity": [
+    "B"
+   ],
+   "type": "Enchantment — Room",
+   "cmc": 5,
+   "scryfall_uri": "https://scryfall.com/card/dsk/91/defiled-crypt-cadaver-lab"
+  },
+  {
+   "name": "In the Pale Moonlight",
+   "scryfall_id": "47c8262c-e0c6-4c1a-b1c1-3b5fe5252a9c",
+   "color_identity": [
+    "B"
+   ],
+   "type": "Enchantment — Saga",
+   "cmc": 5,
+   "scryfall_uri": "https://scryfall.com/card/trk/117/in-the-pale-moonlight"
+  },
+  {
+   "name": "Fell the Profane",
+   "scryfall_id": "a3cb782d-c459-468d-9779-9b5669abc337",
+   "color_identity": [
+    "B"
+   ],
+   "type": "Instant",
+   "cmc": 4,
+   "scryfall_uri": "https://scryfall.com/card/mh3/244/fell-the-profane-fell-mire"
+  },
+  {
+   "name": "Troll of Khazad-dûm",
+   "scryfall_id": "a6539e26-b63b-4725-9407-caaf451de084",
+   "color_identity": [
+    "B"
+   ],
+   "type": "Creature — Troll",
+   "cmc": 6,
+   "scryfall_uri": "https://scryfall.com/card/ltr/111/troll-of-khazad-d%C3%BBm"
+  },
+  {
+   "name": "Dragon's Rage Channeler",
+   "scryfall_id": "4ced112a-e775-4f97-97b3-74877e9dce12",
+   "color_identity": [
+    "R"
+   ],
+   "type": "Creature — Human Shaman",
+   "cmc": 1,
+   "scryfall_uri": "https://scryfall.com/card/mh2/121/dragons-rage-channeler"
+  },
+  {
+   "name": "Heartfire Hero",
+   "scryfall_id": "48ace959-66b2-40c8-9bff-fd7ed9c99a82",
+   "color_identity": [
+    "R"
+   ],
+   "type": "Creature — Mouse Soldier",
+   "cmc": 1,
+   "scryfall_uri": "https://scryfall.com/card/blb/138/heartfire-hero"
+  },
+  {
+   "name": "Kumano Faces Kakkazan",
+   "scryfall_id": "28d92cad-45b0-479d-97fc-c175f3a3f259",
+   "color_identity": [
+    "R"
+   ],
+   "type": "Enchantment — Saga",
+   "cmc": 1,
+   "scryfall_uri": "https://scryfall.com/card/neo/152/kumano-faces-kakkazan-etching-of-kumano"
+  },
+  {
+   "name": "Marwyn, the Clearcutter",
+   "scryfall_id": "f93da73c-ca8b-438e-8387-6109dac3fc1a",
+   "color_identity": [
+    "R"
+   ],
+   "type": "Legendary Creature — Elf Warrior",
+   "cmc": 1,
+   "scryfall_uri": "https://scryfall.com/card/fra/249/marwyn-the-clearcutter"
+  },
+  {
+   "name": "Rabbit Battery",
+   "scryfall_id": "69005ccd-13d4-41a3-a3a4-ee2193ca2eaa",
+   "color_identity": [
+    "R"
+   ],
+   "type": "Artifact Creature — Equipment Rabbit",
+   "cmc": 1,
+   "scryfall_uri": "https://scryfall.com/card/plst/NEO-157/rabbit-battery"
+  },
+  {
+   "name": "Voldaren Epicure",
+   "scryfall_id": "e8fe855c-fe94-4de7-a033-9892a9d6ee0e",
+   "color_identity": [
+    "R"
+   ],
+   "type": "Creature — Vampire",
+   "cmc": 1,
+   "scryfall_uri": "https://scryfall.com/card/inr/182/voldaren-epicure"
+  },
+  {
+   "name": "Bothersome Noisemaker",
+   "scryfall_id": "cb25b11a-6bf5-4a9a-b60f-d4dcac3816d6",
+   "color_identity": [
+    "R"
+   ],
+   "type": "Creature — Goblin Bard",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/hob/89/bothersome-noisemaker"
+  },
+  {
+   "name": "Brave Meadowguard",
+   "scryfall_id": "4ea7d5a5-4dc3-4ea0-9b73-f57887d95910",
+   "color_identity": [
+    "R"
+   ],
+   "type": "Creature — Mouse Soldier",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/yblb/13/brave-meadowguard"
+  },
+  {
+   "name": "Coruscation Mage",
+   "scryfall_id": "dc2c1de0-6233-469a-be72-a050b97d2c8f",
+   "color_identity": [
+    "R"
+   ],
+   "type": "Creature — Otter Wizard",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/blb/131/coruscation-mage"
+  },
+  {
+   "name": "Explosive Prodigy",
+   "scryfall_id": "5515ea5e-ce28-4938-a31e-5e48522a5f93",
+   "color_identity": [
+    "R"
+   ],
+   "type": "Creature — Elemental Sorcerer",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/ecl/136/explosive-prodigy"
+  },
+  {
+   "name": "Ivora, Insatiable Heir",
+   "scryfall_id": "2ba70366-b6ae-423a-a8d8-29d2b8afd939",
+   "color_identity": [
+    "R"
+   ],
+   "type": "Legendary Creature — Vampire Warrior",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/j25/50/ivora-insatiable-heir"
+  },
+  {
+   "name": "Munitions Enthusiast",
+   "scryfall_id": "6d73bb1c-39e3-429c-b6bb-96dae2254708",
+   "color_identity": [
+    "R"
+   ],
+   "type": "Creature — Klingon Warrior",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/trk/158/munitions-enthusiast"
+  },
+  {
+   "name": "Piggy Bank",
+   "scryfall_id": "55d35442-5ca0-4fd7-8ff1-b7347b3e6690",
+   "color_identity": [
+    "R"
+   ],
+   "type": "Artifact Creature — Boar Toy",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/dsk/148/piggy-bank"
+  },
+  {
+   "name": "Scrapwork Mutt",
+   "scryfall_id": "4742800a-4872-4c2d-b884-01e0ba16950c",
+   "color_identity": [
+    "R"
+   ],
+   "type": "Artifact Creature — Dog",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/bro/164/scrapwork-mutt"
+  },
+  {
+   "name": "Shocking Sharpshooter",
+   "scryfall_id": "4a10342d-ca04-4d1e-bca9-79f531951a16",
+   "color_identity": [
+    "R"
+   ],
+   "type": "Creature — Human Archer",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/tdm/121/shocking-sharpshooter"
+  },
+  {
+   "name": "Sokenzan Smelter",
+   "scryfall_id": "758724f9-93c9-4178-ae40-3fefc75a010e",
+   "color_identity": [
+    "R"
+   ],
+   "type": "Creature — Goblin Artificer",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/neo/164/sokenzan-smelter"
+  },
+  {
+   "name": "Terrapact Intimidator",
+   "scryfall_id": "13fe3358-fd68-4245-a2ad-aa9200cf4655",
+   "color_identity": [
+    "R"
+   ],
+   "type": "Creature — Kavu Scout",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/eoe/164/terrapact-intimidator"
+  },
+  {
+   "name": "Anep, Vizier of Hazoret",
+   "scryfall_id": "295658c4-7ab8-473d-abe1-0b6303b6850f",
+   "color_identity": [
+    "R"
+   ],
+   "type": "Legendary Creature — Jackal Warrior",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/j25/46/anep-vizier-of-hazoret"
+  },
+  {
+   "name": "Charging Strifeknight",
+   "scryfall_id": "9940d992-1ba1-40ec-9b93-17d773452c4b",
+   "color_identity": [
+    "R"
+   ],
+   "type": "Creature — Spirit Knight",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/sos/110/charging-strifeknight"
+  },
+  {
+   "name": "Jessica Jones, Private Eye",
+   "scryfall_id": "b48278fd-1d95-4ad6-9a51-f1c5a2ab9f4b",
+   "color_identity": [
+    "R"
+   ],
+   "type": "Legendary Creature — Human Detective Hero",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/msh/139/jessica-jones-private-eye"
+  },
+  {
+   "name": "Molten Gatekeeper",
+   "scryfall_id": "9f5ba065-2806-4e99-a330-168cfe76250f",
+   "color_identity": [
+    "R"
+   ],
+   "type": "Artifact Creature — Golem",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/mh3/128/molten-gatekeeper"
+  },
+  {
+   "name": "Weftstalker Ardent",
+   "scryfall_id": "cddb48cc-8eb1-47ce-90f0-7aad1e93e2c4",
+   "color_identity": [
+    "R"
+   ],
+   "type": "Creature — Drix Artificer",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/eoe/169/weftstalker-ardent"
+  },
+  {
+   "name": "Sourbread Auntie",
+   "scryfall_id": "32fd226f-d1c6-432c-b846-9482f1944363",
+   "color_identity": [
+    "R"
+   ],
+   "type": "Creature — Goblin Warrior",
+   "cmc": 4,
+   "scryfall_uri": "https://scryfall.com/card/ecl/158/sourbread-auntie"
+  },
+  {
+   "name": "Twinshot Sniper",
+   "scryfall_id": "08a86009-4637-4b6c-9d36-367151583668",
+   "color_identity": [
+    "R"
+   ],
+   "type": "Artifact Creature — Goblin Archer",
+   "cmc": 4,
+   "scryfall_uri": "https://scryfall.com/card/neo/168/twinshot-sniper"
+  },
+  {
+   "name": "Éomer of the Riddermark",
+   "scryfall_id": "d920fcaf-4988-4186-962d-cdda25d79e7b",
+   "color_identity": [
+    "R"
+   ],
+   "type": "Legendary Creature — Human Knight",
+   "cmc": 5,
+   "scryfall_uri": "https://scryfall.com/card/ltr/121/%C3%A9omer-of-the-riddermark"
+  },
+  {
+   "name": "Kiora of Fire and Ashes",
+   "scryfall_id": "08657053-86f9-4c52-abf0-d9cdd443ae3b",
+   "color_identity": [
+    "R"
+   ],
+   "type": "Legendary Creature — Merfolk Noble",
+   "cmc": 6,
+   "scryfall_uri": "https://scryfall.com/card/fra/247/kiora-of-fire-and-ashes"
+  },
+  {
+   "name": "Burst Lightning",
+   "scryfall_id": "aec5d380-d354-4750-931a-6c91853e2edc",
+   "color_identity": [
+    "R"
+   ],
+   "type": "Instant",
+   "cmc": 1,
+   "scryfall_uri": "https://scryfall.com/card/fdn/192/burst-lightning"
+  },
+  {
+   "name": "Monstrous Rage",
+   "scryfall_id": "eef5a0ae-5907-42c9-a097-3f973737e392",
+   "color_identity": [
+    "R"
+   ],
+   "type": "Instant",
+   "cmc": 1,
+   "scryfall_uri": "https://scryfall.com/card/woe/142/monstrous-rage"
+  },
+  {
+   "name": "Thunder Magic",
+   "scryfall_id": "9f2b202c-91da-40ec-8324-6b6be7cb3bc8",
+   "color_identity": [
+    "R"
+   ],
+   "type": "Instant",
+   "cmc": 1,
+   "scryfall_uri": "https://scryfall.com/card/fin/165/thunder-magic"
+  },
+  {
+   "name": "Torch the Tower",
+   "scryfall_id": "b3d6027c-813f-46df-95b4-e2e305a67620",
+   "color_identity": [
+    "R"
+   ],
+   "type": "Instant",
+   "cmc": 1,
+   "scryfall_uri": "https://scryfall.com/card/woe/153/torch-the-tower"
+  },
+  {
+   "name": "Improvised Club",
+   "scryfall_id": "b8397d13-eeaf-4b4e-b3cd-9a9ac231873a",
+   "color_identity": [
+    "R"
+   ],
+   "type": "Instant",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/ltr/137/improvised-club"
+  },
+  {
+   "name": "Pinecone Strike",
+   "scryfall_id": "ea174cea-40e5-424e-9734-e39aae6c6b17",
+   "color_identity": [
+    "R"
+   ],
+   "type": "Instant",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/hob/107/pinecone-strike"
+  },
+  {
+   "name": "Fulminous Forte",
+   "scryfall_id": "19acb2b5-3b3e-43f0-bd81-8426ed3d9c55",
+   "color_identity": [
+    "R"
+   ],
+   "type": "Instant",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/fra/84/fulminous-forte"
+  },
+  {
+   "name": "Witchstalker Frenzy",
+   "scryfall_id": "649025a7-79d1-4d7c-b1db-d46bcf5a1ae2",
+   "color_identity": [
+    "R"
+   ],
+   "type": "Instant",
+   "cmc": 4,
+   "scryfall_uri": "https://scryfall.com/card/woe/159/witchstalker-frenzy"
+  },
+  {
+   "name": "Torch the Witness",
+   "scryfall_id": "22bbf709-d8e9-4e3b-8ec8-206f1b2162b3",
+   "color_identity": [
+    "R"
+   ],
+   "type": "Sorcery",
+   "cmc": 1,
+   "scryfall_uri": "https://scryfall.com/card/mkm/146/torch-the-witness"
+  },
+  {
+   "name": "Iroh's Demonstration",
+   "scryfall_id": "18d15fed-1f8f-4407-a221-a47ce75001a8",
+   "color_identity": [
+    "R"
+   ],
+   "type": "Sorcery — Lesson",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/tla/141/irohs-demonstration"
+  },
+  {
+   "name": "Obliterating Bolt",
+   "scryfall_id": "7f886411-8216-4fb7-9172-a408c39043ee",
+   "color_identity": [
+    "R"
+   ],
+   "type": "Sorcery",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/bro/145/obliterating-bolt"
+  },
+  {
+   "name": "Transporter Malfunction",
+   "scryfall_id": "85b108c3-00b5-4dfb-90de-57fa483c4926",
+   "color_identity": [
+    "R"
+   ],
+   "type": "Sorcery",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/trk/178/transporter-malfunction"
+  },
+  {
+   "name": "Twinmaw Stormbrood",
+   "scryfall_id": "2999e3b1-6510-42b2-9429-28c07a64a44f",
+   "color_identity": [
+    "R",
+    "W"
+   ],
+   "type": "Creature — Dragon",
+   "cmc": 6,
+   "scryfall_uri": "https://scryfall.com/card/tdm/232/twinmaw-stormbrood-charring-bite"
+  },
+  {
+   "name": "Glimpse the Impossible",
+   "scryfall_id": "133ad0dd-5b61-4c38-9264-0b0e75b95d95",
+   "color_identity": [
+    "R"
+   ],
+   "type": "Sorcery",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/mh3/124/glimpse-the-impossible"
+  },
+  {
+   "name": "Experimental Synthesizer",
+   "scryfall_id": "3638828e-66f7-42e9-ba61-0ba06bce7a59",
+   "color_identity": [
+    "R"
+   ],
+   "type": "Artifact",
+   "cmc": 1,
+   "scryfall_uri": "https://scryfall.com/card/plst/NEO-138/experimental-synthesizer"
+  },
+  {
+   "name": "Barbed Batterfist",
+   "scryfall_id": "de1d02d1-91dc-47d6-bdbe-87602428abfb",
+   "color_identity": [
+    "R"
+   ],
+   "type": "Artifact — Equipment",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/one/121/barbed-batterfist"
+  },
+  {
+   "name": "Daredevil's Billy Club",
+   "scryfall_id": "7742bad6-cfba-4c06-b0a6-8c2a91a4ceb8",
+   "color_identity": [
+    "R"
+   ],
+   "type": "Artifact — Equipment",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/msc/686/daredevils-billy-club"
+  },
+  {
+   "name": "Mouser Foundry",
+   "scryfall_id": "8aae3bd6-a935-44a5-aa4d-a525b00cbf50",
+   "color_identity": [
+    "R"
+   ],
+   "type": "Artifact",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/tmt/96/mouser-foundry"
+  },
+  {
+   "name": "Samurai's Katana",
+   "scryfall_id": "11f1d378-c78c-402a-ac46-2d32598c23e7",
+   "color_identity": [
+    "R"
+   ],
+   "type": "Artifact — Equipment",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/fin/154/samurais-katana"
+  },
+  {
+   "name": "The Naked Time",
+   "scryfall_id": "627c2ff6-88be-4c37-a676-0eddf453e8c6",
+   "color_identity": [
+    "R"
+   ],
+   "type": "Enchantment — Saga",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/trk/159/the-naked-time"
+  },
+  {
+   "name": "Burn, Burn, Tree and Fern",
+   "scryfall_id": "fceb1a2d-121e-49ad-acf2-1bb5aebec116",
+   "color_identity": [
+    "R"
+   ],
+   "type": "Enchantment — Saga",
+   "cmc": 4,
+   "scryfall_uri": "https://scryfall.com/card/hob/90/burn-burn-tree-and-fern"
+  },
+  {
+   "name": "The Cave of Two Lovers",
+   "scryfall_id": "50bf5c8b-f218-46b7-843c-8d8083f02fd2",
+   "color_identity": [
+    "R"
+   ],
+   "type": "Enchantment — Saga",
+   "cmc": 4,
+   "scryfall_uri": "https://scryfall.com/card/tla/126/the-cave-of-two-lovers"
+  },
+  {
+   "name": "Painter's Studio // Defaced Gallery",
+   "scryfall_id": "e96901eb-5b57-43f4-a7b1-ae3b809bc36e",
+   "color_identity": [
+    "R"
+   ],
+   "type": "Enchantment — Room",
+   "cmc": 5,
+   "scryfall_uri": "https://scryfall.com/card/dsk/147/painters-studio-defaced-gallery"
+  },
+  {
+   "name": "Pinnacle Monk",
+   "scryfall_id": "24d4f26e-7f96-4b38-867e-4fac819b2679",
+   "color_identity": [
+    "R"
+   ],
+   "type": "Creature — Djinn Monk",
+   "cmc": 5,
+   "scryfall_uri": "https://scryfall.com/card/mh3/246/pinnacle-monk-mystic-peak"
+  },
+  {
+   "name": "Oliphaunt",
+   "scryfall_id": "6989018c-37b1-4282-a4af-9cc97f160b4d",
+   "color_identity": [
+    "R"
+   ],
+   "type": "Creature — Elephant",
+   "cmc": 6,
+   "scryfall_uri": "https://scryfall.com/card/ltr/139/oliphaunt"
+  },
+  {
+   "name": "Heartwood Crafter",
+   "scryfall_id": "910a1f41-17fd-4ab0-9597-7151e79dc760",
+   "color_identity": [
+    "G",
+    "R"
+   ],
+   "type": "Creature — Elf Artificer",
+   "cmc": 1,
+   "scryfall_uri": "https://scryfall.com/card/fra/105/heartwood-crafter-soul-tether"
+  },
+  {
+   "name": "Molt Tender",
+   "scryfall_id": "f800bf4e-4bfb-45b6-950b-c76952f52bb1",
+   "color_identity": [
+    "G"
+   ],
+   "type": "Creature — Insect Druid",
+   "cmc": 1,
+   "scryfall_uri": "https://scryfall.com/card/dft/171/molt-tender"
+  },
+  {
+   "name": "Patchwork Beastie",
+   "scryfall_id": "895de583-36d2-43fd-927f-8876d4302c73",
+   "color_identity": [
+    "G"
+   ],
+   "type": "Artifact Creature — Beast",
+   "cmc": 1,
+   "scryfall_uri": "https://scryfall.com/card/dsk/195/patchwork-beastie"
+  },
+  {
+   "name": "Sazh's Chocobo",
+   "scryfall_id": "dda6b4d0-1b60-46b0-b321-b9ffe15afff4",
+   "color_identity": [
+    "G"
+   ],
+   "type": "Creature — Bird",
+   "cmc": 1,
+   "scryfall_uri": "https://scryfall.com/card/fin/200/sazhs-chocobo"
+  },
+  {
+   "name": "Stampeding Scurryfoot",
+   "scryfall_id": "7fc713d7-4a7e-4f1f-b461-e89bb1457d7d",
+   "color_identity": [
+    "G"
+   ],
+   "type": "Creature — Mouse",
+   "cmc": 1,
+   "scryfall_uri": "https://scryfall.com/card/dft/181/stampeding-scurryfoot"
+  },
+  {
+   "name": "Aftermath Analyst",
+   "scryfall_id": "66f135b4-8cb3-4a4e-86ae-81a3cf4b7259",
+   "color_identity": [
+    "G"
+   ],
+   "type": "Creature — Elf Detective",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/eoc/91/aftermath-analyst"
+  },
+  {
+   "name": "Armored Scrapgorger",
+   "scryfall_id": "61e220d0-38c9-4584-940b-8a9e983ecfe7",
+   "color_identity": [
+    "G"
+   ],
+   "type": "Creature — Phyrexian Beast",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/one/158/armored-scrapgorger"
+  },
+  {
+   "name": "Dundoolin Weaver",
+   "scryfall_id": "2260912b-4dfb-49dd-bf95-060d44333645",
+   "color_identity": [
+    "G"
+   ],
+   "type": "Creature — Kithkin Druid",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/ecl/175/dundoolin-weaver"
+  },
+  {
+   "name": "Environmental Scientist",
+   "scryfall_id": "f2bf6b36-43e4-49d9-98b2-cbb4304c248b",
+   "color_identity": [
+    "G"
+   ],
+   "type": "Creature — Human Druid",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/sos/147/environmental-scientist"
+  },
+  {
+   "name": "Kappa Tech-Wrecker",
+   "scryfall_id": "d3a7bc69-4500-4e7e-94e4-67b85597bd82",
+   "color_identity": [
+    "G"
+   ],
+   "type": "Creature — Turtle Ninja",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/neo/198/kappa-tech-wrecker"
+  },
+  {
+   "name": "Marwyn, the Preserver",
+   "scryfall_id": "90f33f99-7bc5-42e1-815e-bfb4c2b74107",
+   "color_identity": [
+    "G"
+   ],
+   "type": "Legendary Creature — Elf Druid",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/fra/263/marwyn-the-preserver"
+  },
+  {
+   "name": "Propagator Drone",
+   "scryfall_id": "4f5b2d89-d641-4815-8e6c-5dba0d31419e",
+   "color_identity": [
+    "G"
+   ],
+   "type": "Creature — Eldrazi Drone",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/mh3/167/propagator-drone"
+  },
+  {
+   "name": "Prosperous Innkeeper",
+   "scryfall_id": "096d3c0c-98e2-4cfc-a6e1-fddb0359c63f",
+   "color_identity": [
+    "G"
+   ],
+   "type": "Creature — Halfling Citizen",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/afr/200/prosperous-innkeeper"
+  },
+  {
+   "name": "Torgal, A Fine Hound",
+   "scryfall_id": "0f5725aa-42bb-4dfd-9c15-135b38b33da3",
+   "color_identity": [
+    "G"
+   ],
+   "type": "Legendary Creature — Wolf",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/fin/208/torgal-a-fine-hound"
+  },
+  {
+   "name": "Tough Cookie",
+   "scryfall_id": "09ffe48f-abfa-4110-805e-35671b42386d",
+   "color_identity": [
+    "G"
+   ],
+   "type": "Artifact Creature — Food Golem",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/j25/731/tough-cookie"
+  },
+  {
+   "name": "Town Greeter",
+   "scryfall_id": "49cd4efa-4df4-4257-9a42-60330f7781e2",
+   "color_identity": [
+    "G"
+   ],
+   "type": "Creature — Human Citizen",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/fin/209/town-greeter"
+  },
+  {
+   "name": "Traveling Botanist",
+   "scryfall_id": "890b11b4-777a-4f1e-8c4d-21c5ebbfb0a2",
+   "color_identity": [
+    "G"
+   ],
+   "type": "Creature — Dog Scout",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/tdm/164/traveling-botanist"
+  },
+  {
+   "name": "Yoshimaru, Scrappy Stray",
+   "scryfall_id": "b8dfd087-2434-42c6-ac4c-1decbcdde2db",
+   "color_identity": [
+    "G"
+   ],
+   "type": "Legendary Creature — Dog",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/fra/269/yoshimaru-scrappy-stray"
+  },
+  {
+   "name": "Atzocan Archer",
+   "scryfall_id": "3e214e0d-bd3d-467b-83fb-d8a232e166e4",
+   "color_identity": [
+    "G"
+   ],
+   "type": "Creature — Human Archer",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/xln/176/atzocan-archer"
+  },
+  {
+   "name": "Eldrazi Repurposer",
+   "scryfall_id": "37f79ba7-7b65-4387-b498-f770816ce8dd",
+   "color_identity": [
+    "G"
+   ],
+   "type": "Creature — Eldrazi Drone",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/mh3/150/eldrazi-repurposer"
+  },
+  {
+   "name": "Mirkwood Pathmaker",
+   "scryfall_id": "50fbedc0-bc66-4ffb-87f6-a2df69995091",
+   "color_identity": [
+    "G"
+   ],
+   "type": "Creature — Elf Ranger",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/hob/129/mirkwood-pathmaker"
+  },
+  {
+   "name": "Summon: Fenrir",
+   "scryfall_id": "93feb9d5-d004-4598-a448-b3488c869c05",
+   "color_identity": [
+    "G"
+   ],
+   "type": "Enchantment Creature — Saga Wolf",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/fin/203/summon:-fenrir"
+  },
+  {
+   "name": "Sutina, Speaker of the Tajuru",
+   "scryfall_id": "1b794170-4ffd-4628-ba5a-b9293bb364dc",
+   "color_identity": [
+    "G"
+   ],
+   "type": "Legendary Creature — Elf Scout",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/j25/56/sutina-speaker-of-the-tajuru"
+  },
+  {
+   "name": "Sylvia Tilly, Joy of Discovery",
+   "scryfall_id": "fe6e03b5-cd96-430b-9c74-96eca0212a81",
+   "color_identity": [
+    "G"
+   ],
+   "type": "Legendary Creature — Human Scientist Artificer",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/trk/217/sylvia-tilly-joy-of-discovery"
+  },
+  {
+   "name": "Tireless Provisioner",
+   "scryfall_id": "5dbc2162-238d-492b-b629-94f771230d92",
+   "color_identity": [
+    "G"
+   ],
+   "type": "Creature — Elf Scout",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/j25/728/tireless-provisioner"
+  },
+  {
+   "name": "Damage Control Crew",
+   "scryfall_id": "ad2cab87-691d-44fe-ab2f-33760b1feb0f",
+   "color_identity": [
+    "G"
+   ],
+   "type": "Creature — Human Citizen",
+   "cmc": 4,
+   "scryfall_uri": "https://scryfall.com/card/spm/99/damage-control-crew"
+  },
+  {
+   "name": "Jiang Yanggu, Never Alone",
+   "scryfall_id": "f5a0bb3e-8119-4739-8684-e61d1d607dcb",
+   "color_identity": [
+    "G"
+   ],
+   "type": "Legendary Creature — Human Druid",
+   "cmc": 4,
+   "scryfall_uri": "https://scryfall.com/card/fra/261/jiang-yanggu-never-alone"
+  },
+  {
+   "name": "Agatha's Champion",
+   "scryfall_id": "92652c41-1239-4299-a486-11fe1a96e912",
+   "color_identity": [
+    "G"
+   ],
+   "type": "Creature — Human Knight",
+   "cmc": 5,
+   "scryfall_uri": "https://scryfall.com/card/woe/160/agathas-champion"
+  },
+  {
+   "name": "Hivespine Wolverine",
+   "scryfall_id": "821970a3-a291-4fe9-bb13-dfc54f9c3caf",
+   "color_identity": [
+    "G"
+   ],
+   "type": "Creature — Elemental Wolverine",
+   "cmc": 5,
+   "scryfall_uri": "https://scryfall.com/card/blb/177/hivespine-wolverine"
+  },
+  {
+   "name": "Ka-Zar of the Savage Land",
+   "scryfall_id": "caf70fc5-87a0-4b4d-bedd-74dd09569bed",
+   "color_identity": [
+    "G"
+   ],
+   "type": "Legendary Creature — Human Barbarian Hero",
+   "cmc": 5,
+   "scryfall_uri": "https://scryfall.com/card/msh/174/ka-zar-of-the-savage-land"
+  },
+  {
+   "name": "Hologram Stalker",
+   "scryfall_id": "6bd8a87b-ca7a-4a15-b96f-1a673ee44f3e",
+   "color_identity": [
+    "G"
+   ],
+   "type": "Creature — Hirogen Warrior",
+   "cmc": 6,
+   "scryfall_uri": "https://scryfall.com/card/trk/202/hologram-stalker"
+  },
+  {
+   "name": "Spinewoods Armadillo",
+   "scryfall_id": "f79d63e7-a8c6-4750-91c9-c575a4d0561b",
+   "color_identity": [
+    "G"
+   ],
+   "type": "Creature — Armadillo",
+   "cmc": 6,
+   "scryfall_uri": "https://scryfall.com/card/otj/182/spinewoods-armadillo"
+  },
+  {
+   "name": "Stormkeld Vanguard",
+   "scryfall_id": "bacb1fe5-0adf-461f-b698-9d09a8728c63",
+   "color_identity": [
+    "G"
+   ],
+   "type": "Creature — Giant Warrior",
+   "cmc": 6,
+   "scryfall_uri": "https://scryfall.com/card/woe/187/stormkeld-vanguard-bear-down"
+  },
+  {
+   "name": "Glacier Godmaw",
+   "scryfall_id": "d3291c51-e963-4970-813d-9a06a47aa71e",
+   "color_identity": [
+    "G"
+   ],
+   "type": "Creature — Leviathan",
+   "cmc": 7,
+   "scryfall_uri": "https://scryfall.com/card/eoe/188/glacier-godmaw"
+  },
+  {
+   "name": "Nyxborn Hydra",
+   "scryfall_id": "902a969e-9f22-4e92-93eb-9d4536ca82e5",
+   "color_identity": [
+    "G"
+   ],
+   "type": "Enchantment Creature — Hydra",
+   "cmc": 1,
+   "scryfall_uri": "https://scryfall.com/card/mh3/164/nyxborn-hydra"
+  },
+  {
+   "name": "Tyvar's Stand",
+   "scryfall_id": "f1c13c1e-35cf-4236-b183-bbfec6f65a19",
+   "color_identity": [
+    "G"
+   ],
+   "type": "Instant",
+   "cmc": 1,
+   "scryfall_uri": "https://scryfall.com/card/plst/ONE-190/tyvars-stand"
+  },
+  {
+   "name": "Trash the Town",
+   "scryfall_id": "eda59f99-1d6d-4051-ac89-b7cbfa19262e",
+   "color_identity": [
+    "G"
+   ],
+   "type": "Instant",
+   "cmc": 1,
+   "scryfall_uri": "https://scryfall.com/card/otj/186/trash-the-town"
+  },
+  {
+   "name": "Punishing Punch",
+   "scryfall_id": "a33a4cb4-1b57-47ca-8e5e-58ff46a6e0ce",
+   "color_identity": [
+    "G"
+   ],
+   "type": "Instant",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/msh/180/punishing-punch"
+  },
+  {
+   "name": "Malevolent Rumble",
+   "scryfall_id": "a178cfe8-f9fa-4255-88d0-54a0bed079f5",
+   "color_identity": [
+    "G"
+   ],
+   "type": "Sorcery",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/mh3/161/malevolent-rumble"
+  },
+  {
+   "name": "Adversary by Algorithm",
+   "scryfall_id": "41644f06-d08f-406c-a56a-47e1b5273982",
+   "color_identity": [
+    "G"
+   ],
+   "type": "Sorcery",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/trk/182/adversary-by-algorithm"
+  },
+  {
+   "name": "Under the Skin",
+   "scryfall_id": "0aaf1ad3-00ad-48ec-a71f-812649d55e14",
+   "color_identity": [
+    "G"
+   ],
+   "type": "Sorcery",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/dsk/203/under-the-skin"
+  },
+  {
+   "name": "Bestial Incursion",
+   "scryfall_id": "e0de5f66-f0df-4866-9f73-104ce50411b4",
+   "color_identity": [
+    "G"
+   ],
+   "type": "Sorcery",
+   "cmc": 4,
+   "scryfall_uri": "https://scryfall.com/card/fra/98/bestial-incursion"
+  },
+  {
+   "name": "Novel Nunchaku",
+   "scryfall_id": "f37ef012-c566-4d16-acf8-6079244907be",
+   "color_identity": [
+    "G"
+   ],
+   "type": "Artifact — Equipment",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/tmt/127/novel-nunchaku"
+  },
+  {
+   "name": "Meltstrider's Resolve",
+   "scryfall_id": "53c08af4-b975-4d9d-baba-73e6727f2778",
+   "color_identity": [
+    "G"
+   ],
+   "type": "Enchantment — Aura",
+   "cmc": 1,
+   "scryfall_uri": "https://scryfall.com/card/eoe/199/meltstriders-resolve"
+  },
+  {
+   "name": "Dredger's Insight",
+   "scryfall_id": "148400a0-7819-4551-9815-9357eed1db4d",
+   "color_identity": [
+    "G"
+   ],
+   "type": "Enchantment",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/dft/159/dredgers-insight"
+  },
+  {
+   "name": "Hunter's Talent",
+   "scryfall_id": "e9a31863-9649-4a4f-99e4-c93729938bd7",
+   "color_identity": [
+    "G"
+   ],
+   "type": "Enchantment — Class",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/blb/179/hunters-talent"
+  },
+  {
+   "name": "Welcome to Sweettooth",
+   "scryfall_id": "8e629a31-2e06-4f95-9628-34670dcf68b9",
+   "color_identity": [
+    "G"
+   ],
+   "type": "Enchantment — Saga",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/woe/198/welcome-to-sweettooth"
+  },
+  {
+   "name": "A Killer Among Us",
+   "scryfall_id": "2c1392c5-91a5-4e6e-803d-ed032e4d594b",
+   "color_identity": [
+    "G"
+   ],
+   "type": "Enchantment",
+   "cmc": 5,
+   "scryfall_uri": "https://scryfall.com/card/mkm/167/a-killer-among-us"
+  },
+  {
+   "name": "Eusocial Engineering",
+   "scryfall_id": "011bd7d8-6d60-482a-91b7-d3f0aad13b71",
+   "color_identity": [
+    "G"
+   ],
+   "type": "Enchantment",
+   "cmc": 5,
+   "scryfall_uri": "https://scryfall.com/card/eoe/181/eusocial-engineering"
+  },
+  {
+   "name": "Bridgeworks Battle",
+   "scryfall_id": "ebef3db0-2b58-4581-a79c-fbca9a059e63",
+   "color_identity": [
+    "G"
+   ],
+   "type": "Sorcery",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/mh3/249/bridgeworks-battle-tanglespan-bridgeworks"
+  },
+  {
+   "name": "Generous Ent",
+   "scryfall_id": "85d22d5d-3875-42ff-b51e-c6e21db201f5",
+   "color_identity": [
+    "G"
+   ],
+   "type": "Creature — Treefolk",
+   "cmc": 6,
+   "scryfall_uri": "https://scryfall.com/card/ltr/169/generous-ent"
+  },
+  {
+   "name": "Shuri, Vibranium Technologist",
+   "scryfall_id": "33795ef2-2215-4a69-9127-25ef252db684",
+   "color_identity": [
+    "U",
+    "W"
+   ],
+   "type": "Legendary Creature — Human Artificer Hero",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/msc/746/shuri-vibranium-technologist"
+  },
+  {
+   "name": "Sokka, Lateral Strategist",
+   "scryfall_id": "1326c5db-4615-495f-8e30-376243d91352",
+   "color_identity": [
+    "U",
+    "W"
+   ],
+   "type": "Legendary Creature — Human Warrior Ally",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/tla/241/sokka-lateral-strategist"
+  },
+  {
+   "name": "Goblin Plate Mail",
+   "scryfall_id": "cb982607-da37-4894-91a5-cf6307d4d703",
+   "color_identity": [
+    "B",
+    "R"
+   ],
+   "type": "Artifact — Equipment",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/hob/157/goblin-plate-mail"
+  },
+  {
+   "name": "The Duras Sisters",
+   "scryfall_id": "7eb112eb-2abf-4ba3-b9bd-b45ffa80f7eb",
+   "color_identity": [
+    "B",
+    "R"
+   ],
+   "type": "Legendary Creature — Klingon Warrior",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/trk/235/the-duras-sisters"
+  },
+  {
+   "name": "Bullseye, Death Dealer",
+   "scryfall_id": "fd1f0b5f-5e0e-4da1-ab54-a62db5af3591",
+   "color_identity": [
+    "B",
+    "R"
+   ],
+   "type": "Legendary Creature — Human Assassin Villain",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/msh/209/bullseye-death-dealer"
+  },
+  {
+   "name": "Gert and Old Lace, Runaways",
+   "scryfall_id": "7e4030ce-1574-4d1d-969a-6aa8ce6b89c3",
+   "color_identity": [
+    "G",
+    "R"
+   ],
+   "type": "Legendary Creature — Human Dinosaur Hero",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/msc/568/gert-and-old-lace-runaways"
+  },
+  {
+   "name": "Wakandan Tusker",
+   "scryfall_id": "5c390e05-2f69-45af-9646-eded19d45dd8",
+   "color_identity": [
+    "G",
+    "W"
+   ],
+   "type": "Creature — Elephant",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/msc/748/wakandan-tusker"
+  },
+  {
+   "name": "Zero, Incorporeal Sensate",
+   "scryfall_id": "93f616fe-6906-4e5d-b9fe-b432cccdb0ec",
+   "color_identity": [
+    "B",
+    "W"
+   ],
+   "type": "Legendary Artifact Creature — Medusan Scientist",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/trk/258/zero-incorporeal-sensate"
+  },
+  {
+   "name": "Twinned Vision",
+   "scryfall_id": "55f85984-0137-4899-8993-bbc8c4794d33",
+   "color_identity": [
+    "R",
+    "U"
+   ],
+   "type": "Instant",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/fra/157/twinned-vision"
+  },
+  {
+   "name": "Disruptive Stormbrood",
+   "scryfall_id": "bd78e8ae-e927-40e7-9580-966c5e81f53c",
+   "color_identity": [
+    "B",
+    "G"
+   ],
+   "type": "Creature — Dragon",
+   "cmc": 5,
+   "scryfall_uri": "https://scryfall.com/card/tdm/178/disruptive-stormbrood-petty-revenge"
+  },
+  {
+   "name": "Large Bear",
+   "scryfall_id": "50202288-f433-4b56-8f60-349bda7b4f6b",
+   "color_identity": [
+    "B",
+    "G"
+   ],
+   "type": "Creature — Bear",
+   "cmc": 5,
+   "scryfall_uri": "https://scryfall.com/card/hob/159/large-bear"
+  },
+  {
+   "name": "Mechanized Ninja Cavalry",
+   "scryfall_id": "2cb65388-dc6c-4e2a-93ac-49ea484849e9",
+   "color_identity": [
+    "R",
+    "W"
+   ],
+   "type": "Artifact Creature — Robot Ninja",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/tmt/156/mechanized-ninja-cavalry"
+  },
+  {
+   "name": "Mirkwood Nurturer",
+   "scryfall_id": "704b45e4-566e-40f6-a33a-9151018b44e5",
+   "color_identity": [
+    "G",
+    "U"
+   ],
+   "type": "Creature — Elf Ranger",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/hob/160/mirkwood-nurturer"
+  },
+  {
+   "name": "Thranduil, Sindarin Liege",
+   "scryfall_id": "481870ee-d1f7-421b-86e1-570ea933bbbc",
+   "color_identity": [
+    "G",
+    "U"
+   ],
+   "type": "Legendary Creature — Elf Noble",
+   "cmc": 4,
+   "scryfall_uri": "https://scryfall.com/card/hob/166/thranduil-sindarin-liege-silvan-rally"
+  },
+  {
+   "name": "Push // Pull",
+   "scryfall_id": "85835473-b9b6-4f4a-bb93-fef93d5ec57b",
+   "color_identity": [
+    "B",
+    "R",
+    "W"
+   ],
+   "type": "Sorcery",
+   "cmc": 8,
+   "scryfall_uri": "https://scryfall.com/card/mkm/250/push-pull"
+  },
+  {
+   "name": "Fatehold Charm",
+   "scryfall_id": "cfc54011-647e-4428-bcdb-59400e1da49d",
+   "color_identity": [
+    "U",
+    "W"
+   ],
+   "type": "Instant",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/fra/132/fatehold-charm"
+  },
+  {
+   "name": "Prince Imrahil the Fair",
+   "scryfall_id": "7d486def-7c3f-41e9-bb28-4582450a7b9e",
+   "color_identity": [
+    "U",
+    "W"
+   ],
+   "type": "Legendary Creature — Human Noble",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/ltr/219/prince-imrahil-the-fair"
+  },
+  {
+   "name": "Station Monitor",
+   "scryfall_id": "ba9f6d16-ee3e-4fbb-b78a-6292188eb61f",
+   "color_identity": [
+    "U",
+    "W"
+   ],
+   "type": "Creature — Lizard Artificer",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/eoe/230/station-monitor"
+  },
+  {
+   "name": "Soulherder",
+   "scryfall_id": "ea23111b-ccc1-4d5c-a9d2-9db14c728820",
+   "color_identity": [
+    "U",
+    "W"
+   ],
+   "type": "Creature — Spirit",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/mh1/214/soulherder"
+  },
+  {
+   "name": "Sneaky Snacker",
+   "scryfall_id": "0e3aedae-e4bb-48e3-9f8b-bea0430df306",
+   "color_identity": [
+    "B",
+    "U"
+   ],
+   "type": "Creature — Faerie Rogue",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/mh3/205/sneaky-snacker"
+  },
+  {
+   "name": "Foggy Swamp Spirit Keeper",
+   "scryfall_id": "cd624be9-e960-4485-a8a9-2d5f2dd51777",
+   "color_identity": [
+    "B",
+    "U"
+   ],
+   "type": "Creature — Human Druid Ally",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/tla/222/foggy-swamp-spirit-keeper"
+  },
+  {
+   "name": "Halo Forager",
+   "scryfall_id": "edb5f0cc-c826-4e7b-882c-63f6e51fa932",
+   "color_identity": [
+    "B",
+    "U"
+   ],
+   "type": "Creature — Faerie Rogue",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/mom/227/halo-forager"
+  },
+  {
+   "name": "Recursive Recruitment",
+   "scryfall_id": "68fddb6a-86d4-4ebb-907d-fdcaadebc4b3",
+   "color_identity": [
+    "B",
+    "U"
+   ],
+   "type": "Sorcery",
+   "cmc": 4,
+   "scryfall_uri": "https://scryfall.com/card/fra/147/recursive-recruitment"
+  },
+  {
+   "name": "Bloodtithe Harvester",
+   "scryfall_id": "f0192cf7-3391-4720-b9c8-72dec5dde01e",
+   "color_identity": [
+    "B",
+    "R"
+   ],
+   "type": "Creature — Vampire",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/vow/232/bloodtithe-harvester"
+  },
+  {
+   "name": "Oni-Cult Anvil",
+   "scryfall_id": "c84db1e2-855c-4169-a9cc-a54c73c14e0c",
+   "color_identity": [
+    "B",
+    "R"
+   ],
+   "type": "Artifact",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/neo/230/oni-cult-anvil"
+  },
+  {
+   "name": "Junkyard Genius",
+   "scryfall_id": "ca1142d6-9420-4b01-885a-1e9423705ddc",
+   "color_identity": [
+    "B",
+    "R"
+   ],
+   "type": "Creature — Human Artificer",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/plst/BRO-214/junkyard-genius"
+  },
+  {
+   "name": "L'Rell, Fierce Visionary",
+   "scryfall_id": "51161805-0955-49b7-97f3-20b002c9b86e",
+   "color_identity": [
+    "B",
+    "R"
+   ],
+   "type": "Legendary Creature — Klingon Warrior",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/trk/434/lrell-fierce-visionary"
+  },
+  {
+   "name": "Wandertale Mentor",
+   "scryfall_id": "8c399a55-d02e-41ed-b827-8784b738c118",
+   "color_identity": [
+    "G",
+    "R"
+   ],
+   "type": "Creature — Raccoon Bard",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/blb/240/wandertale-mentor"
+  },
+  {
+   "name": "Dal R'El, Augment Orphan",
+   "scryfall_id": "0da52d3a-dd83-4662-8e6d-3f4d4d389c3d",
+   "color_identity": [
+    "G",
+    "R"
+   ],
+   "type": "Legendary Creature — Human Mutant Rogue",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/trk/231/dal-rel-augment-orphan"
+  },
+  {
+   "name": "Gladiolus Amicitia",
+   "scryfall_id": "442957fc-045d-4db6-b82a-445f172d23e4",
+   "color_identity": [
+    "G",
+    "R"
+   ],
+   "type": "Legendary Creature — Human Warrior",
+   "cmc": 6,
+   "scryfall_uri": "https://scryfall.com/card/fin/224/gladiolus-amicitia"
+  },
+  {
+   "name": "Craftwork Crusher",
+   "scryfall_id": "03f9839c-aa07-4ee7-847b-091e47ab80c4",
+   "color_identity": [
+    "G",
+    "R"
+   ],
+   "type": "Artifact Creature — Boar Construct",
+   "cmc": 7,
+   "scryfall_uri": "https://scryfall.com/card/fra/127/craftwork-crusher"
+  },
+  {
+   "name": "Frodo Baggins",
+   "scryfall_id": "de1c0399-9db8-4901-b72e-0010eb9b92b0",
+   "color_identity": [
+    "G",
+    "W"
+   ],
+   "type": "Legendary Creature — Halfling Scout",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/ltr/205/frodo-baggins"
+  },
+  {
+   "name": "Vigorbloom Charm",
+   "scryfall_id": "2b198e10-b507-4314-a29c-a219f06e48b7",
+   "color_identity": [
+    "G",
+    "W"
+   ],
+   "type": "Instant",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/fra/160/vigorbloom-charm"
+  },
+  {
+   "name": "Kutzil, Malamet Exemplar",
+   "scryfall_id": "c9f88a40-a6ed-4c1f-a309-011aca1acddd",
+   "color_identity": [
+    "G",
+    "W"
+   ],
+   "type": "Legendary Creature — Cat Warrior",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/lci/232/kutzil-malamet-exemplar"
+  },
+  {
+   "name": "Veteran Beastrider",
+   "scryfall_id": "cab38f35-b60c-464c-a0b5-9d5f2dc6de7f",
+   "color_identity": [
+    "G",
+    "W"
+   ],
+   "type": "Creature — Human Knight",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/dft/226/veteran-beastrider"
+  },
+  {
+   "name": "Dune Drifter",
+   "scryfall_id": "36185de4-55c2-4e5d-9bcc-ea12b7052728",
+   "color_identity": [
+    "B",
+    "W"
+   ],
+   "type": "Artifact — Vehicle",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/dft/200/dune-drifter"
+  },
+  {
+   "name": "Ruthless Lawbringer",
+   "scryfall_id": "927b5498-23f1-47c0-b441-7daaeb54f9b8",
+   "color_identity": [
+    "B",
+    "W"
+   ],
+   "type": "Creature — Vampire Assassin",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/otj/229/ruthless-lawbringer"
+  },
+  {
+   "name": "Hero of the Dunes",
+   "scryfall_id": "9c6c72d5-f08e-4e46-a5cb-26d1fc0a71c8",
+   "color_identity": [
+    "B",
+    "W"
+   ],
+   "type": "Creature — Human Soldier",
+   "cmc": 5,
+   "scryfall_uri": "https://scryfall.com/card/bro/213/hero-of-the-dunes"
+  },
+  {
+   "name": "Twisted Fates",
+   "scryfall_id": "c7c0765d-38fd-4d7b-bfb4-49b10ff5939b",
+   "color_identity": [
+    "B",
+    "W"
+   ],
+   "type": "Sorcery",
+   "cmc": 5,
+   "scryfall_uri": "https://scryfall.com/card/fra/158/twisted-fates"
+  },
+  {
+   "name": "Expressive Iteration",
+   "scryfall_id": "45e92d69-0684-4a57-8c1c-bbf742bd8a23",
+   "color_identity": [
+    "R",
+    "U"
+   ],
+   "type": "Sorcery",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/tdc/288/expressive-iteration"
+  },
+  {
+   "name": "Third Path Iconoclast",
+   "scryfall_id": "f1a21287-e244-4960-84fb-c4f6e5c346d9",
+   "color_identity": [
+    "R",
+    "U"
+   ],
+   "type": "Creature — Human Monk",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/bro/223/third-path-iconoclast"
+  },
+  {
+   "name": "Vibrant Outburst",
+   "scryfall_id": "f9ba68ef-6efc-4249-8b74-e33f47173902",
+   "color_identity": [
+    "R",
+    "U"
+   ],
+   "type": "Instant",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/sos/240/vibrant-outburst"
+  },
+  {
+   "name": "Maverick Thopterist",
+   "scryfall_id": "f1e6817f-2592-4074-aba0-c8efebd7883a",
+   "color_identity": [
+    "R",
+    "U"
+   ],
+   "type": "Creature — Human Artificer",
+   "cmc": 5,
+   "scryfall_uri": "https://scryfall.com/card/plst/DDU-50/maverick-thopterist"
+  },
+  {
+   "name": "Broodspinner",
+   "scryfall_id": "dcdd2622-ab7a-4990-b026-3667cac42894",
+   "color_identity": [
+    "B",
+    "G"
+   ],
+   "type": "Creature — Spider",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/dsk/211/broodspinner"
+  },
+  {
+   "name": "Insidious Roots",
+   "scryfall_id": "0bb91a22-2040-4a37-85f8-5f22de8c5907",
+   "color_identity": [
+    "B",
+    "G"
+   ],
+   "type": "Enchantment",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/mkm/208/insidious-roots"
+  },
+  {
+   "name": "Honest Rutstein",
+   "scryfall_id": "259ddf66-76af-4857-83c3-c812327a6e23",
+   "color_identity": [
+    "B",
+    "G"
+   ],
+   "type": "Legendary Creature — Human Warlock",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/otj/207/honest-rutstein"
+  },
+  {
+   "name": "Vash, Freelance Archaeologist",
+   "scryfall_id": "d1f51765-f336-4ca2-a0f5-e42dc352c0fa",
+   "color_identity": [
+    "B",
+    "G"
+   ],
+   "type": "Legendary Creature — Human Rogue Scientist",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/trk/255/vash-freelance-archaeologist"
+  },
+  {
+   "name": "Arabella, Abandoned Doll",
+   "scryfall_id": "f683d5a1-b8bf-446f-9fe3-88a4398bf3cf",
+   "color_identity": [
+    "R",
+    "W"
+   ],
+   "type": "Legendary Artifact Creature — Toy",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/dsk/208/arabella-abandoned-doll"
+  },
+  {
+   "name": "Marvel Boy, Noh-Varr",
+   "scryfall_id": "89abf5d4-d462-4f6c-aa47-3df67a5e1a6f",
+   "color_identity": [
+    "R",
+    "W"
+   ],
+   "type": "Legendary Creature — Kree Soldier Hero",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/msc/743/marvel-boy-noh-varr"
+  },
+  {
+   "name": "Pursue the Past",
+   "scryfall_id": "4584d5f7-b1f1-4c8e-80c5-ad35e44a968e",
+   "color_identity": [
+    "R",
+    "W"
+   ],
+   "type": "Sorcery",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/sos/216/pursue-the-past"
+  },
+  {
+   "name": "Practiced Scrollsmith",
+   "scryfall_id": "40075e3f-58b3-47fd-8fbe-4b301e9ce7a1",
+   "color_identity": [
+    "R",
+    "W"
+   ],
+   "type": "Creature — Dwarf Cleric",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/sos/210/practiced-scrollsmith"
+  },
+  {
+   "name": "Heroic Reinforcements",
+   "scryfall_id": "33c35bf8-ae43-41aa-aae9-4d7513f9058c",
+   "color_identity": [
+    "R",
+    "W"
+   ],
+   "type": "Sorcery",
+   "cmc": 4,
+   "scryfall_uri": "https://scryfall.com/card/m19/217/heroic-reinforcements"
+  },
+  {
+   "name": "Biomechan Engineer",
+   "scryfall_id": "7edcef2c-029c-46bd-bfeb-ff56a57dd63a",
+   "color_identity": [
+    "G",
+    "U"
+   ],
+   "type": "Creature — Insect Artificer",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/eoe/213/biomechan-engineer"
+  },
+  {
+   "name": "Oblivious Bookworm",
+   "scryfall_id": "9f328937-6585-4325-a1f2-95facab2c58a",
+   "color_identity": [
+    "G",
+    "U"
+   ],
+   "type": "Creature — Human Wizard",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/dsk/300/oblivious-bookworm"
+  },
+  {
+   "name": "Repulsive Mutation",
+   "scryfall_id": "71701c28-f113-4d38-8fd3-a19cd9749661",
+   "color_identity": [
+    "G",
+    "U"
+   ],
+   "type": "Instant",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/mkm/227/repulsive-mutation"
+  },
+  {
+   "name": "Colossal Skyturtle",
+   "scryfall_id": "f40bd797-4d12-4098-a1a8-d7e5b7b82ac9",
+   "color_identity": [
+    "G",
+    "U"
+   ],
+   "type": "Enchantment Creature — Turtle",
+   "cmc": 7,
+   "scryfall_uri": "https://scryfall.com/card/neo/216/colossal-skyturtle"
+  },
+  {
+   "name": "Gingerbrute",
+   "scryfall_id": "f55fe038-c903-4d92-b689-72dd6d041a91",
+   "color_identity": [],
+   "type": "Artifact Creature — Food Golem",
+   "cmc": 1,
+   "scryfall_uri": "https://scryfall.com/card/eld/219/gingerbrute"
+  },
+  {
+   "name": "Circuit Mender",
+   "scryfall_id": "defaeb68-3f8a-4740-b13f-8c71c7e9c8b4",
+   "color_identity": [],
+   "type": "Artifact Creature — Insect",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/neo/242/circuit-mender"
+  },
+  {
+   "name": "Dauntless Scrapbot",
+   "scryfall_id": "0efe5342-42b7-4f49-b4b4-d77055508c4d",
+   "color_identity": [],
+   "type": "Artifact Creature — Robot",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/eoe/237/dauntless-scrapbot"
+  },
+  {
+   "name": "Mishra's Bauble",
+   "scryfall_id": "b02452bb-a049-4e86-ba2c-135803caa03d",
+   "color_identity": [],
+   "type": "Artifact",
+   "cmc": 0,
+   "scryfall_uri": "https://scryfall.com/card/brr/34/mishras-bauble"
+  },
+  {
+   "name": "Urza's Bauble",
+   "scryfall_id": "adee0858-7529-4e41-b045-3bcc0a3c56a7",
+   "color_identity": [],
+   "type": "Artifact",
+   "cmc": 0,
+   "scryfall_uri": "https://scryfall.com/card/mb2/237/urzas-bauble"
+  },
+  {
+   "name": "Bonesplitter",
+   "scryfall_id": "690972a8-72df-4050-a353-16e45589167c",
+   "color_identity": [],
+   "type": "Artifact — Equipment",
+   "cmc": 1,
+   "scryfall_uri": "https://scryfall.com/card/cmr/458/bonesplitter"
+  },
+  {
+   "name": "Mobile Homestead",
+   "scryfall_id": "d5fa82e4-0b77-498a-bec0-52764d24957a",
+   "color_identity": [],
+   "type": "Artifact — Vehicle",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/otj/245/mobile-homestead"
+  },
+  {
+   "name": "Strixhaven Skycoach",
+   "scryfall_id": "87741fbb-b426-4f83-a358-587b0907f081",
+   "color_identity": [],
+   "type": "Artifact — Vehicle",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/sos/252/strixhaven-skycoach"
+  },
+  {
+   "name": "Sickbay",
+   "scryfall_id": "05735357-3cca-42be-a3ae-5b4fc1fd5f47",
+   "color_identity": [],
+   "type": "Artifact",
+   "cmc": 5,
+   "scryfall_uri": "https://scryfall.com/card/trk/268/sickbay"
+  },
+  {
+   "name": "Abandoned Campground",
+   "scryfall_id": "ee0565f5-ebdb-43f9-bbb4-0485b1968937",
+   "color_identity": [
+    "U",
+    "W"
+   ],
+   "type": "Land",
+   "cmc": 0,
+   "scryfall_uri": "https://scryfall.com/card/dsk/255/abandoned-campground"
+  },
+  {
+   "name": "Razortide Bridge",
+   "scryfall_id": "e7ea7395-430e-4036-92c9-17a850ec2371",
+   "color_identity": [
+    "U",
+    "W"
+   ],
+   "type": "Artifact Land",
+   "cmc": 0,
+   "scryfall_uri": "https://scryfall.com/card/mh2/252/razortide-bridge"
+  },
+  {
+   "name": "Suppression Ray",
+   "scryfall_id": "0cccd328-457a-48ab-97fb-4bc319db2e60",
+   "color_identity": [
+    "U",
+    "W"
+   ],
+   "type": "Sorcery",
+   "cmc": 5,
+   "scryfall_uri": "https://scryfall.com/card/mh3/260/suppression-ray-orderly-plaza"
+  },
+  {
+   "name": "Mistvault Bridge",
+   "scryfall_id": "9f36a6e2-3e51-4a30-a225-10cfe6650b9d",
+   "color_identity": [
+    "B",
+    "U"
+   ],
+   "type": "Artifact Land",
+   "cmc": 0,
+   "scryfall_uri": "https://scryfall.com/card/mh2/249/mistvault-bridge"
+  },
+  {
+   "name": "Murky Sewer",
+   "scryfall_id": "6098d8be-4e3f-455d-8799-91435bf45a1c",
+   "color_identity": [
+    "B",
+    "U"
+   ],
+   "type": "Land",
+   "cmc": 0,
+   "scryfall_uri": "https://scryfall.com/card/dsk/263/murky-sewer"
+  },
+  {
+   "name": "Waterlogged Teachings",
+   "scryfall_id": "060f9675-4921-4cbb-bae2-54c85c679fd4",
+   "color_identity": [
+    "B",
+    "U"
+   ],
+   "type": "Instant",
+   "cmc": 4,
+   "scryfall_uri": "https://scryfall.com/card/mh3/261/waterlogged-teachings-inundated-archive"
+  },
+  {
+   "name": "Drossforge Bridge",
+   "scryfall_id": "5b46b8d8-723a-4752-b97d-29ef83bd294c",
+   "color_identity": [
+    "B",
+    "R"
+   ],
+   "type": "Artifact Land",
+   "cmc": 0,
+   "scryfall_uri": "https://scryfall.com/card/mh2/246/drossforge-bridge"
+  },
+  {
+   "name": "Razortrap Gorge",
+   "scryfall_id": "98d0d067-b52d-47ec-ba7b-8cfcd716c0e5",
+   "color_identity": [
+    "B",
+    "R"
+   ],
+   "type": "Land",
+   "cmc": 0,
+   "scryfall_uri": "https://scryfall.com/card/dsk/267/razortrap-gorge"
+  },
+  {
+   "name": "Bloodsoaked Insight",
+   "scryfall_id": "0a08e0d2-1e60-47f5-9228-4c11a127089d",
+   "color_identity": [
+    "B",
+    "R"
+   ],
+   "type": "Sorcery",
+   "cmc": 7,
+   "scryfall_uri": "https://scryfall.com/card/mh3/252/bloodsoaked-insight-sanguine-morass"
+  },
+  {
+   "name": "Bleeding Woods",
+   "scryfall_id": "cb224874-aff5-461f-82ee-89b06663231a",
+   "color_identity": [
+    "G",
+    "R"
+   ],
+   "type": "Land",
+   "cmc": 0,
+   "scryfall_uri": "https://scryfall.com/card/dsk/257/bleeding-woods"
+  },
+  {
+   "name": "Slagwoods Bridge",
+   "scryfall_id": "e51b48e9-a75a-4acd-9462-5e1ac2b0d803",
+   "color_identity": [
+    "G",
+    "R"
+   ],
+   "type": "Artifact Land",
+   "cmc": 0,
+   "scryfall_uri": "https://scryfall.com/card/mh2/256/slagwoods-bridge"
+  },
+  {
+   "name": "Stump Stomp",
+   "scryfall_id": "49974246-0a3b-4ec9-b5ea-2a89df9bb0b5",
+   "color_identity": [
+    "G",
+    "R"
+   ],
+   "type": "Sorcery",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/mh3/259/stump-stomp-burnwillow-clearing"
+  },
+  {
+   "name": "Etched Cornfield",
+   "scryfall_id": "f8900b89-0e10-4602-bba2-da8d60ea5885",
+   "color_identity": [
+    "G",
+    "W"
+   ],
+   "type": "Land",
+   "cmc": 0,
+   "scryfall_uri": "https://scryfall.com/card/dsk/258/etched-cornfield"
+  },
+  {
+   "name": "Thornglint Bridge",
+   "scryfall_id": "13e96e38-22e3-4e85-a323-4d0ce45ed5b9",
+   "color_identity": [
+    "G",
+    "W"
+   ],
+   "type": "Artifact Land",
+   "cmc": 0,
+   "scryfall_uri": "https://scryfall.com/card/plst/MH2-258/thornglint-bridge"
+  },
+  {
+   "name": "Strength of the Harvest",
+   "scryfall_id": "a7143aa7-b16d-4e63-910c-6ceec55483f3",
+   "color_identity": [
+    "G",
+    "W"
+   ],
+   "type": "Enchantment — Aura",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/mh3/258/strength-of-the-harvest-haven-of-the-harvest"
+  },
+  {
+   "name": "Goldmire Bridge",
+   "scryfall_id": "3235954d-a1b1-4822-b177-1691347d1e58",
+   "color_identity": [
+    "B",
+    "W"
+   ],
+   "type": "Artifact Land",
+   "cmc": 0,
+   "scryfall_uri": "https://scryfall.com/card/moc/407/goldmire-bridge"
+  },
+  {
+   "name": "Neglected Manor",
+   "scryfall_id": "11cf1531-8a3c-4e28-a114-d3a342b33bb6",
+   "color_identity": [
+    "B",
+    "W"
+   ],
+   "type": "Land",
+   "cmc": 0,
+   "scryfall_uri": "https://scryfall.com/card/dsk/264/neglected-manor"
+  },
+  {
+   "name": "Glasswing Grace",
+   "scryfall_id": "90630b20-fc83-475f-bcd5-8bcfee0cf241",
+   "color_identity": [
+    "B",
+    "W"
+   ],
+   "type": "Enchantment — Aura",
+   "cmc": 5,
+   "scryfall_uri": "https://scryfall.com/card/mh3/254/glasswing-grace-age-graced-chapel"
+  },
+  {
+   "name": "Peculiar Lighthouse",
+   "scryfall_id": "3a6e40c0-e70e-4353-a920-9851cfac71dd",
+   "color_identity": [
+    "R",
+    "U"
+   ],
+   "type": "Land",
+   "cmc": 0,
+   "scryfall_uri": "https://scryfall.com/card/dsk/265/peculiar-lighthouse"
+  },
+  {
+   "name": "Silverbluff Bridge",
+   "scryfall_id": "d80dc025-c2c4-48c2-8354-7d9ddb430eb9",
+   "color_identity": [
+    "R",
+    "U"
+   ],
+   "type": "Artifact Land",
+   "cmc": 0,
+   "scryfall_uri": "https://scryfall.com/card/mh2/255/silverbluff-bridge"
+  },
+  {
+   "name": "Rush of Inspiration",
+   "scryfall_id": "70a25a3a-c12a-49d3-8a91-a108dfa9d3c5",
+   "color_identity": [
+    "R",
+    "U"
+   ],
+   "type": "Instant",
+   "cmc": 3,
+   "scryfall_uri": "https://scryfall.com/card/mh3/257/rush-of-inspiration-crackling-falls"
+  },
+  {
+   "name": "Darkmoss Bridge",
+   "scryfall_id": "3ca3ef68-ea62-4098-bd43-4597ff0647d4",
+   "color_identity": [
+    "B",
+    "G"
+   ],
+   "type": "Artifact Land",
+   "cmc": 0,
+   "scryfall_uri": "https://scryfall.com/card/dsc/269/darkmoss-bridge"
+  },
+  {
+   "name": "Strangled Cemetery",
+   "scryfall_id": "c1ce9250-bdbe-4c77-9243-6db9ffffe69b",
+   "color_identity": [
+    "B",
+    "G"
+   ],
+   "type": "Land",
+   "cmc": 0,
+   "scryfall_uri": "https://scryfall.com/card/dsk/268/strangled-cemetery"
+  },
+  {
+   "name": "Revitalizing Repast",
+   "scryfall_id": "03522b6b-31ec-4126-8885-5dbb2248688b",
+   "color_identity": [
+    "B",
+    "G"
+   ],
+   "type": "Instant",
+   "cmc": 1,
+   "scryfall_uri": "https://scryfall.com/card/mh3/256/revitalizing-repast-old-growth-grove"
+  },
+  {
+   "name": "Raucous Carnival",
+   "scryfall_id": "3604a211-9bf7-474e-bd78-32a862f4259c",
+   "color_identity": [
+    "R",
+    "W"
+   ],
+   "type": "Land",
+   "cmc": 0,
+   "scryfall_uri": "https://scryfall.com/card/dsk/266/raucous-carnival"
+  },
+  {
+   "name": "Rustvale Bridge",
+   "scryfall_id": "2207467a-b82a-47ae-8867-15a859328fe9",
+   "color_identity": [
+    "R",
+    "W"
+   ],
+   "type": "Artifact Land",
+   "cmc": 0,
+   "scryfall_uri": "https://scryfall.com/card/mh2/253/rustvale-bridge"
+  },
+  {
+   "name": "Legion Leadership",
+   "scryfall_id": "7676abd9-0a3d-4721-b17b-778d2e3c2e25",
+   "color_identity": [
+    "R",
+    "W"
+   ],
+   "type": "Instant",
+   "cmc": 2,
+   "scryfall_uri": "https://scryfall.com/card/mh3/255/legion-leadership-legion-stronghold"
+  },
+  {
+   "name": "Lakeside Shack",
+   "scryfall_id": "a9367acd-393a-4966-ba60-af2ecd4e7596",
+   "color_identity": [
+    "G",
+    "U"
+   ],
+   "type": "Land",
+   "cmc": 0,
+   "scryfall_uri": "https://scryfall.com/card/dsk/262/lakeside-shack"
+  },
+  {
+   "name": "Tanglepool Bridge",
+   "scryfall_id": "2adf277c-945e-49b4-88d7-ac720863d0d6",
+   "color_identity": [
+    "G",
+    "U"
+   ],
+   "type": "Artifact Land",
+   "cmc": 0,
+   "scryfall_uri": "https://scryfall.com/card/drc/175/tanglepool-bridge"
+  },
+  {
+   "name": "Drowner of Truth",
+   "scryfall_id": "7a1d3c1d-1373-4ac4-bb26-9780976efc4f",
+   "color_identity": [
+    "G",
+    "U"
+   ],
+   "type": "Creature — Eldrazi",
+   "cmc": 7,
+   "scryfall_uri": "https://scryfall.com/card/mh3/253/drowner-of-truth-drowned-jungle"
+  },
+  {
+   "name": "Bountiful Landscape",
+   "scryfall_id": "b277752b-430a-4f09-8a98-b72f813dd52e",
+   "color_identity": [
+    "G",
+    "R",
+    "U"
+   ],
+   "type": "Land",
+   "cmc": 0,
+   "scryfall_uri": "https://scryfall.com/card/mh3/217/bountiful-landscape"
+  },
+  {
+   "name": "Contaminated Landscape",
+   "scryfall_id": "e2312c49-1627-47ad-8113-78a999a97d8d",
+   "color_identity": [
+    "B",
+    "U",
+    "W"
+   ],
+   "type": "Land",
+   "cmc": 0,
+   "scryfall_uri": "https://scryfall.com/card/mh3/218/contaminated-landscape"
+  },
+  {
+   "name": "Deceptive Landscape",
+   "scryfall_id": "2ae6828e-ff19-45db-8b59-61616353491f",
+   "color_identity": [
+    "B",
+    "G",
+    "W"
+   ],
+   "type": "Land",
+   "cmc": 0,
+   "scryfall_uri": "https://scryfall.com/card/mh3/219/deceptive-landscape"
+  },
+  {
+   "name": "Foreboding Landscape",
+   "scryfall_id": "57fb0fa7-0c5c-4a75-9461-c51403c30282",
+   "color_identity": [
+    "B",
+    "G",
+    "U"
+   ],
+   "type": "Land",
+   "cmc": 0,
+   "scryfall_uri": "https://scryfall.com/card/mh3/221/foreboding-landscape"
+  },
+  {
+   "name": "Perilous Landscape",
+   "scryfall_id": "4b0bd07e-cf80-4d64-af29-f4cec6632b3e",
+   "color_identity": [
+    "R",
+    "U",
+    "W"
+   ],
+   "type": "Land",
+   "cmc": 0,
+   "scryfall_uri": "https://scryfall.com/card/mh3/223/perilous-landscape"
+  },
+  {
+   "name": "Seething Landscape",
+   "scryfall_id": "661fc907-7003-45c6-820c-9616e9a71c30",
+   "color_identity": [
+    "B",
+    "R",
+    "U"
+   ],
+   "type": "Land",
+   "cmc": 0,
+   "scryfall_uri": "https://scryfall.com/card/mh3/225/seething-landscape"
+  },
+  {
+   "name": "Shattered Landscape",
+   "scryfall_id": "b3da28c7-6e92-439d-a163-91682d4f11dc",
+   "color_identity": [
+    "B",
+    "R",
+    "W"
+   ],
+   "type": "Land",
+   "cmc": 0,
+   "scryfall_uri": "https://scryfall.com/card/mh3/226/shattered-landscape"
+  },
+  {
+   "name": "Sheltering Landscape",
+   "scryfall_id": "0fe070f4-8877-4280-b8fd-869f3ac34ab6",
+   "color_identity": [
+    "G",
+    "R",
+    "W"
+   ],
+   "type": "Land",
+   "cmc": 0,
+   "scryfall_uri": "https://scryfall.com/card/mh3/227/sheltering-landscape"
+  },
+  {
+   "name": "Tranquil Landscape",
+   "scryfall_id": "113f48b9-a972-4e2c-af95-05ab078e01f2",
+   "color_identity": [
+    "G",
+    "U",
+    "W"
+   ],
+   "type": "Land",
+   "cmc": 0,
+   "scryfall_uri": "https://scryfall.com/card/mh3/231/tranquil-landscape"
+  },
+  {
+   "name": "Twisted Landscape",
+   "scryfall_id": "d0e3e7b3-7ba9-47a2-b46c-a40bffb445e2",
+   "color_identity": [
+    "B",
+    "G",
+    "R"
+   ],
+   "type": "Land",
+   "cmc": 0,
+   "scryfall_uri": "https://scryfall.com/card/mh3/232/twisted-landscape"
+  }
+ ]
+}

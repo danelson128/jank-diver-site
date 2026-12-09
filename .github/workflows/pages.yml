@@ -24,6 +24,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Get the latest cube lists from Cube Cobra
+        # If Cube Cobra is down, the build uses the lists saved in data/cubes/.
+        run: python3 tools/fetch_cubes.py || true
       - name: Build site and card pages
         run: python3 tools/build_site.py --out _site
       - uses: actions/upload-pages-artifact@v3
