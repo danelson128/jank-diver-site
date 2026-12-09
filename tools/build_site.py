@@ -423,15 +423,11 @@ def top_page(site, cards, slugs, index):
     buttons = f'<button type="button" data-s="" aria-pressed="true">All <span class="n">{len(top)}</span></button>' + "".join(
         f'<button type="button" data-s="{code}" aria-pressed="false">{name} <span class="n">{counts[code]}</span></button>'
         for code, name in SECTIONS if counts[code])
-    n_s = sum(x[1]["tier"] == "S" for x in top)
     body = f"""    <nav class="crumbs mono" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/tierlists/">Tier lists</a> › <span>{E(TOP['title'])}</span></nav>
-    <div class="page-head"><div><h1>{E(TOP['title'])}</h1>
-      <p>{len(top)} cards ({n_s} S, {len(top) - n_s} A) out of the {len(index):,} cards we have graded in our tier lists and set reviews.</p></div></div>
+    <div class="page-head"><div><h1>{E(TOP['title'])}</h1></div></div>
     <div class="top-note">
-      <p>Every card here got an <strong>S or A in the most recent episode that graded it</strong>. The list and date under each card say which episode.</p>
-      <p>Our grades measure <strong>cube equity</strong>, not raw power. S and A are the cards we think add the most to a Peasant cube.
-        Some very powerful cards sit in C or lower because we dislike the mechanics they use.</p>
-      <p>Only cards we have graded can appear here, and we have not covered every color and mana value yet.</p>
+      <p>Every card here got an <strong>S or A in the most recent episode that graded it</strong>.</p>
+      <p>Our grades measure <strong>cube equity</strong> in addition to raw power. These are the cards that stand out as the strongest and/or most useful cards in Peasant cube.</p>
     </div>
     <div class="top-filter"><span class="label">Section</span><div class="seg" id="sections">{buttons}</div></div>
     <div class="board top-board">
