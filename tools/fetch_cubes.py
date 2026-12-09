@@ -50,6 +50,9 @@ def main():
             "cubecobra": m["cubecobra"],
             "url": f"https://cubecobra.com/cube/list/{m['cubecobra']}",
             "fetched": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
+            "updated": datetime.fromtimestamp((d.get("dateLastUpdated") or d.get("date") or 0) / 1000, timezone.utc).strftime("%Y-%m-%d"),
+            "image_id": (d.get("image") or {}).get("id", ""),
+            "image_artist": (d.get("image") or {}).get("artist", ""),
             "cards": cards,
         }
         (DATA / "cubes" / f"{m['slug']}.json").write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n")

@@ -494,14 +494,6 @@ def cube_rows(cube, cards, index):
             rows.append((x, None, None, None, section_of("", {"color_identity": x["color_identity"]})))
     return rows
 
-
-def cube_counts(rows):
-    n = {t: 0 for t in TIERS + ["?"]}
-    for _, _, c, _, _ in rows:
-        n[c["tier"] if c else "?"] += 1
-    return n
-
-
 def cube_page(site, cards, slugs, index, cube):
     rows = cube_rows(cube, cards, index)
     order = [code for code, _ in SECTIONS]
@@ -549,25 +541,28 @@ def cube_page(site, cards, slugs, index, cube):
                 path=path, sub=CUBES["title"], body=body, scripts=SECTION_SCRIPT)
 
 
-def cubes_index(site, cards, index, cubes):
+def cubes_index(site, cubes):
     items = []
     for cube in cubes:
-        n = cube_counts(cube_rows(cube, cards, index))
-        split = " · ".join(f"{t} {n[t]}" for t in TIERS if n[t]) + f" · Not graded {n['?']}"
+        sid = cube.get("image_id", "")
+        art = f'<img src="https://cards.scryfall.io/art_crop/front/{sid[0]}/{sid[1]}/{sid}.jpg" alt="" loading="lazy">' if len(sid) > 2 else ""
+        credit = f'<span class="credit mono">Art: {E(cube["image_artist"])}</span>' if cube.get("image_artist") else ""
+        updated = f" · Updated {fmt_date(cube['updated'])}" if cube.get("updated") else ""
         items.append(f"""      <a class="cube-item" href="{CUBES['path']}{cube['slug']}/">
-        <strong>{E(cube['name'])}</strong>
-        <span class="mono">{len(cube['cards'])} cards</span>
-        <span class="mono muted">{split}</span>
+        <span class="art">{art}{credit}</span>
+        <span class="info"><strong>{E(cube['name'])}</strong>
+        <span class="mono muted">{len(cube['cards'])} cards{updated}</span></span>
       </a>""")
     body = f"""    <nav class="crumbs mono" aria-label="Breadcrumb"><a href="/">Home</a> › <span>{CUBES['title']}</span></nav>
     <div class="page-head"><div><h1>{CUBES['title']}</h1></div></div>
     <div class="cube-list">
 {chr(10).join(items)}
     </div>"""
+    sid = (cubes[0].get("image_id", "") if cubes else "")
     return page(site, title=f"{CUBES['title']} | Jank Diver Gaming",
                 description="Jank Diver Gaming's Peasant cubes, as tier lists of our most recent grades.",
-                path=CUBES["path"], sub=CUBES["title"], body=body)
-
+                path=CUBES["path"], image=f"https://cards.scryfall.io/art_crop/front/{sid[0]}/{sid[1]}/{sid}.jpg" if len(sid) > 2 else "",
+                sub=CUBES["title"], body=body)
 
 def not_found(site):
     body = """    <div class="page-head"><div><h1>Page not found</h1>
@@ -617,7 +612,7 @@ def build(out):
     cubes = load_cubes()
     for cube in cubes:
         write(f"{CUBES['path'].strip('/')}/{cube['slug']}/index.html", cube_page(site, cards, slugs, index, cube))
-    write(CUBES["path"].strip("/") + "/index.html", cubes_index(site, cards, index, cubes))
+    write(CUBES["path"].strip("/") + "/index.html", cubes_index(site, cubes))
     write("404.html", not_found(site))
 
     urls = ["/", "/cards/", "/tierlists/", TOP["path"], CUBES["path"]] + [f"{CUBES['path']}{c['slug']}/" for c in cubes] + [f"/tierlists/{l['slug']}/" for l in lists] + [f"/cards/{s}/" for s in sorted(owner)]
