@@ -324,7 +324,8 @@
 
   function viewTierlists() {
     app.innerHTML = `
-      <div class="page-head"><div><h1>Tier lists</h1><p>${state.lists.length} lists · ${state.index.size} cards graded for Peasant Cube.</p></div></div>
+      <div class="page-head"><div><h1>Tier lists</h1><p>${state.lists.length} lists · ${state.index.size} cards graded for Peasant Cube.</p></div>
+        <a class="btn-outline" href="/top-cards/">S &amp; A Tier Cards</a></div>
       <div class="list-grid">${state.lists.map((l) => `
         <a class="list-card" href="#/tierlist/${l.slug}">
           <div class="fan">${bestFirst(l.cards).slice(0, 5).map((c) => imgSrc(c.name) ? `<img src="${esc(imgSrc(c.name))}" alt="" loading="lazy">` : "").join("")}</div>

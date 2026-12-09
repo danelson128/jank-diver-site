@@ -156,6 +156,7 @@ The build makes these pages from the data, so they never need editing by hand:
 
 - `/cards/<card-name>/`: one page per graded card, with every grade, the video timestamp, printings, prices and related cards. New cards, grades and timestamps appear on the next push.
 - `/cards/`: all cards A to Z. `/tierlists/` and `/tierlists/<list>/`: one page per tier list.
+- `/top-cards/`: every card whose most recent grade is S or A, from any tier list or set review. The page name is set in `TOP` in `tools/build_site.py`. A card graded in a one-color list stays in that color section; guild lists give Multicolor; set reviews use the color identity.
 - `sitemap.xml` and `robots.txt` for search engines, and `404.html` for unknown addresses.
 
 If the build fails (for example two cards would get the same page address), GitHub shows the reason in the **Actions** tab, and the site stays as it was.

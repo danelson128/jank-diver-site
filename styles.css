@@ -440,3 +440,19 @@ a.art-card:hover { text-decoration: none; }
   .cp-pill { height: 52px; font-size: 1.7rem; }
   .rel-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
+
+/* ---------- S & A page (/top-cards/) ---------- */
+.top-note { border: 1px solid var(--line); border-left: 3px solid var(--accent); background: var(--panel); padding: 10px 14px; margin-bottom: 14px; max-width: 900px; }
+.top-note p { margin: 4px 0; font-size: .9rem; color: var(--muted); }
+.top-note strong { color: var(--text); font-weight: 600; }
+.top-filter { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 10px; }
+.top-filter .seg { flex-wrap: wrap; }
+@media (max-width: 760px) {
+  .top-filter { flex-direction: column; align-items: stretch; gap: 4px; }
+  .top-filter .seg { flex-wrap: nowrap; overflow-x: auto; }
+  .top-filter .seg button { white-space: nowrap; }
+  .top-note p { font-size: .85rem; }
+}
+.top-filter .n { font-family: var(--font-mono); font-size: .7rem; color: var(--muted); margin-left: 3px; }
+.top-board .art-card[hidden] { display: none; }
+.top-board .art-card .src { display: block; margin-top: 4px; font-family: var(--font-mono); font-size: .62rem; line-height: 1.3; color: var(--muted); }

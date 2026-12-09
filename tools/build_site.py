@@ -14,6 +14,7 @@ What it makes, next to a copy of the normal site:
   cards/index.html             all cards, A to Z
   tierlists/<slug>/index.html  one page per tier list
   tierlists/index.html         all tier lists
+  top-cards/index.html         cards whose most recent grade is S or A (see TOP)
   data/card-pages.json         card name -> page slug (the app links to the pages with it)
   sitemap.xml, robots.txt, 404.html
 
@@ -38,6 +39,11 @@ STATIC = ["index.html", "app.js", "buy.js", "styles.css", "CNAME"]
 TIERS = ["S", "A", "B", "C", "D", "F"]
 SIGN = {1: "+", 0: "", -1: "−"}
 RARITY = ["common", "uncommon", "rare", "mythic"]
+
+
+# The page of cards whose most recent grade is S or A. Change the name here only.
+TOP = {"path": "/top-cards/", "title": "S & A Tier Cards"}
+SECTIONS = [("W", "White"), ("U", "Blue"), ("B", "Black"), ("R", "Red"), ("G", "Green"), ("M", "Multicolor"), ("C", "Colorless")]
 
 
 # ---------- Rules shared with app.js (keep them the same) ----------
@@ -370,13 +376,86 @@ def lists_index(site, cards, lists):
         <div class="fan">{fan}</div>
         <div class="body"><h2>{E(l['title'])}</h2><span class="info">{len(l['cards'])} cards · {E(fmt_date(l['date'], l['approx']))}</span></div>
       </a>""")
-    body = f"""    <div class="page-head"><div><h1>Tier lists</h1><p>{len(lists)} Peasant Cube tier lists by Jank Diver Gaming.</p></div></div>
+    body = f"""    <div class="page-head"><div><h1>Tier lists</h1><p>{len(lists)} Peasant Cube tier lists by Jank Diver Gaming.</p></div>
+      <a class="btn-outline" href="{TOP['path']}">{E(TOP['title'])}</a></div>
     <div class="list-grid">
 {chr(10).join(tiles)}
     </div>"""
     return page(site, title="Peasant Cube Tier Lists | Jank Diver Gaming",
                 description=f"All {len(lists)} of Jank Diver Gaming's Peasant Cube tier lists, with every card graded S to D and linked to the video review.",
                 path="/tierlists/", sub="Tier Lists", body=body)
+
+
+def section_of(list_title, info):
+    """Section for the S & A page. A card graded in a one-color list stays in that color
+    (Koya is a white 3-drop by our rules, though its color identity is WB). Guild lists
+    give Multicolor. Other lists (set reviews) fall back to the card's color identity."""
+    t = list_title.lower()
+    for code, name in SECTIONS:
+        if t.startswith(name.lower()):
+            return code
+    if "guild" in t:
+        return "M"
+    ci = info.get("color_identity") or []
+    return "C" if not ci else ("M" if len(ci) > 1 else ci[0])
+
+
+def top_page(site, cards, slugs, index):
+    # entries[0] is the most recent grade: lists are sorted newest first.
+    top = []
+    for key, e in index.items():
+        l, c = e["entries"][0]
+        if c["tier"] in ("S", "A"):
+            top.append((l, c, section_of(l["title"], cards.get(key) or {})))
+    order = [code for code, _ in SECTIONS]
+    rows = []
+    for t in ("S", "A"):
+        cs = sorted([x for x in top if x[1]["tier"] == t],
+                    key=lambda x: (grade_index(x[1]), order.index(x[2]), slugify(x[1]["name"])))
+        tiles = "".join(f"""<a class="art-card" data-s="{sec}" href="/cards/{slugs[norm(c['name'])]}/" title="{E(c['name'])}: {E(grade_label(c))} in {E(l['title'])}">
+            <span class="img">{img(cards, c['name'])}</span><span class="g" style="background:{grade_color(grade_index(c))}">{E(grade_label(c))}</span>
+            <span class="src">{E(l['title'])} · {E(fmt_date(l['date'], l['approx']))}</span></a>""" for l, c, sec in cs)
+        rows.append(f"""      <div class="grade-row">
+        <div class="grade-label" style="border-color:{grade_color(TIERS.index(t) * 3 + 1)}">{t}</div>
+        <div class="art-chips">{tiles}</div>
+      </div>""")
+    counts = {code: sum(x[2] == code for x in top) for code, _ in SECTIONS}
+    buttons = f'<button type="button" data-s="" aria-pressed="true">All <span class="n">{len(top)}</span></button>' + "".join(
+        f'<button type="button" data-s="{code}" aria-pressed="false">{name} <span class="n">{counts[code]}</span></button>'
+        for code, name in SECTIONS if counts[code])
+    n_s = sum(x[1]["tier"] == "S" for x in top)
+    body = f"""    <nav class="crumbs mono" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/tierlists/">Tier lists</a> › <span>{E(TOP['title'])}</span></nav>
+    <div class="page-head"><div><h1>{E(TOP['title'])}</h1>
+      <p>{len(top)} cards ({n_s} S, {len(top) - n_s} A) out of the {len(index):,} cards we have graded in our tier lists and set reviews.</p></div></div>
+    <div class="top-note">
+      <p>Every card here got an <strong>S or A in the most recent episode that graded it</strong>. The list and date under each card say which episode.</p>
+      <p>Our grades measure <strong>cube equity</strong>, not raw power. S and A are the cards we think add the most to a Peasant cube.
+        Some very powerful cards sit in C or lower because we dislike the mechanics they use.</p>
+      <p>Only cards we have graded can appear here, and we have not covered every color and mana value yet.</p>
+    </div>
+    <div class="top-filter"><span class="label">Section</span><div class="seg" id="sections">{buttons}</div></div>
+    <div class="board top-board">
+{chr(10).join(rows)}
+    </div>"""
+    scripts = """  <script>
+    (function () {
+      var seg = document.getElementById("sections");
+      seg.addEventListener("click", function (e) {
+        var b = e.target.closest("button");
+        if (!b) return;
+        seg.querySelectorAll("button").forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); });
+        document.querySelectorAll(".top-board .art-card").forEach(function (a) {
+          a.hidden = !!b.dataset.s && a.dataset.s !== b.dataset.s;
+        });
+      });
+    })();
+  </script>
+"""
+    best = ", ".join(c["name"] for _, c, _ in sorted(top, key=lambda x: grade_index(x[1]))[:4])
+    image = ((cards.get(norm(best.split(", ")[0])) or {}).get("image") or {}).get("large", "") if top else ""
+    return page(site, title=f"{TOP['title']}: Peasant Cube | Jank Diver Gaming",
+                description=f"The {len(top)} Peasant Cube cards Jank Diver Gaming most recently graded S or A for cube equity, including {best}.",
+                path=TOP["path"], image=image, sub="Tier Lists", body=body, scripts=scripts)
 
 
 def not_found(site):
@@ -423,9 +502,10 @@ def build(out):
     for l in lists:
         write(f"tierlists/{l['slug']}/index.html", tierlist_page(site, cards, slugs, l))
     write("tierlists/index.html", lists_index(site, cards, lists))
+    write(TOP["path"].strip("/") + "/index.html", top_page(site, cards, slugs, index))
     write("404.html", not_found(site))
 
-    urls = ["/", "/cards/", "/tierlists/"] + [f"/tierlists/{l['slug']}/" for l in lists] + [f"/cards/{s}/" for s in sorted(owner)]
+    urls = ["/", "/cards/", "/tierlists/", TOP["path"]] + [f"/tierlists/{l['slug']}/" for l in lists] + [f"/cards/{s}/" for s in sorted(owner)]
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
           + "".join(f"  <url><loc>{E(base + u)}</loc></url>\n" for u in urls) + "</urlset>\n")
     write("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {base}/sitemap.xml\n")
