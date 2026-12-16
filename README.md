@@ -158,6 +158,8 @@ The build makes these pages from the data, so they never need editing by hand:
 - `/cards/`: all cards A to Z. `/tierlists/` and `/tierlists/<list>/`: one page per tier list.
 - `/top-cards/`: every card whose most recent grade is S or A, from any tier list or set review. The page name is set in `TOP` in `tools/build_site.py`. A card graded in a one-color list stays in that color section; guild lists give Multicolor; set reviews use the color identity.
 - `/cubes/` and `/cubes/<slug>/`: each cube in `data/cubes.json`, shown as a tier list of the most recent grade for each card. Cards we have not graded go in a "Not graded" row. The deploy runs `tools/fetch_cubes.py` first, so the pages follow the lists on Cube Cobra. To add a cube, add a line to `data/cubes.json` with a slug and the Cube Cobra id, then run `python3 tools/fetch_cubes.py`.
+
+**Advanced card search.** The Card Search page takes Scryfall-style searches, such as `g>=a t:creature mv<=2`. Every search uses the most recent grade of each card. The parser is in `query.js`, and the "Advanced search" help on the page lists every key. It needs the rules text, colors, power, toughness and keywords in `data/cards.json`. `tools/fetch_cards.py` adds these to new cards (`--details` gets them again for all cards).
 - `sitemap.xml` and `robots.txt` for search engines, and `404.html` for unknown addresses.
 
 If the build fails (for example two cards would get the same page address), GitHub shows the reason in the **Actions** tab, and the site stays as it was.

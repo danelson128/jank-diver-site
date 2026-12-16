@@ -128,6 +128,10 @@
     }));
     state.lists = lists.sort((a, b) => new Date(b.date) - new Date(a.date));
 
+    // Our cubes, for "cube:" searches. Each card gets the keys of the cubes it is in.
+    const cubeMeta = await getJSON("data/cubes.json").catch(() => []);
+    state.cubes = (await Promise.all(cubeMeta.map((m) => getJSON(`data/cubes/${m.slug}.json`).then((d) => ({ ...d, slug: m.slug })).catch(() => null)))).filter(Boolean);
+
     for (const list of state.lists) {
       for (const c of list.cards) {
         const k = norm(c.name);
@@ -446,6 +450,102 @@
     if (el) el.scrollIntoView({ block: "center" });
   }
 
+
+  /* ---------- Advanced search ---------- */
+
+  const ADV_PAGE = 240;
+  let advRecs = null;
+  function advancedRecords() {
+    if (advRecs) return advRecs;
+    const cubeOf = new Map();
+    for (const cube of state.cubes || []) {
+      const keys = [JDGQuery.squash(cube.slug), JDGQuery.squash(cube.cubecobra), JDGQuery.squash(cube.name)];
+      for (const c of cube.cards) {
+        for (const k of new Set([norm(c.name), norm(c.name.split(" // ")[0])])) {
+          if (!cubeOf.has(k)) cubeOf.set(k, []);
+          cubeOf.get(k).push(...keys);
+        }
+      }
+    }
+    advRecs = [...state.index].map(([k, e]) => {
+      const { list, card } = e.entries[0];
+      return {
+        name: e.name, info: state.cards[k] || null, gi: gradeIndex(card), card, list,
+        lists: e.entries.map((x) => x.list.title),
+        cubes: cubeOf.get(k) || cubeOf.get(norm(e.name.split(" // ")[0])) || [],
+      };
+    });
+    return advRecs;
+  }
+
+  const ORDERS = {
+    grade: (a, b) => a.gi - b.gi || rawMod(b.card) - rawMod(a.card),
+    name: () => 0,
+    mv: (a, b) => (a.info?.cmc ?? 99) - (b.info?.cmc ?? 99),
+    date: (a, b) => new Date(b.list.date) - new Date(a.list.date),
+    color: (a, b) => colorRank(a) - colorRank(b),
+  };
+  const colorRank = (r) => {
+    const c = r.info?.colors || [];
+    return c.length === 0 ? 6 : c.length > 1 ? 5 : "WUBRG".indexOf(c[0]);
+  };
+
+  function advancedResults(q) {
+    const p = JDGQuery.parse(q);
+    const order = ORDERS[p.order] ? p.order : "grade";
+    if (p.order && !ORDERS[p.order]) p.warnings.push(`We cannot sort by “${p.order}”. Use order:grade, name, mv, date or color.`);
+    const byName = (a, b) => a.name.localeCompare(b.name);
+    let out = advancedRecords().filter(p.test).sort((a, b) => ORDERS[order](a, b) || byName(a, b));
+    if (p.dir === "desc" || p.dir === "asc") {
+      const natural = order === "date" ? "desc" : "asc";
+      if (p.dir !== natural) out = out.reverse();
+    }
+    return { results: out, warnings: p.warnings, order };
+  }
+
+  function advancedHTML(q, limit = ADV_PAGE) {
+    const { results, warnings, order } = advancedResults(q);
+    const sortedBy = { grade: "best grade first", name: "sorted by name", mv: "sorted by mana value", date: "most recently graded first", color: "sorted by color" }[order];
+    const warn = warnings.length ? `<div class="adv-warn">${warnings.map((w) => `<p>${esc(w)}</p>`).join("")}</div>` : "";
+    if (!results.length) return `${warn}<p class="empty">No graded cards match.</p>`;
+    const shown = results.slice(0, limit);
+    return `${warn}<p class="label">${results.length} card${results.length === 1 ? "" : "s"} found · ${sortedBy}</p>
+      <div class="art-chips adv-results">${shown.map((r) => `<div class="art-card" data-card="${esc(r.name)}">
+        <button class="img" title="${esc(r.name)} — ${esc(gradeLabel(r.card))} in ${esc(r.list.title)}" aria-label="${esc(r.name)}, ${esc(gradeLabel(r.card))}">${imgHTML(r.name)}</button>
+        <span class="g" style="background:${cardGradeColor(r.card)}">${esc(gradeLabel(r.card))}</span>
+        <span class="src">${esc(r.list.title)}</span></div>`).join("")}</div>
+      ${results.length > shown.length ? `<p class="more-wrap"><button type="button" class="btn-outline" id="adv-more">Show all ${results.length} cards</button></p>` : ""}`;
+  }
+
+  const SYNTAX = [
+    ["g:a  g>=b+  g<c", "Most recent grade. A letter alone is the whole tier."],
+    ["t:creature  t:\"equipment\"", "Type line"],
+    ["o:\"draw a card\"  o:/~ deals \\d damage/", "Rules text. ~ is the card's name. Use /…/ for a pattern."],
+    ["c:r  c=wu  c:m  c:c  c:azorius", "Colors. c: means at least these colors."],
+    ["id:wu  id:esper", "Color identity. id: means it fits inside these colors."],
+    ["mv<=2  mv:even", "Mana value"],
+    ["pow>=3  tou<=1  pow>tou", "Power and toughness"],
+    ["m:rr  m:{2}{W}", "Mana cost symbols"],
+    ["kw:flying", "Keyword"],
+    ["r:common  r>=u", "Rarity of the printing on the site"],
+    ["s:mh3", "Set code of the printing on the site"],
+    ["is:mdfc  is:dfc  is:adventure  is:vanilla", "Card layout and more"],
+    ["list:guild  list:\"blue 2\"", "A tier list that graded the card"],
+    ["cube:jdgp  cube:allstars", "Cards in one of our cubes"],
+    ["order:mv  order:name  order:date  dir:desc", "Sort order. The default is grade."],
+    ["-t:creature  (c:r or c:g)  !\"Fire Covenant\"", "- means not. Use or and ( ) to group. ! is an exact name."],
+  ];
+  const EXAMPLES = ["g>=a t:creature mv<=2", "c:u g:s", "o:\"draw a card\" -t:creature g>=a", "cube:jdgp g<=c", "id:rakdos g>=b order:mv"];
+
+  function syntaxHelpHTML() {
+    return `<details class="syntax-help">
+      <summary>Advanced search</summary>
+      <p>Search like on Scryfall. Put terms side by side to need all of them. Every search uses the most recent grade we gave each card. Try:
+        ${EXAMPLES.map((x) => `<a class="mono" href="#/search?q=${encodeURIComponent(x)}">${esc(x)}</a>`).join(" ")}</p>
+      <table class="table syntax">${SYNTAX.map(([a, b]) => `<tr><td class="mono">${esc(a)}</td><td>${esc(b)}</td></tr>`).join("")}</table>
+    </details>`;
+  }
+
   /* ---------- Search page ---------- */
 
   function appearancesHTML(entries) {
@@ -462,6 +562,7 @@
 
   function searchResultsHTML(q) {
     if (!q.trim()) return `<p class="empty">Type a card name to see its grade, its tier list and the video where we reviewed it.</p>`;
+    if (JDGQuery.isAdvanced(q)) return advancedHTML(q);
     const results = search(q);
     if (!results.length) return `<p class="empty">We have not tier listed “${esc(q)}” yet.</p>`;
     return `<p class="label">${results.length} card${results.length === 1 ? "" : "s"} found</p>
@@ -478,8 +579,13 @@
     const q = params.get("q") || "";
     app.innerHTML = `
       <div class="page-head"><div><h1>Card search</h1><p>Search ${state.index.size} cards from ${state.lists.length} tier lists.</p></div></div>
-      <div class="search-big"><input type="search" id="search-input" value="${esc(q)}" placeholder="Card name — e.g. Thraben Inspector" aria-label="Search cards" autocomplete="off"></div>
+      <div class="search-big"><input type="search" id="search-input" value="${esc(q)}" placeholder="Card name, or a search such as g>=a t:creature" aria-label="Search cards" autocomplete="off" spellcheck="false"></div>
+      ${syntaxHelpHTML()}
       <div id="search-results">${searchResultsHTML(q)}</div>`;
+    const results = document.getElementById("search-results");
+    results.addEventListener("click", (e) => {
+      if (e.target.id === "adv-more") results.innerHTML = advancedHTML(input.value, Infinity);
+    });
     const input = document.getElementById("search-input");
     input.focus();
     input.setSelectionRange(input.value.length, input.value.length);

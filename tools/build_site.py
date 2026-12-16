@@ -36,7 +36,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
-STATIC = ["index.html", "app.js", "buy.js", "styles.css", "CNAME"]
+STATIC = ["index.html", "query.js", "app.js", "buy.js", "styles.css", "CNAME"]
 
 TIERS = ["S", "A", "B", "C", "D", "F"]
 SIGN = {1: "+", 0: "", -1: "−"}

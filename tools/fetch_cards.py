@@ -9,6 +9,10 @@ Run it after you add or change a tier list:
     python3 tools/fetch_cards.py            # look up new cards only
     python3 tools/fetch_cards.py --refresh  # look up all cards again
 
+The search on the site also needs each card's rules text, colors, power and
+toughness. The script adds them to cards that do not have them yet, 75 cards per
+request (python3 tools/fetch_cards.py --details looks them up again for all cards).
+
 To force a specific printing, add it to data/card-overrides.json:
 
     { "Mother of Runes": { "set": "ulg", "collector_number": "14" } }
@@ -81,6 +85,42 @@ def images(card):
     return front, back
 
 
+def details(card):
+    """The fields the advanced search uses (oracle text, colors, stats, keywords)."""
+    faces = card.get("card_faces") or [card]
+    colors = card.get("colors")
+    if colors is None:
+        colors = sorted({c for f in faces for c in f.get("colors", [])}, key="WUBRG".index)
+    return {
+        "oracle_text": "\n//\n".join(f.get("oracle_text", "") for f in faces).strip(),
+        "colors": colors,
+        "power": faces[0].get("power", card.get("power")),
+        "toughness": faces[0].get("toughness", card.get("toughness")),
+        "loyalty": faces[0].get("loyalty", card.get("loyalty")),
+        "keywords": card.get("keywords", []),
+        "layout": card.get("layout", ""),
+    }
+
+
+def add_details(cards, everything=False):
+    todo = [k for k, v in cards.items() if everything or "oracle_text" not in v]
+    print(f"{len(todo)} cards need rules text and stats.")
+    for i in range(0, len(todo), 75):
+        part = todo[i:i + 75]
+        body = json.dumps({"identifiers": [{"set": cards[k]["set"], "collector_number": cards[k]["collector_number"]} for k in part]}).encode()
+        time.sleep(DELAY)
+        req = urllib.request.Request(f"{API}/cards/collection", data=body, headers={**HEADERS, "Content-Type": "application/json"})
+        with urllib.request.urlopen(req, timeout=60) as r:
+            found = json.load(r)["data"]
+        by_print = {(c["set"], c["collector_number"]): c for c in found}
+        for k in part:
+            c = by_print.get((cards[k]["set"], cards[k]["collector_number"]))
+            if c:
+                cards[k].update(details(c))
+            else:
+                print("  no details for", cards[k]["name"])
+
+
 def summarize(card, wanted):
     front, back = images(card)
     faces = card.get("card_faces") or [card]
@@ -99,6 +139,7 @@ def summarize(card, wanted):
         "image": front,
         "back_image": back,
         "scryfall_uri": card.get("scryfall_uri"),
+        **details(card),
     }
 
 
@@ -136,6 +177,7 @@ def main():
 
     # Drop cards that are no longer in any tier list.
     cards = {k: v for k, v in sorted(cards.items()) if k in unique}
+    add_details(cards, "--details" in sys.argv)
     OUT.write_text(json.dumps(cards, indent=1, ensure_ascii=False) + "\n")
     print(f"Wrote {len(cards)} cards to {OUT.relative_to(ROOT)}.")
     if missing:
