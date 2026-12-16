@@ -489,3 +489,4 @@ a.art-card:hover { text-decoration: none; }
   .syntax-help .syntax tr { display: block; padding: 6px 0; border-bottom: 1px solid var(--line); }
   .syntax-help .syntax td { display: block; width: auto !important; padding: 1px 12px; }
 }
+.adv-link { display: inline-block; margin-top: 8px; font-family: var(--font-mono); font-size: .78rem; color: var(--accent); }

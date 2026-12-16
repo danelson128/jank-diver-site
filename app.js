@@ -244,11 +244,12 @@
 
         <div class="dash-col">
           <section class="panel">
-            <div class="panel-head"><h2>Card search</h2><span class="label" style="margin:0">${state.index.size} cards</span></div>
+            <div class="panel-head"><h2>Quick Card Search</h2><span class="label" style="margin:0">${state.index.size} cards</span></div>
             <div class="panel-body">
               <form id="home-search" role="search">
                 <input type="search" name="q" id="home-q" placeholder="Find a card…" aria-label="Search cards" autocomplete="off">
               </form>
+              <a class="adv-link" href="#/search?adv=1">Advanced search ›</a>
               <div class="quick-results" id="quick"></div>
             </div>
           </section>
@@ -265,6 +266,10 @@
     const q = document.getElementById("home-q");
     const quick = document.getElementById("quick");
     q.addEventListener("input", debounce(() => {
+      if (JDGQuery.isAdvanced(q.value)) {
+        quick.innerHTML = `<a href="#/search?q=${encodeURIComponent(q.value)}"><span class="more">Press Enter to run this advanced search</span></a>`;
+        return;
+      }
       const r = search(q.value);
       quick.innerHTML = !q.value.trim() ? "" : !r.length ? `<p>Not tier listed yet.</p>`
         : r.slice(0, 8).map((x) => {
@@ -537,8 +542,8 @@
   ];
   const EXAMPLES = ["g>=a t:creature mv<=2", "c:u g:s", "o:\"draw a card\" -t:creature g>=a", "cube:jdgp g<=c", "id:rakdos g>=b order:mv"];
 
-  function syntaxHelpHTML() {
-    return `<details class="syntax-help">
+  function syntaxHelpHTML(open = false) {
+    return `<details class="syntax-help"${open ? " open" : ""}>
       <summary>Advanced search</summary>
       <p>Search like on Scryfall. Put terms side by side to need all of them. Every search uses the most recent grade we gave each card. Try:
         ${EXAMPLES.map((x) => `<a class="mono" href="#/search?q=${encodeURIComponent(x)}">${esc(x)}</a>`).join(" ")}</p>
@@ -580,7 +585,7 @@
     app.innerHTML = `
       <div class="page-head"><div><h1>Card search</h1><p>Search ${state.index.size} cards from ${state.lists.length} tier lists.</p></div></div>
       <div class="search-big"><input type="search" id="search-input" value="${esc(q)}" placeholder="Card name, or a search such as g>=a t:creature" aria-label="Search cards" autocomplete="off" spellcheck="false"></div>
-      ${syntaxHelpHTML()}
+      ${syntaxHelpHTML(params.get("adv") === "1")}
       <div id="search-results">${searchResultsHTML(q)}</div>`;
     const results = document.getElementById("search-results");
     results.addEventListener("click", (e) => {
