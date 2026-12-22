@@ -1,0 +1,598 @@
+{
+  "title": "Blue Interaction",
+  "subtitle": "Jank Tank Tier Lists",
+  "exported": "2026-12-13T17:46:49.846Z",
+  "count": 59,
+  "cards": [
+    {
+      "name": "Memory Lapse",
+      "cubes": 28,
+      "collector_number": "32a",
+      "rarity": "common",
+      "order": 0,
+      "tier": "A",
+      "mod": 1,
+      "grade": "A+"
+    },
+    {
+      "name": "Condescend",
+      "cubes": 18,
+      "collector_number": "27",
+      "rarity": "common",
+      "order": 1,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D"
+    },
+    {
+      "name": "Force of Will",
+      "cubes": 18,
+      "collector_number": "28",
+      "rarity": "uncommon",
+      "order": 2,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−"
+    },
+    {
+      "name": "Mana Drain",
+      "cubes": 9,
+      "collector_number": "65",
+      "rarity": "uncommon",
+      "order": 3,
+      "tier": "S",
+      "mod": 0,
+      "grade": "S"
+    },
+    {
+      "name": "Aether Gale",
+      "cubes": 7,
+      "collector_number": "11",
+      "rarity": "rare",
+      "order": 4,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−"
+    },
+    {
+      "name": "Snap",
+      "cubes": 11,
+      "collector_number": "43",
+      "rarity": "common",
+      "order": 5,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−"
+    },
+    {
+      "name": "Psionic Blast",
+      "cubes": 9,
+      "collector_number": "74",
+      "rarity": "uncommon",
+      "order": 6,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C"
+    },
+    {
+      "name": "Counterspell",
+      "cubes": 63,
+      "collector_number": "54",
+      "rarity": "uncommon",
+      "order": 7,
+      "tier": "B",
+      "mod": 0,
+      "grade": "B"
+    },
+    {
+      "name": "Stern Scolding",
+      "cubes": 41,
+      "collector_number": "71",
+      "rarity": "uncommon",
+      "order": 8,
+      "tier": "S",
+      "mod": 0,
+      "grade": "S"
+    },
+    {
+      "name": "Spell Pierce",
+      "cubes": 15,
+      "collector_number": "67",
+      "rarity": "common",
+      "order": 9,
+      "tier": "B",
+      "mod": -1,
+      "grade": "B−"
+    },
+    {
+      "name": "Spell Snare",
+      "cubes": 15,
+      "collector_number": "33",
+      "rarity": "uncommon",
+      "order": 10,
+      "tier": "B",
+      "mod": 1,
+      "grade": "B+"
+    },
+    {
+      "name": "Force Spike",
+      "cubes": 10,
+      "collector_number": "58",
+      "rarity": "common",
+      "order": 11,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C"
+    },
+    {
+      "name": "An Offer You Can't Refuse",
+      "cubes": 2,
+      "collector_number": "51",
+      "rarity": "uncommon",
+      "order": 12,
+      "tier": "D",
+      "mod": -2,
+      "grade": "D⊘"
+    },
+    {
+      "name": "Consign to Memory",
+      "cubes": 2,
+      "collector_number": "54",
+      "rarity": "uncommon",
+      "order": 13,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−"
+    },
+    {
+      "name": "Mana Leak",
+      "cubes": 53,
+      "collector_number": "36",
+      "rarity": "common",
+      "order": 14,
+      "tier": "A",
+      "mod": 0,
+      "grade": "A"
+    },
+    {
+      "name": "Miscalculation",
+      "cubes": 39,
+      "collector_number": "36",
+      "rarity": "common",
+      "order": 15,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C"
+    },
+    {
+      "name": "Lose Focus",
+      "cubes": 29,
+      "collector_number": "49",
+      "rarity": "common",
+      "order": 16,
+      "tier": "A",
+      "mod": 0,
+      "grade": "A"
+    },
+    {
+      "name": "Daze",
+      "cubes": 15,
+      "collector_number": "30",
+      "rarity": "common",
+      "order": 17,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D"
+    },
+    {
+      "name": "Phantom Interference",
+      "cubes": 14,
+      "collector_number": "61",
+      "rarity": "common",
+      "order": 18,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+"
+    },
+    {
+      "name": "Remand",
+      "cubes": 50,
+      "collector_number": "63",
+      "rarity": "uncommon",
+      "order": 19,
+      "tier": "B",
+      "mod": 1,
+      "grade": "B+"
+    },
+    {
+      "name": "Essence Scatter",
+      "cubes": 11,
+      "collector_number": "51",
+      "rarity": "common",
+      "order": 20,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+"
+    },
+    {
+      "name": "Censor",
+      "cubes": 6,
+      "collector_number": "46",
+      "rarity": "uncommon",
+      "order": 21,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D"
+    },
+    {
+      "name": "Negate",
+      "cubes": 10,
+      "collector_number": "43",
+      "rarity": "common",
+      "order": 22,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+"
+    },
+    {
+      "name": "Make Disappear",
+      "cubes": 2,
+      "collector_number": "49",
+      "rarity": "common",
+      "order": 23,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D"
+    },
+    {
+      "name": "Get Out",
+      "cubes": 1,
+      "collector_number": "60",
+      "rarity": "uncommon",
+      "order": 24,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+"
+    },
+    {
+      "name": "We Say Thee Nay!",
+      "cubes": 6,
+      "collector_number": "82",
+      "rarity": "common",
+      "order": 25,
+      "tier": "B",
+      "mod": 1,
+      "grade": "B+"
+    },
+    {
+      "name": "Lofty Denial",
+      "cubes": 3,
+      "collector_number": "56",
+      "rarity": "common",
+      "order": 26,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−"
+    },
+    {
+      "name": "Exclude",
+      "cubes": 24,
+      "collector_number": "56",
+      "rarity": "common",
+      "order": 27,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C"
+    },
+    {
+      "name": "Confounding Riddle",
+      "cubes": 23,
+      "collector_number": "50",
+      "rarity": "uncommon",
+      "order": 28,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D"
+    },
+    {
+      "name": "Confusticate and Bebother",
+      "cubes": 1,
+      "collector_number": "35",
+      "rarity": "common",
+      "order": 29,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+"
+    },
+    {
+      "name": "Refute",
+      "cubes": 8,
+      "collector_number": "48",
+      "rarity": "common",
+      "order": 30,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D"
+    },
+    {
+      "name": "Saruman's Trickery",
+      "cubes": 6,
+      "collector_number": "68",
+      "rarity": "uncommon",
+      "order": 31,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C"
+    },
+    {
+      "name": "Swallowed by Leviathan",
+      "cubes": 5,
+      "collector_number": "79",
+      "rarity": "uncommon",
+      "order": 32,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C"
+    },
+    {
+      "name": "Amazing Acrobatics",
+      "cubes": 3,
+      "collector_number": "25",
+      "rarity": "common",
+      "order": 33,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+"
+    },
+    {
+      "name": "Syncopate",
+      "cubes": 6,
+      "collector_number": "103",
+      "rarity": "common",
+      "order": 34,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−"
+    },
+    {
+      "name": "This Town Ain't Big Enough",
+      "cubes": 37,
+      "collector_number": "74",
+      "rarity": "uncommon",
+      "order": 35,
+      "tier": "A",
+      "mod": 1,
+      "grade": "A+"
+    },
+    {
+      "name": "Run Away Together",
+      "cubes": 2,
+      "collector_number": "62",
+      "rarity": "common",
+      "order": 36,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D"
+    },
+    {
+      "name": "Aetherize",
+      "cubes": 16,
+      "collector_number": "29",
+      "rarity": "uncommon",
+      "order": 37,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−"
+    },
+    {
+      "name": "Into the Roil",
+      "cubes": 21,
+      "collector_number": "48",
+      "rarity": "common",
+      "order": 38,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+"
+    },
+    {
+      "name": "Repeal",
+      "cubes": 13,
+      "collector_number": "32",
+      "rarity": "common",
+      "order": 39,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−"
+    },
+    {
+      "name": "Boomerang Basics",
+      "cubes": 27,
+      "collector_number": "46",
+      "rarity": "uncommon",
+      "order": 40,
+      "tier": "S",
+      "mod": 0,
+      "grade": "S"
+    },
+    {
+      "name": "Repulse",
+      "cubes": 11,
+      "collector_number": "70",
+      "rarity": "common",
+      "order": 41,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−"
+    },
+    {
+      "name": "Fading Hope",
+      "cubes": 11,
+      "collector_number": "51",
+      "rarity": "uncommon",
+      "order": 42,
+      "tier": "A",
+      "mod": 1,
+      "grade": "A+"
+    },
+    {
+      "name": "Deem Inferior",
+      "cubes": 12,
+      "collector_number": "57",
+      "rarity": "common",
+      "order": 43,
+      "tier": "B",
+      "mod": -1,
+      "grade": "B−"
+    },
+    {
+      "name": "Into the Flood Maw",
+      "cubes": 2,
+      "collector_number": "52",
+      "rarity": "uncommon",
+      "order": 44,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−"
+    },
+    {
+      "name": "Desculpting Blast",
+      "cubes": 7,
+      "collector_number": "54",
+      "rarity": "uncommon",
+      "order": 45,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C"
+    },
+    {
+      "name": "Silent Departure",
+      "cubes": 4,
+      "collector_number": "75",
+      "rarity": "common",
+      "order": 46,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D"
+    },
+    {
+      "name": "Unsubstantiate",
+      "cubes": 2,
+      "collector_number": "79",
+      "rarity": "uncommon",
+      "order": 47,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D"
+    },
+    {
+      "name": "Ephara's Dispersal",
+      "cubes": 6,
+      "collector_number": "55",
+      "rarity": "common",
+      "order": 48,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+"
+    },
+    {
+      "name": "Divide by Zero",
+      "cubes": 3,
+      "collector_number": "41",
+      "rarity": "uncommon",
+      "order": 49,
+      "tier": "S",
+      "mod": 0,
+      "grade": "S"
+    },
+    {
+      "name": "Ice Magic",
+      "cubes": 1,
+      "collector_number": "56",
+      "rarity": "common",
+      "order": 50,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+"
+    },
+    {
+      "name": "Anchor to the Aether",
+      "cubes": 0,
+      "collector_number": "44",
+      "rarity": "uncommon",
+      "order": 51,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−"
+    },
+    {
+      "name": "Bury in Books",
+      "cubes": 1,
+      "collector_number": "39",
+      "rarity": "common",
+      "order": 52,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D"
+    },
+    {
+      "name": "Geistwave",
+      "cubes": 4,
+      "collector_number": "56",
+      "rarity": "common",
+      "order": 53,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+"
+    },
+    {
+      "name": "Expel from Orazca",
+      "cubes": 4,
+      "collector_number": "37",
+      "rarity": "uncommon",
+      "order": 54,
+      "tier": "B",
+      "mod": 0,
+      "grade": "B"
+    },
+    {
+      "name": "Ureni's Rebuff",
+      "cubes": 0,
+      "collector_number": "63",
+      "rarity": "uncommon",
+      "order": 55,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+"
+    },
+    {
+      "name": "Just the Wind",
+      "cubes": 2,
+      "collector_number": "71",
+      "rarity": "common",
+      "order": 56,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D"
+    },
+    {
+      "name": "Roadside Blowout",
+      "cubes": 0,
+      "collector_number": "58",
+      "rarity": "uncommon",
+      "order": 57,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D"
+    },
+    {
+      "name": "Gust of Wind",
+      "cubes": 1,
+      "collector_number": "54",
+      "rarity": "common",
+      "order": 58,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−"
+    }
+  ]
+}

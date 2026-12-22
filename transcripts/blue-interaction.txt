@@ -1,0 +1,1024 @@
+https://youtu.be/qkwyfV1ehN8
+Chapter 1: Introduction and initial cards
+0:000 secondsUh, editor Tell, can you overlay uh OldTel talking about why how why isn't this card an instant in the TLA review?
+0:077 secondsCan [laughter] you throw that on screen? I don't remember that.
+0:1010 secondsThose were those were words that I said, but we're [laughter] don't exist.
+0:1414 secondsBoomerang Basics was one of the rare uh Tim dubs where I was like, I think this card is like actively amazing.
+0:2020 seconds[music]
+0:2222 secondsHello friends and welcome back to the Diver Gaming YouTube channel. My name is Timothy Zachanino. I'm here with Dan and Teld and we are talking blue
+0:3030 secondsinteraction today. Blue instance and sorceries. Uh Dan, real quick, can you explain the way we're divvying up the two remaining
+0:3838 secondsthere's something like 120 or 130 total cards and instance and sorceries. We've kind of got the blue interaction up front with counter spells and bounce and
+0:4646 secondstuck and then we'll get to like draw can trips and kind of odds and ends after that.
+0:5151 secondsYeah. So, I know a lot of people were anticipating the counter spell episode.
+0:5454 secondsThis is going to be that and there's going to be some other stuff thrown in there as well. And then we'll circle back around for one more blue episode.
+1:001 minuteThis will not strictly be instance versus sorceries in two different episodes. They'll be kind of combined together. But as usual, we're going to start with some stuff that doesn't exist
+1:081 minute, 8 secondson arena or at least exists at higher rarities on arena and then we'll circle back for some housekeeping and the on arena stuff. And we're starting off
+1:161 minute, 16 secondshere. In fact, I think a couple of these off arena cards are actually on arena like memory. We definitely have this on the client, but it's not a below below rare. Yeah,
+1:241 minute, 24 secondsmemory lapse only exists at rare on the client, but uh it is an uncommon in paper. That's one in a blue for um an instant that counters a spell and puts
+1:321 minute, 32 secondsit on top of its owner's library and is traditionally one of the more powerful two mana counter spells in Magic.
+1:401 minute, 40 secondsThey could make the argument that this is the most powerful uh counter spell available that's that's not like a free cast spell. I think this is probably the best one. There there's one I think
+1:491 minute, 49 secondswe're going to talk about that I think people have a little bit higher, but um yeah, memor memory lapse is super super powerful. It's it's a huge tempo play
+1:571 minute, 57 secondswhen you put something on top of your opponent's library that like ends up [clears throat] essentially blanking their draw. It's definitely one of the like most brutal counter spells to fall
+2:052 minutes, 5 secondsbehind uh just because you'll very often get a card countered that you don't want to redraw and then you have to redraw.
+2:132 minutes, 13 secondsThis is not one of those optional spells where you can put it on the bottom. So yeah, it also like this doesn't come up a ton and you can debate. It doesn't come up all the time, but some
+2:212 minutes, 21 secondspercentage of the time like you're going to lose the game on turn two because you play a creature, your opponent memory lapses, and then now you miss your land drop because you were going to have to
+2:292 minutes, 29 secondsdig for your land on your next turn. And like granted, that's that means you didn't have your your third land, right?
+2:332 minutes, 33 secondsIt means you kept a sketchy hand to begin with, but the fact that this card does that on turn two is is pretty egregious. And it'll happen sometimes later into the game, right? more
+2:402 minutes, 40 secondscommonly, you know, you memory laps a three drop and then your opponent or and your opponent misses their fourth land drop or something like that. Um, so even beyond power level, which I think this
+2:492 minutes, 49 secondscard is extremely powerful. Uh, I think this card is really unfun to play against on numerous levels even when it's not doing that specific line.
+2:562 minutes, 56 secondsYeah, I don't think it's super fun. Do think it's pretty powerful. Don't know that I would I'm not sure that I would say honestly that it's an S tier card still just because, you know, yeah, I
+3:043 minutes, 4 secondswould say a I think that the template of blue counter spell to me is just hard to get up to the S tier range. We we'll kind of see that today. But um there might be a couple that get there. I
+3:113 minutes, 11 secondswould start at like a plus. Um personally, yeah, cuz I mean the for for every situation Tel described, there's also
+3:183 minutes, 18 secondsthe situation where this is just buying you a turn and your opponent redraws the card that's behind you or whatever or you're behind, you know. Yeah, exactly. This memory lapse is like the
+3:273 minutes, 27 secondsultimate tempo counter spell where it's like I'm ahead and I'm going to stay ahead. Mhm.
+3:313 minutes, 31 secondsYeah, it it is quite bad if your opponent is is content with just jamming their big expensive card and then getting a counter or their power play and then just doing it against the problem.
+3:403 minutes, 40 secondsThe cool thing about it is it's how good it is against bad cards. It's like your opponent plays like their weak one drop or their weak two drop and they're like, "No, do it again." And you don't try to think. It's like, yeah, it's very annoying.
+3:483 minutes, 48 secondsThis is the card that's much stronger against the bottom 50% of your opponent's deck than the top.
+3:533 minutes, 53 secondsRight. That's a Yeah, unless you're killing them. But I'll be honest, one thing. Okay, we should talk maybe very briefly about counter spells in general.
+3:583 minutes, 58 secondsUh, blue's blue's not good at attacking right now in my personal opinion. Like I I've been really trying to push blue attacking decks lately. And it's it's a it's rough. It's rough out there. So,
+4:074 minutes, 7 secondsum, that's one of the reasons why in general I'll be a little bit down on counter spells across the board, I think, is I want to be pairing these with getting them dead and blue just can't really do that very effectively.
+4:154 minutes, 15 secondsYeah. And traditional control is like kind of a concept that's out the window these days. So, agreed.
+4:214 minutes, 21 secondsUh, condescend is blue X or X blue. Is that that backwards, right? Wait, is that a fifth dawn thing? That's not how
+4:304 minutes, 30 secondscards. Okay. Uh X and a blue for in that just looks so weird on the screen. Uh counter target spell unless it's
+4:374 minutes, 37 secondscontroller pays X scry 2 or if you're one of the real ones. This is a blue target a spell on the stack scry 2.
+4:434 minutes, 43 seconds[laughter]
+4:454 minutes, 45 secondsUm this is another pretty strong card.
+4:484 minutes, 48 secondsThis is not nearly in Memory Laps's u memory lapses range, but Senapate's been playable in various formats before.
+4:544 minutes, 54 secondsprobably wouldn't play it in Q, but yeah, it's cry two onto it. It's it's not bad. Like this card is um I used to play this card a lot in Popper and the amount of card selection this card
+5:025 minutes, 2 secondsprovides is is pretty nice. Uh it's approaching like counter or spell draw a card.
+5:085 minutes, 8 secondsYeah, I'll be honest. I tried syncopate for quite some time now. This is when in the era of my cube when blue is probably at its worst. Uh but man, was awful. It
+5:155 minutes, 15 secondswas just atrociously bad. Um it's been pretty bad in multiple recent retail limited sets. I'm inclined to give this like a D. I think like ES, you're right.
+5:235 minutes, 23 secondsI think Cry 2 is a is a benefit on top of exile the spell or whatever that that's on syncopate, but I think the problem is just that you can't reliably counter things with this. That's that's the big big issue.
+5:335 minutes, 33 secondsSure. I think you want to be able to attack.
+5:355 minutes, 35 secondsUm I'm sorry, Kim, [laughter] I'll cut you off.
+5:375 minutes, 37 secondsNo, you're you're fine. I I think we've got enough at this point, enough [clears throat] like two mana counter spells that scale into the late game to counter big spells or even smaller
+5:465 minutes, 46 secondsspells like efficiently enough even with a little bit of extra work that we don't need to be playing the like overcharged counter spells like this in
+5:545 minutes, 54 secondsuh condescend and syncopate specifically are like the design of the card is overpay to counter your opponent's spell. Um, but they scale and they
+6:036 minutes, 3 secondscounter pretty much anything in the late game. And I don't know that either of the upsides. Well, you know, we can grade syncopate really quickly later. I don't know that exile the spell or scry
+6:116 minutes, 11 seconds2 is enough to ever want to overpay or have your counter spell just not work because you are on the draw. Agreed.
+6:176 minutes, 17 secondsYeah. I mean, I consider Scry 2 a pretty big upside, but I do get all of what you're saying. I I think that you just got to be able to to put your opponent in spots where they have to play into
+6:256 minutes, 25 secondsthis. Uh, which again to Dan's point is like you need to be able to attack, which is tough. Yeah. Or produce a ridiculous amount of mana.
+6:306 minutes, 30 secondsThe most common card, the way this card was played in Popper was with Tron and you just, you know, you generate infinite mana, but we don't need we don't need
+6:386 minutes, 38 secondsnecessarily. We have hard counters available to us for for three mana and I Yeah, I just don't really see the value these days.
+6:456 minutes, 45 secondsUm, yeah, for force of will 18. What are you doing, people? What I I know what you're doing. That's a rhetorical question. I know what you're doing. Um,
+6:526 minutes, 52 secondsforce of will three blue counter target spell. You never do that, [laughter] you know.
+6:596 minutes, 59 secondsExile a exile a blue card from your hand and pay a life to cast this for free.
+7:047 minutes, 4 secondsOne of the, you know, most popular, most important counter spells in But but a very weird card for peasant, though, right? Like people mis evaluate this card a lot.
+7:137 minutes, 13 secondsWell, it's a card that scales with the power level of the environment that you're in. Like like you you need to be like it's trading two of your own cards for one of your opponent's cards is
+7:217 minutes, 21 secondsgenerally speaking quite bad. So you need the one card that you're you're trading this for to be extremely powerful. And does peasant really have that many cards that you're excited to
+7:307 minutes, 30 secondstrade, you know, two of your own cards for? You know, a couple there'll be situations, you know, the but again, the higher power level in general your environment, the more you're playing with the Zeta set cards or downshifts
+7:397 minutes, 39 secondslike maybe maybe Yeah.
+7:417 minutes, 41 secondshistorically speaking, the places this card was really powerful are when you're either uh playing a combo and you need to back up your combo with free magic
+7:487 minutes, 48 secondscounter spells or you're trying to you're playing a fair deck and you need to stop a combo deck in a format that has and you have infinite card advantage.
+7:547 minutes, 54 secondsyou know, you can just easily make up for the lack of the two for one you're due to yourself.
+7:587 minutes, 58 secondsI think force of will is like almost one to one with how much monarch and initiative are you playing because at that point like you need force of will can counter those cards from coming down
+8:078 minutes, 7 secondsand also if you are the one with those effects you can make up for the card advant the card loss uh of force of will. So don't don't get it twisted like this is
+8:148 minutes, 14 secondsnot unplayable but I do think that people probably overvaluate this card based on how good it is in legacy advantage.
+8:208 minutes, 20 secondsI'm kind of call it like a C minus honestly. It's like this is this is very dependent on the rest of the stuff going on your environment. You know, there's very few environments I think that I would look at and be like, "Yep, this
+8:288 minutes, 28 secondsone needs or this one should be playing Forcewell, but they it exists. It's just I think pretty uncommon, especially when you consider the fact in peasant a lot of times we're talking
+8:358 minutes, 35 secondsabout like two mana random cards. Like, you know, we're talking about cards that are not there's not a lot of like your whole deck is built around this card
+8:438 minutes, 43 secondstype cards. are some for sure, but it's just there's it's very hard to break even on the value that this kind of card.
+8:508 minutes, 50 secondsI want to I want to have this available for for Godma, but like you know there's just not that many cards like Yeah. Well, you got to force a will of gory heathling.
+8:568 minutes, 56 secondsYeah. It just doesn't make a lot of sense.
+8:598 minutes, 59 secondsUm Yeah. So, if you're playing with all the power max stuff, maybe you get away with and and combos and Yeah. Yeah. Yeah.
+9:059 minutes, 5 secondsYeah. Uh mana drain. What What are you doing, people? What are you doing?
+9:089 minutes, 8 secondsThis is the other end of What are you doing? [laughter] Yeah. Mana drain blue blue counter spell at the beginning of your next main phase. You add uh mana to your mana pool
+9:169 minutes, 16 secondsequal to the casting cost of I guess the mana value of the uh spell you countered. Strictly better counter spell
+9:239 minutes, 23 secondsin this day and age. Um I I guess this might be taboo. Like I I'm I don't want to be the one to say this, but I'm going
+9:309 minutes, 30 secondsto say it. I think manager has always been a perpetually overrated card in basically every format um it's available
+9:389 minutes, 38 secondsin because you just sometimes don't have a place to use the mana. Um I go to the other end of the spectrum that like this is a war crime to put
+9:469 minutes, 46 secondsthis card in any environment. Like I'm I'm not I'm not going to I'm not going to advocate that like it's [laughter] fine. Like it can obviously
+9:549 minutes, 54 secondsdo busted things, but like every the story with this card in like vintage cube and then you see it played and it's like it's just counter spell like majority of the time.
+10:0210 minutes, 2 secondsUh that is not my experience with mana drain. My experience with mana drain is your opponent counters something like a two or a three drop and then plays like a five or six drop on the next turn.
+10:0810 minutes, 8 secondsI I like never see that, but I know that's like the the play pattern.
+10:1210 minutes, 12 secondsI'm going to I'm going to fact check you here with some with some cute data some data. The thing that you love um happening the most is when I look up data in the middle. One of the best
+10:1910 minutes, 19 secondsspooks in the arena power key right now by by the stats. So yeah. Okay. My my I wasn't saying the card was bad.
+10:2510 minutes, 25 secondsYeah. Yeah. I mean I to be honest I I don't play power cube like ever. This is a power cube card in my mind. Like it's it's played in nine cubes. Is that because it's like super expensive or
+10:3310 minutes, 33 secondsbecause people know that it's kind of atrocious? I would I would have said this is like an S tier card to me personally. It's like the ability this has to swing games to me is just
+10:4210 minutes, 42 secondsthere. It's just like it's counter spell is already like I'm not going to say a good like a great card, but it's a playable cardable. And when you slap on the fact that that you're going to be
+10:4910 minutes, 49 secondsable to just sometimes win the game off of this, it's egregious, man.
+10:5310 minutes, 53 secondsMaybe. Yeah. I mean, but it is true that like counter spell is often not very good. Like, you know, it's not like I think counter spell is amazing card. So, I don't know. Maybe I'm overrating it calling it an is going to be better in
+11:0211 minutes, 2 secondspower cube where it's like your opponent's trying to um not often. I feel like in power cube people aren't like throwing down seven drops that much. It happens, but it's not very common. I guess you're more likely to have an expensive card in your own hand.
+11:1211 minutes, 12 secondsWell, it used to be it used to be in in powered cube you counter something and you play like frost titan or consecrated sphinx or something and now it's just like I'm going to play another three
+11:2011 minutes, 20 secondsdrop and like that's strong but it's not really it's not broken like or I guess maybe it is broken.
+11:2611 minutes, 26 secondsIt's broken because the floor of this card is still just counter spell, right?
+11:3011 minutes, 30 secondsIf you're on the play in peasant and on you play an island on turn two and you're like go and they play their two drop you're like okay counter that and now play my whirl rogue or
+11:3811 minutes, 38 secondsyeah I'm I'm trying to talk this card down and I shouldn't be like obviously the the the fact that the the absolute floor is still just a really powerful card like
+11:4611 minutes, 46 secondsyeah I'm inclined to still say it's an S. It's got the S.
+11:4911 minutes, 49 secondsThis feels this feels like looking for a reason to to bash to like downplay a card when I am and and I can't I can't do it. But this is one of those like it's an S.
+11:5611 minutes, 56 secondsBut again I I don't really I wouldn't suggest you play this card. I think this is going to be pretty not very fun to play with, but you know, you can.
+12:0412 minutes, 4 secondsUm, FYI, Mana Drain and Force of Will both exist [clears throat] on arena as mythic rares, so we don't play with them even if we could.
+12:1112 minutes, 11 secondsUh, Ether Gale was uh downshifted in some sort of master set. I think commander masters is three blue for a sorcery return six target non-land
+12:1912 minutes, 19 secondspermanence to its owner's hands. Um, and notably, there has to be six targets for you to cast this. You I don't think everyone realizes that.
+12:2712 minutes, 27 secondsAnd I think a lot of people who play add this card maybe I don't want to I don't want to assume but I think there's a chance at least that some number of people who are playing with this card in their cubes don't realize that you have
+12:3512 minutes, 35 secondsto have all six targets and I think that makes it just totally unplayable.
+12:3912 minutes, 39 secondsYeah. Yeah. A lot of times you're going to be bouncing up value creatures and stuff. I will say this card is a pretty good commander card like just you big giant tempos better options but like you
+12:4712 minutes, 47 secondsknow this is a this is a playable commander card.
+12:4912 minutes, 49 secondsThe fact that yeah in peasant the fact that like your fiveminute spell isn't always even castable is just kind of like you can't what we can't do this.
+12:5412 minutes, 54 secondsYeah. I I wonder I don't know do I would go full D on this. Um because you know some of the appeal of the card is you're bouncing some of your own stuff in
+13:0313 minutes, 3 secondsaddition to the things you're clearing off your opponent's board, right? Like if you think about it like mega um is counting big enough, right? Like I
+13:1113 minutes, 11 secondsI don't I don't think this is a straight D. Like also on top of the five mana suppression raise mode of like Yeah, I am going to just bounce all your
+13:1913 minutes, 19 secondsblockers and some of your other stuff too. Like I don't I don't think this is a straight unplayable card. Yeah, I think they can. I don't think D minus or something is like I think that's a
+13:2613 minutes, 26 secondslittle egregious, but I do think this card is the kind of card that that it's very easy to miss that there it is a sometimes this is not going to be playable, right? Sometimes you're just not going to be able to actually
+13:3413 minutes, 34 secondsI don't think it's sometimes. I think it's a lot of the time. Like you're not able to cast it when before you have five mana, that's already a big problem.
+13:3913 minutes, 39 secondsLike the fact that this just a five mana sorcery speed uh you know interactive spell already for me is a problem. And then sometimes even in the situations where you have five mana, you can't even
+13:4713 minutes, 47 secondscast a spell. I just think that's unacceptable. You know what be sick? What if we what if we put a tapin on the back of this card?
+13:5313 minutes, 53 secondsYeah, that [laughter] would help. I don't know. Like I played a blue black deck uh on yesterday actually and there was a ton of situations where there were not six like the majority of the
+14:0214 minutes, 2 secondssituations in these games there were not six permanents in play to target with this. So I just I don't know. I'm I'm quite skeptical.
+14:0714 minutes, 7 secondsYeah. I mean I I would I I would definitely dock points for like the this is sometimes unccastable, right? But like I don't think that's I think the
+14:1414 minutes, 14 secondsuse case is you can cast this and you have to target. This is not hex, right?
+14:1814 minutes, 18 secondsHex is the the five mana you have to kill six target creatures. This is way more flexible than hex kind of like then it's saying like you
+14:2614 minutes, 26 secondsokay you can only play it in your deck where you have things that you're hoping to bounce which not like every blue deck. It's like yeah that is a there is a bouncy council deck that's getting
+14:3414 minutes, 34 secondswhat what decks are we playing either blue or white in this in this year that don't care about this at all.
+14:3914 minutes, 39 secondsI would go see because uh I think you want to treat this partially as a bounty house card. Um, has to be. I think I think has to be
+14:4714 minutes, 47 secondslike D plus C minus. I'm somewhere in there. I'm I'm fine with either whichever one y'all settle on.
+14:5114 minutes, 51 secondsYeah, I think I think this is a potentially powerful card that you might need to treat like sideboard material.
+14:5614 minutes, 56 secondsUm, but like can can win game like to balance out like this card is sometimes unccastable. This card also sometimes
+15:0415 minutes, 4 secondswins game on its own. Like I think the keep equity there is not great either though where you're like oh it's a sideboard card that well yeah you can bring it in in games the board style and in order to like win the game. It's
+15:1315 minutes, 13 secondslike, is that worth adding into your cube for that reason? I don't know.
+15:1515 minutes, 15 secondsI I mean, I'm I'm a little more lenient on sideboard only type cards, but I don't know. This is this is just five boomerang basics and uh and a trench [laughter] coat for five mana. So,
+15:2415 minutes, 24 secondsI guess I'll give you C minus, but if it were me, I would be D minus probably on this.
+15:2815 minutes, 28 secondsOkay, if it were just me, I would even go like the range on this card. I think there's potentially very powerful. I I think this card is potentially very strong.
+15:3515 minutes, 35 secondsWell, I'll tell you there's disagreement. There's some disagreement over this in Discords that I've seen, but I think yeah, personally, I just I'm unwilling to play, especially with blue.
+15:4315 minutes, 43 secondsBlue already needs the help. I just never want to put a card in my blue deck that it's like this doesn't work. You just draw this. It doesn't do anything.
+15:4815 minutes, 48 secondsLike, I just I I can't abide. But I hear you. I hear you. Can be powerful.
+15:5215 minutes, 52 secondsUh yeah, let's hear from the seven people who do play it. I'm interested in their thoughts. Um Snap is one in a blue for an instant. Return target creature to its owner's hand and untap two lands.
+16:0316 minutes, 3 secondsOh, baby. I love Snap in Commander. I do. I I think bounce a commander is awesome. Bounce just straight bounce and
+16:1016 minutes, 10 secondsbounce a creature only in peasant cube for me is not as exciting unless it's like one mana. Um for two mana it's like yeah okay this is kind of one mana but
+16:1916 minutes, 19 secondsnot really because the key thing is I need to be able to hold up one mana and pass the turn. This doesn't really do that.
+16:2316 minutes, 23 secondsBut can I sell you on turn two Gist of St. Thalia into hold this up and generate mana ramp? Yeah. Um, I guess
+16:3116 minutes, 31 secondsI mean that's what you want to be doing with cards like this is somehow getting a mana generation. But historically [clears throat] the places
+16:3816 minutes, 38 secondsI've seen this played most commonly were um blue aggressive blue tempo decks and then the other space was like if you're playing uh the familiar um I forget
+16:4616 minutes, 46 secondsSunscape Familiar I think is the name of it or you're playing like bounce lands. Yeah.
+16:5116 minutes, 51 secondsYeah. [snorts] I think I think if you're playing with this card you should be playing with bounce lands. I would want that for sure. Um I don't think it's terrible. um
+16:5916 minutes, 59 secondsit doesn't like scream like a card that I need to be making room for or or that like I want to change my land section around to make this work. But if you're already playing with bounce lands and
+17:0617 minutes, 6 secondsyou like that, then I think this could make some sense.
+17:0817 minutes, 8 secondsI think this is like for me I think this is a low B because I think this is just like the best version of the bounce. I think it's the unless I'm missing one. I think this is the best bounce effect we have access to.
+17:1717 minutes, 17 secondsI would much rather have hitting hoes than this. Definitely.
+17:1917 minutes, 19 secondsYeah, I I I would have this in like D I I don't put any stock and untap in two lands here. Um, honestly without combo play too much popper in the past.
+17:2817 minutes, 28 secondsEvery time I've seen this card is hit really really strong.
+17:3017 minutes, 30 secondsI think yeah if you could build your whole deck around this concept but that's just going to be so hard in peasant cube. I'm kind to say like C minus like it still is a bounce effect.
+17:3717 minutes, 37 secondsIt you know can be free kind ofish. Uh but I would definitely rather have fading hope. I would probably rather have unsummon than this. I like my unsummons to cost.
+17:4517 minutes, 45 secondsI would definitely rather have this over unsummon personally but uh it's cooler than unsummon but I don't know. I think maybe I'm getting maybe I'm getting caught up in the cool factor. That's that's possible. Yeah, go see go see
+17:5317 minutes, 53 secondsminus. That kind of splits the hairs between everything we're saying here.
+17:5617 minutes, 56 secondsY what is this? Psionic psionic blast.
+17:5917 minutes, 59 secondsPsionic blast. [clears throat] Uh two in a blue for uh an instant.
+18:0318 minutes, 3 secondsDeals four damage to any target and two damage to you. So basically char before the color pie figured out what it was doing.
+18:1018 minutes, 10 secondsUh but like the fact that this Okay, so if this were this were char it would be a very bad card. But the fact is is that blue doesn't get access to a lot of this effect. I don't know how if that makes
+18:1818 minutes, 18 secondsit good because you being unique does not necessarily make something good. But you don't get this in blue very often and it can go face. That's kind of that's kind of cool for a blue card.
+18:2718 minutes, 27 secondsYeah, I don't think it's bad.
+18:2818 minutes, 28 secondsI would be I would be compelled to try this if we had access to it.
+18:3118 minutes, 31 secondsI don't think I can get it above C, but I think it's not it's purely because again is a blue kill spell and blue does not get this effect. That makes it a little bit better than it would otherwise be. If this is a red card, I would give it a D um as a blue card.
+18:4218 minutes, 42 secondsYeah, I go like maybe just C straight down the middle. I don't know. It's a card I maybe slightly interested in.
+18:4818 minutes, 48 secondsThere's got to be different art for this if you're going to play [laughter] this, right? Oh my god, that it's either this or the uh the textless card. That's the versions.
+18:5718 minutes, 57 secondsAll right. Yeah, play the Texas version. I cannot justify either of those cards.
+19:0219 minutes, 2 secondsUm yeah, this this is like a C range card. It's a blue removal spell. It's going to fill in the gap. Feels a lot like um I don't know what is it a beast
+19:1019 minutes, 10 secondswithin style thing where people are like, "Well, it does something the color doesn't do." And it's like, "Okay, that's great, but is it good?" You know?
+19:1619 minutes, 16 secondsWell, I think this is one that blue the the color actually needs to be able to do this thing. That's the thing. So, it's like, you know, and three three mana kill any kill a lot of things with
+19:2419 minutes, 24 secondssome downside. It's not a great card, but yeah, I don't know.
+19:2819 minutes, 28 secondsYeah, it's probably fine. And also, uh, you know, it obviously goes face, so if you are playing like is it burn or something, it's like a card that you can add to the pile. So,
+19:3719 minutes, 37 secondslike imagine your imagine your Simic opponent just uh, you know, burns you out from from four. That's Yeah, that's what we're living here for.
+19:4419 minutes, 44 secondsThat would be sweet. Simic burn. Let's go. Um, okay. So, a lot of off arena card. Obviously, you are going to get that with, you know, blue's traditional counter spellite and stuff like that.
+19:5319 minutes, 53 secondsUh, we will transition back into cards that are on arena here in just a moment.
+19:5819 minutes, 58 secondsI do want to remind people before we do that to check out the Jen Divergam Discord, which is linked in the description below. And also check out
+20:0420 minutes, 4 secondsthe Jank Divergaming uh website where we've got all these tier lists compiled together and you can go in and pick and
+20:1120 minutes, 11 secondschoose what cards you want to look at and see like which tier lists they've been on and how the grades compare across tier lists and you can check out some draft videos and all sorts of
+20:2020 minutes, 20 secondsstuff. So the Jank Diverg game um website is live that'll be linked below as well. Also want to encourage you to check out Denilius's cube. The Denelius
+20:2920 minutes, 29 secondspeasant all-star cube which is in the description and is his 540 take on an arena viable peasant cube. Has a lot of his own sensibilities in it as well.
+20:3720 minutes, 37 secondsPlays a little bit differently than the JDG cube and is obviously much bigger.
+20:4220 minutes, 42 secondsUm you can play that yourself in the limited level up server um where they fire off uh multiple times a week at this point. So always a fun time.
+20:5220 minutes, 52 secondsUm, uh, thanks to Hagen BMJ as well for, uh, the tool, the Grizzle brand tool that Dan is using to compile this list.
+20:5920 minutes, 59 secondsAnd I guess with that being said, jump back in here with, uh, straight up OG counter spell, blue counter target spell
+Chapter 2: Core counter spells
+21:0721 minutes, 7 secondsas it's being cast. Um, strictly worse uh, mana drain. Uh, [laughter] I 63 cubes. So, I'm assuming this is like in the top 10 like most played.
+21:1721 minutes, 17 secondsI think this is top five. Top five.
+21:1921 minutes, 19 secondsTop five. Um, can I can I can I say without can I like be controversial here and say that I think most of the quench
+21:2721 minutes, 27 secondsvariants that we have these days are better than counter spell because of the blue blue pip.
+21:3221 minutes, 32 secondsLike they I I think we've gotten to the point where they are like uh I don't know we're going to talk about them here so I don't want to list them all off but I think
+21:4021 minutes, 40 secondsthey say the nay is the one that uh we recently got that pretty good. Is it crazy for me to say that I think that card is more reliable than counter spell
+21:4821 minutes, 48 secondswhen you know the curves have gotten pushed down so low? Like is is that controversial? Like okay, it's tough because yes, the the curves have gotten pushed down so low at
+21:5621 minutes, 56 secondsthe same time like Godma and Gladiololis and these cards we've been talking about are so powerful like um needing to have like a guaranteed counter spell for some
+22:0422 minutes, 4 secondsof the top end stuff might be still pretty important.
+22:0722 minutes, 7 secondsIf your your godm's always getting by Quinch, right, I guess. I guess that's true. Yeah.
+22:1122 minutes, 11 secondsWell, it it always Yeah. like but then but then at that point in the game counter spell is also going to get everything
+22:1822 minutes, 18 secondsright at the point where quench is catching five six seven mana spells counter spell is going to catch everything because you have blue blue at that point but my my argument is that
+22:2722 minutes, 27 secondslike you just don't always have blue mana mana and peasant cube is not like amazing yeah I think the way I think about this card specifically is as a control card
+22:3522 minutes, 35 secondsbecause I think there are times in your control deck where you just need a card that will get anything at any point and like you're fine with you'll have other cards that you can reliably heavily play
+22:4422 minutes, 44 secondson turn two. And this is just either protecting your finisher or it's provide like the last time I used counter spell in a deck was in a soul herder deck and that was ex all I did was every game I
+22:5222 minutes, 52 secondsjust got enough mana together that I could play my soul herder with a counter spell backup. That way I could beat my opponent's removal spell and that's the only way my deck could win. Um so I
+23:0023 minutesthink there's times where this card is really important and impactful. I do think it's overplayed though. Like I don't think this needs to be in 63 cubes necessarily and I think it's much more
+23:0823 minutes, 8 secondsuh applicable to slower decks than faster decks. Both because the slower decks can let their mana come together a little more reliably. They're more likely to have other removal and
+23:1623 minutes, 16 secondsinteractive pieces that will let them buy time to counter spell. And then additionally, the quenches are better when you're under pressure. So this is much more of like a control spectrum
+23:2423 minutes, 24 secondscard than like the faster tempo spectrum cards.
+23:2823 minutes, 28 secondsAgain, the two things other things to bring up. One is that this is going to go better in your um cubes that are breaking rarity for rare lands. And you
+23:3623 minutes, 36 secondsknow, something we talked about in the past that like one of the best reasons to break rarity for lands is to help out aggro decks that are looking to kind of be split color. Um and I that isn't
+23:4423 minutes, 44 secondsreally a thing I care about that much, but something like this actually is something I might care a little bit more about. Like if you're if you're trying to enable um blue control, making mana drain and counter spell more castable, I
+23:5323 minutes, 53 secondscould at least maybe see that. Um and then the other thing is just that yeah, this is this is just a blue card. It's it's a very very blue card. you need to play this in decks that are heavy blue.
+24:0224 minutes, 2 secondsThose decks in my opinion don't really exist that like that's not really a thing I'm looking to do ever at the moment in in my cube. And if I am I'm trying to build around sheer soldier
+24:1024 minutes, 10 secondsright now. She soldier and this town and like bouncy castle type synergies. Um but in those decks having access to a single card like this that just always
+24:1824 minutes, 18 secondsgets what you need it to can be quite useful. Blue, you know, has a hard time dealing with plenty of per permanent types. So I still think this card is fine. I I hear you that blue blue is
+24:2624 minutes, 26 secondstough, but I I would put this in the B range still. I think this card you can definitely play B range. That's about what about what I'm thinking. Yeah, B as well because I think there are uh counter spells we're going to talk about
+24:3424 minutes, 34 secondsthat I think deserve to be in the A range. Um I think the card I don't necessarily think the card is overplayed in cubes. I think it's overdrafted in
+24:4224 minutes, 42 secondsdrafts is how I think there's other counter you should take. By by the way, the uh the background image there, the like faded
+24:5024 minutes, 50 secondsout blown up Mark Pool is like super paralysis demon like [laughter] uh like Yeah, I don't like that. Um
+24:5724 minutes, 57 secondsI I will say one other small advantage in counter spell's corner is man there are few cards that are cleaner than this card like true just you know counter spell counter target spell.
+25:0625 minutes, 6 secondsNo I think that that matters and I think you know I think that's [clears throat] one of the reasons why it's in 63 cubes.
+25:1125 minutes, 11 secondsIt's this is a nostalgia card that I think does stand up. It's just not like overly powerful.
+25:1625 minutes, 16 secondsYeah. Yeah. Um perfect B-range card. Um Stern Scolden is blue for an instant that counters target creature. If
+25:2425 minutes, 24 seconds[snorts] there's a creature on the stack, catch it. [laughter] Um, not really. But, uh, power, what is it?
+25:2825 minutes, 28 secondsPower or toughness two or less catches uh, a lot of cards. This card is Yeah.
+25:3425 minutes, 34 secondsAnd, uh, don't don't make the mistake of thinking that means counter like one drop or two drop. This counters
+25:4125 minutes, 41 secondsI guess up until recently, this would counter most like three and four drops as well. And it still does catch a lot of like really expensive cards like your
+25:4825 minutes, 48 secondsKioras and your Khazars and stuff like that. Stern Golden can hit those. Um, it had the the density of cards this
+25:5525 minutes, 55 secondsdoesn't counter has increased over the last couple years where now people are just playing chunky dudes that are like six sixes and five fives and stuff like
+26:0326 minutes, 3 secondsthat, but um counter I mean I don't know if anyone's done a count before of like how many cards in your cube actually get countered by Stern Scalden, but it's it's over 50%.
+26:1326 minutes, 13 secondsSpecifically, this card catches probably it catches almost all the ones and twos and then it catches basically every value generating creature. Maybe not
+26:2026 minutes, 20 secondsevery single one. I guess there's like uh Spider UK doesn't uh but there it catches most of the value generating creatures up the curve which is like pretty important in your blue decks when
+26:2926 minutes, 29 secondsyou're trying to keep your opponent from being able to snowball value on you. I think this card's like completely busted. I mean we've taken it out of our mainline and and peasant cube just because this card just kills everything.
+26:3826 minutes, 38 secondsYeah, I don't know that I would say that it's busted but I would say it's important and unless blue is like a particularly good color in your environment and I I I want to see your
+26:4626 minutes, 46 secondsenvironment if that's the case then I think there's no justification for not playing this. I think it's definitely one of those better cards.
+26:5326 minutes, 53 secondsUh yeah, it's it's definitely in the top tier of the counter spells here. Like a one mana spell that's going to counter four and five drops, even six drops,
+27:0127 minutes, 1 secondeven seven drops. Like even if this just catches nothing but one and two mana spells, it's basically spell that catches one drops as well.
+27:0827 minutes, 8 secondsAnd the key thing is just blue just need because blue gets access to trading its mana for cards. It has to have access to cards that are cheap and can trade for your opponent's threats. You just have
+27:1627 minutes, 16 secondsto have cards like this in my in my opinion for blue to work.
+27:1927 minutes, 19 secondsUm, and then kind of the opposite of that is spell snare. That's blue for an instant that counters a non-creature spell unless it's controller pays two.
+Chapter 3: Conditional and cheap counters
+27:2727 minutes, 27 secondsThis is a spell pierce.
+27:2927 minutes, 29 secondsUh oh, spell snare is next. Yeah, we're we're that's going to happen. I'm sorry. We're in the counter spell episode.
+27:3427 minutes, 34 secondsThey're all the same name. uh spell pierce is the the blue counter a non-creature spell unless it's controller pace two mana which has been
+27:4227 minutes, 42 secondsuh you know traditionally a very powerful uh main deck to sideboard card across different constructed formats and
+27:4927 minutes, 49 secondsplays a lot better when uh curves are either really really tight or people are casting a lot of expensive non-creature
+27:5627 minutes, 56 secondsspells um which is a pretty wide range for spell pierce uh where would you guys have it in peasant cube though I [snorts] find this to be a traditionally
+28:0428 minutes, 4 secondsvery counter full counter spell in environments with very powerful cards.
+28:0928 minutes, 9 secondsUm I don't know in peasant cube if I this demands to be played or anything like that.
+28:1528 minutes, 15 secondsThis is a card I value relatively highly when we were playing uh I I think I was one of this card's bigger defenders in the mainline cube when uh when I was
+28:2328 minutes, 23 secondsplaying it more just in more powerful spaces where like spell pierce is always going to get its guy. You're pretty much always going to be able to find spots where you just blow your opponent out. I don't think that's as common in peasant.
+28:3228 minutes, 32 secondsThere's just too many cheap cards that come down early. There's like it's harder to line it up. Blue's not very good at creating the conditions to line
+28:3928 minutes, 39 secondsthis card up. It's a one mana counter spell still though. So like there's there is a floor of how bad this can be.
+28:4528 minutes, 45 secondsI I think that this is like criminally underrated in peasant if I'm being honest. Like I've tried this card in my environment and no one took it. Just no
+28:5328 minutes, 53 secondsone ever played it other than Flutter and maybe like one other person because Flutter likes it a lot. Um that's generally speaking a pretty good uh you know reason to like a card is if Flutter
+29:0029 minuteslikes it. Um, but I think I feel similarly about this as I do stern scolding. It's like a blue just needs these cards. It just it desperately needs needs these cards and as long as you're in a one of these modern
+29:0829 minutes, 8 secondsenvironments where um so many even a lot of the creatures are non-creatures and there's just lots of non-creatures running around everywhere. This is going to get something other than against in
+29:1729 minutes, 17 secondsparticular matchups where your opponent knows you have the spell and can wait it out and okay, board it out or you know leave it in your sideboard and bring it in. But like I I think that blue just
+29:2429 minutes, 24 secondsdoesn't get access to one mana dealing with things on the stack before they've had their end of the battlefield ability like this very much. It has like three or four of these and I think they're
+29:3229 minutes, 32 secondsall, you know, justifiable if not quite strong. So, um I I mean I'm not going to say this is like an A or S tier card. I think the community I think is somewhere
+29:4029 minutes, 40 secondsbetween B and C on this. I I I would be firmly in B. I think this is like a really solid card.
+29:4529 minutes, 45 secondsYeah, I think low B would be about where I was at. I think this is a Yeah, there's one mana one mana effects. We've talked about it before. They're just very important, very powerful
+29:5329 minutes, 53 secondsfor blue especially. I say like blue because of blue's ability to exchange mana for cards so easily. It has to have these one man interactive spells. Um it
+30:0130 minutes, 1 secondneeds them more than other colors in my mind.
+30:0330 minutes, 3 secondsYeah, I'm okay with B range on this card. Um even if you know start it in the sideboard, bring it in. Um it has a a pretty strong effect. And the the best
+30:1130 minutes, 11 secondsgambit is show it to them in game one and then board it out and then uh you know they have to respect the spell pierce. You don't even have Absolutely.
+30:1930 minutes, 19 secondsUh spell snare, actual spell snare is blue for an instant that counters a spell with mana value two equal to exactly two. And tell you're the you're
+30:2730 minutes, 27 secondskind of the biggest proponent of uh this counter spell in our cube at least.
+30:3130 minutes, 31 secondsYeah. Have I been on mute this whole time?
+30:3330 minutes, 33 secondsNo. I' I've heard you. I've heard you talk.
+30:3630 minutes, 36 secondsSorry. [clears throat] I just noticed we've responded to things you've been saying. I looked over and saw my mic was muted. I wasn't sure how long. I heard you. Yeah, I heard you.
+30:4230 minutes, 42 secondsOkay. Yeah. Um yeah, I'm a huge speller fan. I think this card's in fantastic and people should be drafting it more.
+30:4730 minutes, 47 secondsUh the comment I've heard before is like it seems like it's kind of narrow because it only catches one mana value.
+30:5230 minutes, 52 secondsHowever, that mana value is the most common mana value in all of Magic. It's it catches um and importantly like it kind of to does double duty because not
+31:0031 minutesonly does it catch a lot of the really good two mana cards. Um a lot of the good removal spells also cost two. It's like very common for removal spells to cost two mana. So, this kind of works as
+31:0831 minutes, 8 secondslike a slightly more narrow than counter spell protection spell, right? It doesn't catch everything, but it catches enough. Um, also when you're on the draw in blue is like when you're going to
+31:1731 minutes, 17 secondslose the most. Uh, your opponent just gets the ability to curve out on you.
+31:2031 minutes, 20 secondsAnd this lets you kind of steal the play from your opponent in a sense of like you, you know, you just play your island, your opponent plays their two drop, you snag it, and now you get to get on board first with your two drop,
+31:2931 minutes, 29 secondsbut that's a rare thing for blue to be able to do. Uh, kind of just going to Dan's point about all of these one mana effects being quite powerful. I think this is better than spell pierce, worse
+31:3631 minutes, 36 secondsthan scolding. So, I would probably have it in like the A range personally.
+31:4031 minutes, 40 secondsI don't know that I'll get up to the A range. I'm not sure. a similar problem for this card versus spell pierce for me is that people just don't draft it high enough. Um I think that it is true it's
+31:4931 minutes, 49 secondsit's extremely strong on the draw. I do think it's worse on the play for sure.
+31:5331 minutes, 53 secondsUm that's something to consider at least. Uh but again, even as a card that you just board out some percentage of of the time when you're on the play, maybe
+32:0032 minutesyou don't main deck it. Um those games where you're on the draw when you're a blue deck and you need to not get run over, it's very very strong. So I agree with a lot of what you're saying. Um,
+32:0832 minutes, 8 secondsit's just tough for me because ne neither of these last two cards we've been talking about get drafted in my opinion close to high enough. Now, what there's one awkward thing where it's like if you put stern scolding and spell
+32:1732 minutes, 17 secondssnare and spell pierce, if you put all these like kind of conditional counter spells into your environment, are you signaling to your players like, hey, there's like a counter spell deck and
+32:2432 minutes, 24 secondsthen they draft like a blue black control deck and they just fill it with all these conditional counters and it actually doesn't really work very well.
+32:2932 minutes, 29 secondsUm, so I think there's like a cube equity concern to think about there as you're building out your counter section, but I think at least selecting from these a couple of these cards to
+32:3732 minutes, 37 secondsput in your cube. I think makes a lot of sense. So I I would still have this in the B range. Um, I'd probably have it above spell pierce. I agree with that. I don't know that it would get up to like B+, but yeah, B range for me on this.
+32:4732 minutes, 47 secondsYeah, I I I'd go B+ on this as well. Um, I've frequently seen this go last pick in our cube and I'm like this I don't know that you're not supposed to be
+32:5532 minutes, 55 secondsfirst picking spell snare, but this should be in somebody's pile someday.
+32:5732 minutes, 57 secondsDude, I saw one of the only blue black put this in a blue deck. Like if you play a blue deck, you should be put and you see this card mid to late pack at least you should be taking.
+33:0533 minutes, 5 secondsOne of the only blue black trophies that I've ever seen in my environment uh include was from a drafter who had never drafted my environment before and they pack one picked one spell snare. So you
+33:1233 minutes, 12 secondsknow whatever that's worth to you I don't know. [clears throat] Um, force spike, uh, mana tie that home [laughter] as it were. Excuse me. [clears throat]
+33:2133 minutes, 21 secondsUh, blue for an instant target, uh, spell is counter target spell unless it's a controller pays one mana. Uh, we were really high on mana tide.
+33:3133 minutes, 31 secondsI think um, a range like approaching Srange, if not Srange, uh, why is force spike going to be a little bit below that?
+33:3833 minutes, 38 secondsCuz pressure. You need pressure to pair with your force spike and blue is the worst color at providing pressure. So, um I think as like a gold card, as like a blue white gold card, this is decent.
+33:4833 minutes, 48 secondsMaybe as a blue red gold card, maybe.
+33:5033 minutes, 50 secondsMaybe maybe possibly. But, um no, this is way better as white card than a blue card. No doubt.
+33:5533 minutes, 55 secondsI think there's also the um we talked about a little bit, there's just not as many of this effect in white. And the novelty of it means that your opponent's less likely to play around it.
+34:0234 minutes, 2 secondsUm whereas your opponents are like always thinking about counter spells and some people are just very dedicated to playing around counter magic. So, if you're playing very conditional counter
+34:0934 minutes, 9 secondsmagic, you will have someone play around it.
+34:1234 minutes, 12 secondsYeah. And I'll also say just kind of like the other kind of sort of conditional counters we've been talking about, this one too has not been drafted practically at all. Um I I added it
+34:2134 minutes, 21 secondsrecently and nobody nobody wants to play with it. So um I don't have like a ton of in-game experience with it. I would be inclined to put this somewhere in the C range. I think you can run this. I
+34:2934 minutes, 29 secondsthink especially if you're doing like ninja stuff or whatever and you're trying to be more attacky with blue, maybe it makes a little bit more sense, but that's what I want. I want pressure with this effect.
+34:3734 minutes, 37 secondsSure.
+34:3734 minutes, 37 secondsYeah, you're allowed to run this. I would uh prefer not to personally, but um it'll get people and you know when you for it's a good story moment card
+34:4534 minutes, 45 secondsjust like mana type when you force spike like a six mana spell you're like oh my god gamer or whatever. So um there's a little bit of upside there as well. Uh
+34:5334 minutes, 53 secondsan offer you can't refuse is blue for an instant counter target non-creature spell. Its controller uh creates two treasure tokens. I read that as its
+Chapter 4: Niche and utility counters
+35:0235 minutes, 2 secondscontroller wins the game. Um yeah, this is like a PSA.
+35:0535 minutes, 5 secondsI hate this card. I hate this card. It's PSA. There's only two people running it, so we don't need to hammer on it too hard. But this card is completely atrociously unplayable. This is not
+35:1335 minutes, 13 secondspeasant cube or sorry, this is not um commander. I don't even think this card would be playable in in powered cube. I [clears throat] can't imagine it's
+35:2035 minutes, 20 secondsplayable in power cube, but it's truly awful in peasant.
+35:2335 minutes, 23 secondsThis is a good commander card, but people get mixed up sometimes and don't realize that the conditions that make this a good commander card make it a terrible one card.
+35:2935 minutes, 29 secondsThat's why I say it's like a good CDH card. I don't even like running a card like this in casual. Like I I don't want to give my opponents like this, you I do not like this in regular commander. Uh
+35:3835 minutes, 38 secondsyou you cannot just espe in cube in limited you cannot just give your opponent two lotus pedals for what is essentially like a slightly cheaper negate. Right? It's not like you won the
+35:4735 minutes, 47 secondsgame off of this. You tend not to give your opponent can't do unless you do in which case it's really good. [clears throat] Um consigned to memory is blue for an
+35:5435 minutes, 54 secondsinstant that counters target triggered ability or colorless spell. And it has replicate one so you can pay one as many
+36:0136 minutes, 1 secondadditional times as you'd like. And you copy this. Basically, you get to like counter additional triggered abilities or you counter the Eldrazi the Eldrazi and the trigger on the stack for two mana.
+36:1136 minutes, 11 secondsYeah. Um uh fun fact, this is actually sitting in the uh peasant 450 right now. Nice.
+36:1736 minutes, 17 secondsUm because I actually do value this as a sideboard only card. You can never main deck this. Uh, there are actually I I
+36:2536 minutes, 25 secondsthis is me wishing that we had like a Tashana's Tidebinder style creature in Peasant Cube because the ability to
+36:3236 minutes, 32 secondscounter triggered abilities is really strong. Like extremely strong. Like everything has a triggered ability.
+36:3836 minutes, 38 secondsEvery creature you play that matters has a triggered ability that matters. And sometimes being able to counter the triggered ability on a card completely
+36:4636 minutes, 46 secondsnerfs it, right? Um, how often is that better than countering the creature itself though, I guess, is the problem. Well, well, well, yeah, okay. Countering like you would rather
+36:5436 minutes, 54 secondsjust have a counter spell that hits the creature, but there's also triggers on um other types of permanence that like you might not be able to counter. So,
+37:0137 minutes, 1 secondpoint being, I think countering a triggered ability is an extremely strong effect that just does not exist on like
+37:0937 minutes, 9 secondsvery playable cards in peasant cube because this is sideboard only. And even then, it's like what am I going to do?
+37:1537 minutes, 15 secondsMy thinking is like, hey, I counted the landfall trigger on god mod. It's like why didn't I just count the god mod?
+37:1937 minutes, 19 secondsThat seems like way more way better. But but I do think to me actually the maybe just as important line here is or color
+37:2637 minutes, 26 secondsof the spell. I I think ally creatures things as hits.
+37:3037 minutes, 30 secondsYeah. All Aldrazi spells and creatures are insane. Almost all of them. And if you're playing a lot of them, play this card. I think that's like totally fair.
+37:3637 minutes, 36 secondsAnd then you're at least giving blue some amount of outs to Chris and the spawn gang commander and everything else. I think that's actually quite reasonable. So like somewhere in C for that reason to me. Like C minus even.
+37:4537 minutes, 45 secondsAlso uh pizza pizza.
+37:4637 minutes, 46 secondsYes, absolutely. Counter counter their pizza. Yeah, actually that that I think that's the reason I put it in the 450 is cuz this was a way too counter pizza.
+37:5337 minutes, 53 secondsUm but yeah, anyway, I I don't think you can really justify playing this card in like a 360. It just doesn't make any sense. Yeah, most cubes I don't think you can.
+38:0138 minutes, 1 secondBut but there's something to it. There's something to it. Agree. Um and two people are running it right now. I'm actually curious if it is because of Eldrazi. Yep.
+38:0938 minutes, 9 secondsUh mana leak in 53 cubes. This is one in a blue for an instant counter target spell unless its controller pays three
+38:1638 minutes, 16 secondsmana. This to me is the the kind of golden standard one for one counter spell. Like this just gets everything
+38:2238 minutes, 22 secondsand unlike original counter spell. Um this doesn't restrict your mana as as
+38:2938 minutes, 29 secondsmuch. Um it gets most expensive things at a point where it matters and it gets all the cheap stuff too without having that blue blue restrict.
+38:3738 minutes, 37 secondsI think there's there's one competitor for this that we'll get to in a bit, but but this is near the top. Three is just a lot bigger than two.
+38:4338 minutes, 43 secondsYeah. Yeah. And I I still I would have a hard time calling this an S. Like so you know we gave man drain an S because it has huge upside and we gave Stern
+38:5138 minutes, 51 secondssculling an S because it's one mana and it hits a lot of things and um you know man is neither neither of those things.
+38:5738 minutes, 57 secondsI I don't think I can get it up to S for that reason. I do think ultimately in peasant right now there is a cap on the the value of counter spells just the way it is. Um but I do think this is one of
+39:0539 minutes, 5 secondsthe top two kind of just straight counter spells we have.
+39:0839 minutes, 8 secondsYeah, man's great uh in any format that can play manake. Mana leak is great. Uh, miscalculation is one in a blue for an
+Chapter 5: Modern and scaling counters
+39:1639 minutes, 16 secondsinstant counter target spell unless its controller pays two and then it also has cycl too. I'm a known hater of this card. I don't actually know that. I
+39:2539 minutes, 25 secondsthink it's like terrible, but I do not actually like playing with the card personally. Yeah, I think 39 cubes is too many probably. I view this as a synergy card more than anything. like I
+39:3339 minutes, 33 secondsI want to uh have draw synergies that I'm pairing the cycling effect with because that is unfortunately um what you'll have to do fair a fair amount
+39:4139 minutes, 41 secondswith this card when your opponent just refuses to play into it and you're like all right I just got to cycle this thing. So in those situations I want um the cycling deck actually to be
+39:4939 minutes, 49 secondsproactively powerful for me as in I'm adding a counter to my knowledge seeker or I'm making a 1-1 or whatever. Um so that for me is like somewhere in the C range like it's a synergy card but it's not terrible.
+39:5839 minutes, 58 secondsYeah. And you might be thinking like, well, if my opponent's playing around it, wouldn't I rather have this than manalink to cycle? And the answer is no because manink is so it catches for so
+40:0540 minutes, 5 secondsmuch longer, right? It's so much it's basically impossible to play around man for most of the game. Yeah.
+40:1040 minutes, 10 secondsYeah. So, uh yeah, I don't I don't love the card. Um maybe Noctis maybe Noctis has enough like more discard synergies [clears throat] that we we reconsider it again.
+40:2040 minutes, 20 secondsUh Lose Focus. We actually just got access to this like within a month's time or something. It was just added to the arena card pool as a craftable card.
+40:2840 minutes, 28 secondsSo one in a blue uh instant counter target spell unless it's controller pace two so it's a quench and then you can replicate this for a blue basically at
+40:3640 minutes, 36 secondsone blue blue it becomes counter spell and then if you really need to you can just like force it to be counter spell um with more blue mana. So there there's
+40:4440 minutes, 44 secondskind of this kind of keeps up with the game where as long as you have a bunch of open mana you're going to be able to counter pretty much anything your opponent does. The baseline is quench
+40:5340 minutes, 53 secondsthat turns into cancel. So yeah I have this right next to mana league. I think that these these two are the best two um kind of of this variety.
+41:0141 minutes, 1 secondYou know, maybe again I I think there's an argument for lapse and mana drain and stern scolding above all these, but I think above these, but I think manique
+41:0941 minutes, 9 secondsand loose focus are just right behind those as the best counter spells for blue. This always gets this card and I appreciate that.
+41:1541 minutes, 15 secondsYeah. Um this this is one of the stronger quench variants. You know, again, the reason cards like this existing is the reason I don't think
+41:2241 minutes, 22 secondscounter spell is like the end all be all. Uh, also worth noting with replicate, if you are playing any magecraft cards, you can like go turbo
+41:3041 minutes, 30 secondsreplicate and just get a bunch of magecraft triggers. True.
+41:3341 minutes, 33 secondsUm, not not a lot of great magecraft cards that you're probably playing though someday.
+41:3741 minutes, 37 secondsUh, days uh is is days not rare only on they downshifted it, I believe.
+41:4341 minutes, 43 secondsI could be wrong. I thought Well, either either way, if it wasn't in this section, it would be in the most played section probably. Um, daz is one
+41:5341 minutes, 53 secondsin a blue counter spell unless its controller pays one, but you can cast it for free by returning an island you control to your It is available on arena blue rare.
+42:0242 minutes, 2 secondsOkay. Yeah, I didn't uh I guess I didn't know that. Um, days is another traditionally powerful like tempo
+42:1142 minutes, 11 secondscounter spell where you want to be on the play, you want to get some sort of threat down and you want to use this to, you know, counter whatever your opponent
+42:1742 minutes, 17 secondsdoes early on. Um 15 cubes seems like I don't know this has force of wheel vibes to me where it's like are you really
+42:2542 minutes, 25 secondsgetting away with anything in peasant cube by like strip mining yourself to counter something uh early in the game and it drops off so hard late in the game.
+42:3342 minutes, 33 secondsYeah, that seems like a D to me like different than force of will. Like force of will I can I can understand that more in an environment that's heavily on on
+42:4142 minutes, 41 secondsinfinite combos and the monarch and whatever. This one just seems harder to justify even than force of when we get that a C minus. So, I'd be inclined to get this a marinity like yeah I there's
+42:5042 minutes, 50 secondsno there's just not blue decks in my environment where it's like okay I just I need to stop them this turn because next turn it's like that isn't that's not really how blue works.
+42:5842 minutes, 58 seconds[clears throat]
+42:5942 minutes, 59 secondsYeah, I think days sucks. I I don't like the game. I know a lot of people do like the gameplay of it and it's worth noting on arena force of will and days like
+43:0743 minutes, 7 secondsthe the game just your opponent when you have them like that's true.
+43:1243 minutes, 12 secondsFree spells are not fun to play with on arena. That's true. uh unless you're going to go full control and that's not fun either. So, uh phantom interference.
+Chapter 6: Complex and modal counters
+43:1943 minutes, 19 secondsThis is uh blue for an instant with spree. So, it has two additional costs and you can pay either additional cost or both of them. Combine them all
+43:2643 minutes, 26 secondstogether. Uh the the main one here is that you can pay one mana to counter target spell unless it's controller pays two. So, this can be a quench. Uh the
+43:3443 minutes, 34 secondsother mode is three additional mana to make a two two white spirit creature token with flying. So, this can either be four mana for a two two flashf
+43:4243 minutes, 42 secondsflyier, two mana for a quench, or five mana for like a mystic snake, you know, flying mystic snake or whatever. Um, but
+43:5043 minutes, 50 secondsbaseline quench that may occasionally give you a two flyer for a bunch of extra mana.
+43:5743 minutes, 57 secondsYeah, this one I don't know what y'all think. I I kind of think of this one as the most begrudgingly cubable card. You know, it's like, yeah, you can do it.
+44:0344 minutes, 3 secondsIt's fine. Um, I see it get played in like blue white the most with other flying um, synergies. Uh, but man, at no
+44:1044 minutes, 10 secondspoint on this card am I feeling like I'm getting away with anything, you know?
+44:1344 minutes, 13 secondsIt's like five five mana mystic tank quench thing or like yeah, none of these modes make me feel all that good. But it's a one mana spell for micromancer, I guess. Like do you really want to get
+44:2144 minutes, 21 secondsyour counter spell with micromancer and show them? I don't know.
+44:2444 minutes, 24 secondsI don't know. I I like this when it first came out. It's not bad. It's not bad. It's fine.
+44:2944 minutes, 29 secondsIt's not good. Yeah, I think uh since since this card came out though, we got access to a lot of the traditionally powerful counter spells and and all that. I think this is like begrudgingly playable. It's fine.
+44:3844 minutes, 38 secondsYeah.
+44:3844 minutes, 38 secondsYeah, it's fine. Uh I at like 450, 540, this can be like quench number four or five or whatever for you and it's okay.
+44:4644 minutes, 46 secondsYeah.
+44:4644 minutes, 46 secondsUh Remand one in a blue for an instant counter target spell and return it to its owner's hand and draw a card. So, Reprieve again. Better better as a white card.
+44:5644 minutes, 56 seconds[laughter] Definitely better as a white card, but yeah, better as a white card. The remand is still good. Remand is still quite a strong um you know tempo counter spell.
+45:0445 minutes, 4 secondsUm again you you want to be ahead. You want to be in a position of attack and you don't want to be playing a control game necessarily with remand. But if you
+45:1145 minutes, 11 secondsare on board and you're in a position to attack remand is a pretty powerful card.
+45:1745 minutes, 17 secondsSo you're talking you're talking like in a blue white deck. All right. So we would just rather have the [laughter] card where you have reprieve. Exactly. I mean yeah it's it's it's a good card.
+45:2545 minutes, 25 secondsDon't no doubt it is a good card. I mean, blue blue white decks that have reprieve and remand are like really hard to kind of like contend with.
+45:3245 minutes, 32 secondsI mean, I was just looking it up. Remand is one of the higher taken blue cards. I mean, it's like a top 20 taken card in my environment. It gets played a ton.
+45:3845 minutes, 38 seconds80% play rate. Uh, it doesn't win very much and that's just kind of the nature of blue in large part. Um, but yeah, I mean, obviously the effect is powerful.
+45:4645 minutes, 46 secondsI think we I would give and I think we did give Reprieve like a a minus. I want to say something like that. I I would put remand slightly below that. Like I I think it is harder for blue to leverage
+45:5445 minutes, 54 secondsthese tempo effects. It just blue does not attack. It's just not a thing blue gets to do. I would say B+ B plus. B+. Yeah. Um in with white it's going to be great.
+46:0246 minutes, 2 secondsWith red it's gonna be, you know, really good, but you know, it's just not it's not a blue card.
+46:0746 minutes, 7 secondsYeah. Rembranding your own spell for some sort of value is always a fun thing to be able to do, too. Doesn't come up that often. Yeah. Uh what is this? Essence scatter.
+46:1546 minutes, 15 secondsYeah. Essence scatter is uh one in a blue for an instant counter target creature spell. Isn't there there the there's a strictly better version of
+46:2246 minutes, 22 secondsthis that does ring temp and stuff, isn't there? because that that only Yeah, sorry. If that hits a legendary creature, then the ring temps you. Um I think one person was playing that card.
+46:3246 minutes, 32 secondsIs it is it strictly better if um you don't want to have to put the ring temp like [laughter] you know reminder card into your box like Yeah,
+46:4046 minutes, 40 secondsit might be strictly worse for some people. Essence scatter is just like I mean it's two man. This card is always good when it shows up in retail, but we're
+46:4746 minutes, 47 secondsplaying cube like we just have unconditional counters. But I think I think we there's a couple of counter spells that were also basically never played that I think I took off the list.
+46:5546 minutes, 55 secondsI don't think they're going to show up here like scatter and there's one others which they they're um they hit artifacts or creatur or creatures, excuse me, but
+47:0247 minutes, 2 secondsthey um it's like unless the opponent pays four. I think I took both those off as well. Maybe there's an argument for playing with those cards, but I definitely don't think there's an argument for playing with scatter.
+47:1147 minutes, 11 secondsThere's just too many things it doesn't it doesn't hit.
+47:1347 minutes, 13 secondsNo. Um 11 people would have an argument for playing with essence. Uh, I will Essence Scatter does have a lot of really cool arts though. So,
+47:2147 minutes, 21 secondswell, if you're playing the other thing I would say is like the more you're playing with like a more old school environment where there are just a lot of type creatures in your environment.
+47:2847 minutes, 28 secondsYou're not playing with um equipment that make tokens or spells that make tokens, whatever. Like, this card gets better. It has been good in retail limited environments where it hits a lot
+47:3647 minutes, 36 secondsof things. So, yeah, the larger percentage of your cube this hits, the more playable it gets. That's definitely the case.
+47:4147 minutes, 41 secondsDo you remember if um remove soul the the other it was not on this list? No. Okay.
+47:4747 minutes, 47 secondsI I would figure remove soul like some die hards would maybe it is though. Yeah. I I I don't think I was pulling in everything that was that's not an arena, right? So yeah,
+47:5547 minutes, 55 secondsI might not. I just might not have pulled it in.
+47:5747 minutes, 57 secondsUh sensor one in a blue counter target spell unless it's controller pays one and this has cycling for a blue.
+48:0348 minutes, 3 secondsDon't y'all have like a hatred for this card? I cannot stand this card. Awful.
+48:0848 minutes, 8 secondsUh force spike for an additional mana is just like that's so bad. It's so Yeah, but it's cycling for only blue.
+48:1748 minutes, 17 secondsYou can get rid of this card and draw a card that does something. So cheap for only blue.
+48:2248 minutes, 22 secondsYeah, I mean I tried this and it never did anything in my environment either.
+48:2548 minutes, 25 secondsSo, and I was I was really trying to push like the make the Macco Skyray thing and just that was just not really a thing that people could make work. So, I don't know. Probably D+. It's it's
+48:3348 minutes, 33 secondsstill, you know, cycling one is nice, but sure. Yeah.
+48:3648 minutes, 36 secondsUh yeah. Uh, four spikes for me, like if they don't cost exactly one mana, I have like zero interest in them for the most part.
+48:4448 minutes, 44 secondsUh, negate one in a blue counter target non-creature spell. It's like essence scatter, but it's for the other cards.
+48:5048 minutes, 50 secondsYeah, I just don't see a great reason to run either of these cards in most cubes is the truth. Like just just from a cube equity standpoint, they're sideboard
+48:5848 minutes, 58 secondsonly. They're not thematic. You know, I guess they're thematic and then they're like, "Hey, are you the counter spell deck? Are you the deck playing with a bunch of counter spells? All right, well then here's another counter spell for
+49:0649 minutes, 6 secondsyou to put in your sideboard. Um or I guess maybe the a tempo blue deck gets to put this in their sideboard against the counter spell deck or something.
+49:1249 minutes, 12 secondsIt's like I just don't really see the cube equity argument even though I think it is a fine card. Um it doesn't really spark a lot of joy for me. It does for 10 people like essence scatter did.
+49:2149 minutes, 21 secondsThat's fine. You can play played almost exactly the same as scatter which is kind of funny to think about. If you're going for max simplicity, negate and essence scatter are the way to go.
+49:2949 minutes, 29 secondsThey're fine, I guess.
+49:3049 minutes, 30 secondsUm I mean you make the jump to this next card and like the complexity.
+49:3449 minutes, 34 secondsTrue. uh you know difference is pretty huge but yeah negate to me is just like where's my fiddliness where where do I what do I get to do you know
+49:4349 minutes, 43 secondsnot much of excitement uh make disappear one in a blue counter target spell unless controller pace two so baseline quench and it has casualty
+49:5149 minutes, 51 secondsone as you cast it you may sacrifice a creature with power one or greater when you do you copy make disappear so
+49:5949 minutes, 59 secondsbasically sack any creature with power and you get to you know get another expansion a stack.
+50:0450 minutes, 4 secondsBasically, this is like worse quench wor like quench but worse because it will trick you to sacrificing your creature sometimes. [laughter]
+50:1350 minutes, 13 secondsI don't know. I I I played this for a bit and I think in constructed this card gets obviously um potentially better because you're the the the high-end
+50:2150 minutes, 21 secondscards that matter the most just make your little one ones irrelevant and yeah sure I'll sacrifice my one-1 to counter my make disappear when I need to and I just don't think that's how peasant
+50:2950 minutes, 29 secondsworks most of the time. Even then, most of the time you're playing it as Quinch. Agreed. Agreed.
+50:3550 minutes, 35 secondsYou want to make that one disappear off off the screen?
+50:3750 minutes, 37 secondsI think so. I think we're gonna make Yeah, that card was playable before we got all the traditional counter spells and the better quench variants over the last five years.
+50:4550 minutes, 45 secondsUh, new.
+50:4550 minutes, 45 secondsHowever, if you like that card, there's there might be one upcoming that's a little more playable. Ah, perhaps.
+Chapter 7: Teamwork and flying synergies
+50:5150 minutes, 51 secondsStay tuned. [laughter] Get out blue blue for an instant. Choose one counter target creature or enchantment spell or
+50:5950 minutes, 59 secondsreturn one or two target creatures and/or enchantments you own to your hands. Uh some very interesting modality. A really cool card.
+51:0751 minutes, 7 secondsThis is a card I like a lot. I I don't think I mean it's it's narrow. It's it's double blue. It only hits you know creatures enchantment. So like it's a
+51:1451 minutes, 14 secondslittle narrow and honestly I just want to play that second line of text every single time.
+51:1851 minutes, 18 secondsThat's that's the thing. I snuck this into the into the blue interaction section, but I think this is very much a bouncy castle card that sometimes you
+51:2651 minutes, 26 secondswill use the top ability on. And even there, personally, I I loathe blue. I just hate it so much. Like, I'm willing to do it on counter spell because
+51:3351 minutes, 33 secondscounter spell is such like a nostalgic card and it always works if you can make it happen. This doesn't always work. Um, I'll tell you, I also played with it for a while and it had the same a similar
+51:4251 minutes, 42 secondsissue as a lot of these cards of like just not getting taken very highly, not getting prioritized.
+51:4651 minutes, 46 secondsAnd if you really want this effect, this town ain't big enough is kind of the gold standard of of that effect. Yeah.
+51:5151 minutes, 51 secondsWhere I'm getting more excited about this is again if we if you're trying to make an enchantments module of some kind work in your environment, [clears throat] you want to signal that that's happening, then I think that this makes some sense. But I think I would
+51:5951 minutes, 59 secondsprobably just put this at D+. It's a very cool card, but I don't really think there's a great reason to include it in most cubes right now.
+52:0452 minutes, 4 secondsYeah, it was super fun. We had it around for quite a while after Dusorn dropped and uh you know, we scaled back the pixie dilemma of like we had too much
+52:1352 minutes, 13 secondsPixie stuff, we scaled back. Somehow we ended up with more Pixie stuff again. We scale back. Like the pixie stuff just is always creeping back in at all times. You have to be vigilant.
+52:2252 minutes, 22 secondsYeah. Well, it's because they keep printing more of them. They're really good and they're they're honestly fun to play. They just, you know, eventually it gets miserable to play.
+52:2852 minutes, 28 secondsNot so fun to play against. Yeah, that's the problem.
+52:2952 minutes, 29 secondsWell, when when when your when your counter spells are becoming pixie cards, it's like, okay, okay, cool.
+52:3452 minutes, 34 secondsYeah. When do we when do we get counter spell, but it's just a permanent. It's like ETB counter target spell, but an artifact or something like that. Like, oh man.
+52:4252 minutes, 42 secondsUh, probably sooner than later. Hopefully. Yeah.
+52:4552 minutes, 45 secondsUh we say the nay is one in a blue for an arcane instant. Uh with teamwork two.
+52:5152 minutes, 51 secondsThat means as an additional cost, you can tap any number of creatures with power two or more. And then this is a quench that uh upgrades into a double
+52:5852 minutes, 58 secondsquench. It counters unless your opponent pays four if you use the teamwork cost.
+53:0353 minutes, 3 secondsIf you're a careful if you're a careful listener, you might notice that I foreshadowed this [laughter] perhaps a couple of cards ago.
+53:0953 minutes, 9 secondsI love I love these days because I have we both are playing it in our cubes. I love like the the quench check that you do when you're playing into open blue mana and you're like, "Okay, I have
+53:1753 minutes, 17 secondstwo." And right as you're casting it, somebody on the line is like, "We save the day." [laughter] You get owned. It's like uh yeah, you got to be careful. You got to be
+53:2653 minutes, 26 secondscareful. Um I I thought this actually this is played pretty well, I think. Um uh especially like, you know, the more vigilance that you have access to. And there's a couple different vigilance two
+53:3353 minutes, 33 secondsdrops that work nicely with this like or vigilance cards. Um Knowledge Seeker is one that I've been playing with recently. The uh the Saka is the two
+53:4153 minutes, 41 secondsfour with vigilance. Like the more you compare this with vigilance is nice. But yeah, this just tends to work like a lot for quench. I like it. Solid.
+53:4853 minutes, 48 secondsB probably still. I don't think it gets up to A, but um you know, maybe even high B.
+53:5253 minutes, 52 secondsYeah. I mean, this is the one that like obsoleted make disappear. It's like, oh, I just have to tap my dude. I don't have to sacrifice. Like that's great.
+53:5853 minutes, 58 secondsI say I think I think at this point I like this better than counter spell.
+54:0254 minutes, 2 secondsI I I do too. And that's what I was saying about counter spell, which I know is like that that probably is just controversial. Like that's got to be just like controversial statement, but I
+54:1054 minutes, 10 secondswould back that up. Um, I think it will counter the thing you need to counter more often because it costs one to blue then double blue. I think that's at the very least it's in like the same tier. It is not in the lower tier.
+54:2154 minutes, 21 secondsYeah. This card plays really well with Rogue specifically because Warler Rogue gives you the two dudes and then you can tap the Wler Rogue because you're never
+54:2854 minutes, 28 secondsattacking with it anyways to uh to pay for this. So that's kind of nice.
+54:3254 minutes, 32 secondsAll right. Lofty Denial is one in a blue for an instant. This one counters unless its controller pays one. If you control a creature with flying, it counters
+54:4054 minutes, 40 secondsunless your controller it's controller pays four instead. So it becomes the gap between uh bad force spike to mega mana
+54:4954 minutes, 49 secondsleak is like pretty wild. Like if you're playing with spy glass sirens and stuff like that, this gets a lot better.
+54:5554 minutes, 55 secondsI think if this was quenched and upgraded, it would just be incredible.
+54:5954 minutes, 59 secondsBut as it is, it's it's kind of hard. I used to I I used to play in constructed.
+55:0255 minutes, 2 secondsI had a super budget like Sprite Dragon uh deck that I played at one point in standard using this card. So, it was just like it count it counters everything even just
+55:1055 minutes, 10 secondsYeah, the problem is it's kind of a blue white gold card. Like I think the the cube equity argument for this is pretty low. Like you're putting this in. It's it's just a gold card. It's only getting played in blue and blue drafters are
+55:1955 minutes, 19 secondsgoing to love it. They're going to get on the wheel and you know, [clears throat] do you really need to to use your mono colored section on this? I would say it's like a you know, low C.
+55:2655 minutes, 26 secondsUm it's it's solid card, but you know, it has to be getting played in a very specific lane. I don't love I I also think you you it doesn't really make sense to have this and then also like manually you can remman stuff anyway.
+55:3655 minutes, 36 secondsLike you would need to not be playing with that stuff anyway where it's just like oh I could just be putting this in any deck. So yeah, agreed.
+55:4255 minutes, 42 secondsUh exclude is up next. It's two in a blue uh instant counter target creature spell and draw a card. So a more
+Chapter 8: Three-mana counter spell fatigue
+55:5055 minutes, 50 secondsexpensive essence scatter, but it replaces itself and therefore you know is a much more interesting discuss 24
+55:5855 minutes, 58 secondscubes. Um, I will tell you that uh in my most recent update, I asked this card. I could have I could have put this actually in our year-end review as like
+56:0656 minutes, 6 secondsa card you had to put down. I wasn't thinking about this one. Um, my current feeling and and we're getting into three mana counters right now. So, I'm just going to spoil this a little bit. Um, my
+56:1456 minutes, 14 secondscurrent feeling is that three mana counters are just not playable in the current power level of my cube and y'all's cube even. I just don't think
+56:2156 minutes, 21 secondsthree mana counters work at all. um the the creatures that cost three mana up are giving you too much value to then
+56:2856 minutes, 28 secondstry to to uh you know use this as your stop gap. It's like no no no you got to be trading for less mana. Um you know the the situations that you're not going
+56:3756 minutes, 37 secondsto have this in your hand and they're going to get their creature through anyways and then oh now you top deck this. You need these cards to be extremely extremely powerful if they're going to cost three or more. And I just don't think any of the three mana
+56:4556 minutes, 45 secondscounters we have right now are powerful enough to make up for the downside of when they don't work, when you can't leave up the mana, when your opponent got in way underneath them, etc., etc. I
+56:5456 minutes, 54 secondsI'm largely off three mana counter spells. I think this one might be the best, maybe, but uh I don't really think it matters anymore. I think they're all pretty bad.
+57:0057 minutesWe've uh we've played and cut this from uh both of our cubes at various points because it was historically very strong against green decks. And so like when
+57:0957 minutes, 9 secondsgreen was good, it was a way to kind of keep it in check. and when green was bad, which was more often uh for a while, it was a way that to to just break their back. Um that being said,
+57:1857 minutes, 18 secondsthe tools that we've gotten since then, like since when we were bouncing this in and out, I think, have just uh also the green argument I think is totally broken down because yes, it's
+57:2757 minutes, 27 secondstrue that this is good against God. But the problem, the reason why green is so good right now is that green has good two drops and good three drops, and you
+57:3457 minutes, 34 secondshave to deal with those cards. You It's not like, oh, I don't need to worry about green's ramping things and I can just hold up my exclude for the big top end threat they have. No, no. Everything they play from turn two to turn four
+57:4357 minutes, 43 secondsneeds to be dealt with. You don't have the time or the situation where you can just be like, "Don't worry about that.
+57:4757 minutes, 47 secondsI'll leave up exclude." So, I think this is like an on the-play card exclusively.
+57:5057 minutes, 50 secondsI think basically all the three-minute cards, three mana counters are only cards I'm interested in on the play at all. Um, but even then, I just I'm just kind of off them all to be honest. So, I
+57:5857 minutes, 58 secondsI think I'm not going to give them all D's or anything because I think there are slower environments. There are situations where these could work, but I'm not going to give a single one a B.
+58:0558 minutes, 5 secondsI just don't think you can justify these in the average cube anymore.
+58:0858 minutes, 8 secondsUh yeah, there there is one on the list that we're still playing that I I do I like it. I I think it's a feel-good kind of card. I don't know if I'd advocate
+58:1658 minutes, 16 secondsfor it super super highly these days, but one of the reasons um I do agree with, you know, you just don't need to bog down with a bunch of cancel
+58:2358 minutes, 23 secondsvariants, even if they have like decent upside on them, is uh look at some of the cards we just looked at. Um you know, we say the nay lose focus. These
+58:3258 minutes, 32 secondsare cards that scale into being and three mana counter spells or even cheaper catch all counter spells anyway.
+58:3858 minutes, 38 secondsSo you get to kind of concentrate your counter spells at the low end. Catch all that cheap stuff and then they scale against the late game stuff anyway. So
+58:4658 minutes, 46 secondsyou just don't need three mana counter spells if all they're going to do is you know one for one. Obviously exclude is like counter thing can trip. If you're
+58:5358 minutes, 53 secondsat par or whatever and you hit something with it, it can be powerful. Um, but you know, it feels pretty miserable when your opponent is on the play, plays
+59:0159 minutes, 1 secondtheir three drop, and then like, god forbid, their four drop is like actually trumpet and herd or something that this doesn't get anyway. So, um, I don't straight see these days,
+59:0959 minutes, 9 secondshonestly. I was going to say it's complain.
+59:1159 minutes, 11 secondsIt's it's clearly not a D. When this connects, like it is a strong card.
+59:1559 minutes, 15 secondsUm, but it's also not like super powerful because there's too many cases where it goes wrong or just doesn't do what you need it to do. Agreed.
+59:2259 minutes, 22 secondsUh, Confounding Riddle. This is the type of counter spell that I'm just kind of like off of completely. these days. It's It's two in a blue instant. Uh look at the you choose one, look at the top
+59:3159 minutes, 31 secondsfour, put a card in your hand and the rest in the graveyard or counter a target spell unless it's controller pays four. Um this to me like you just have
+59:3859 minutes, 38 secondsto use it as a counter spell more often than not ends up being three mana cancel.
+59:4259 minutes, 42 secondsYeah, neither of these modes. It's like an impulse on one side that also fills the yard. Okay, that's still not worth more than two mana. Then the other side is also not worth more than two mana. So
+59:5059 minutes, 50 secondsyou're spending three mana for a two mana spell modality is not worth it. I would just give this a D.
+59:5559 minutes, 55 secondsGraveyard [clears throat] cube only type.
+59:5659 minutes, 56 secondsYeah. Yeah, absolutely. And again, the slower your environment is in general, all these three mana, three-minute counters will get better. I just don't think the average cube cares about this stuff anymore.
+1:00:041 hour, 4 secondsYep. Uh tell, do you want to take this name again? You you did it in the the review.
+1:00:081 hour, 8 secondsUh all right. So, I'm going to attempt to read this. It is Confosticate. Not Not Con. I don't remember what I called
+1:00:171 hour, 17 secondsit last time. Was it uh Anyways, Confusticate and Bother. Nice. You did it. I got it this time. Right. Confuscate and be bother these dwarves.
+1:00:251 hour, 25 secondsWhy don't they come on? Come and lend a hand. So So it's it's kind of like you're cursing them. Confuscate and be bother these dwarfs. Confuscate and be bothered. Screw screw them. There you go.
+1:00:341 hour, 34 secondsUh two two in a blue instant counter spell unless it's controller pays four or two cards, discard a card. Pretty much the same concept as the last card.
+1:00:431 hour, 43 secondsAnd this was floating around on the tier list already from a more recent review.
+1:00:471 hour, 47 secondsI would even we gave a C minus. I think this is just the range spell. Yeah, I do think it's still better than the other uh than Confounding Riddle just because, you know, it triggers draw two, draw
+1:00:551 hour, 55 secondsthree synergies, it triggers uh discard synergies, could be a reanimator, uh discard outlet, that sort of thing.
+1:01:001 hour, 1 minuteThere's more synergies with it, but still like pretty narrow.
+1:01:031 hour, 1 minute, 3 secondsYep. Sure. Yeah. Uh refute one blue counter a spell, draw a card, discard a card. The goat.
+1:01:091 hour, 1 minute, 9 secondsYeah, this card was like the best common in Foundations.
+1:01:121 hour, 1 minute, 12 secondsIt was very good in Foundations. It's great. It is very good in Foundations. Yeah.
+1:01:151 hour, 1 minute, 15 secondsBut cancel, but Foundations is a terrible set with a bunch of weak [laughter] hearts. So, who cares?
+1:01:211 hour, 1 minute, 21 secondsI mean, you know, again, this is just poster child for me of like, don't play cancels. Don't play cancels. Play, if you're going to play three counters, have them be very, very highly castable.
+1:01:281 hour, 1 minute, 28 secondsAnd even then, I would suggest just don't play three counters anymore. Okay. What if your cancel made a one-1?
+1:01:331 hour, 1 minute, 33 seconds[laughter]
+1:01:331 hour, 1 minute, 33 secondsYeah, I wonder uh you know, your logic applies to this one. It's uh Saramon's trickery, one blue instant counter spell, and a mass orcs one create a 1-1 token essentially.
+1:01:431 hour, 1 minute, 43 secondsYeah, it's definitely better than than I think all the other three minute counters other than uh the first one we were talking about. um exclude, but I
+1:01:511 hour, 1 minute, 51 secondsdon't think it gets above exclude. I would have this similarly C. I think basically just a C. Like again, I the threeminute counters are not great, but yeah, if your environment is slow, I
+1:01:591 hour, 1 minute, 59 secondswould much rather have Actually, this isn't really technically a creature because you're never playing this on curve. So, I I guess you can count this as not a creature. Um but yeah, it's always going to be better to make power
+1:02:071 hour, 2 minutes, 7 secondsand toughness than do any of the other things on this. So, so yeah, but still three minute counter. Fun fact about Sarman's Trickery Teld might remember that uh Jake Divergan is actually
+1:02:161 hour, 2 minutes, 16 secondsresponsible for the existence of this card because we we when we first kicked off the podcast a long long long ago we
+1:02:231 hour, 2 minutes, 23 secondscomplained about blue so hard right before Lord of the Rings uh released and then they released uh Stern Golden and Solomon's trickery. It was basically
+1:02:321 hour, 2 minutes, 32 secondsstuff we had asked for. It's like okay we'll get uh Swallowed by Leviathan. This is the card I was referring to. I just think this is a fun card to play with and a
+1:02:391 hour, 2 minutes, 39 secondsfun card to cast. It's also not blue blue, so it gets a tiny little bit of a pass for me, but it is still three mana, one for one counter spell. It's two in a
+1:02:461 hour, 2 minutes, 46 secondsblue instant counter target spell, then surveil two, and if the chosen spell, sorry, surveil two, then counter the
+1:02:541 hour, 2 minutes, 54 secondschosen spell, unless his controller pays one for each card in your graveyard.
+1:02:591 hour, 2 minutes, 59 secondsYeah, this another one just I had it in my queue for a while. I actually I had I put it in my cube because of y'all's cube and I saw it be you know pretty good a couple times in y'all's cube like
+1:03:071 hour, 3 minutes, 7 secondsI'll give it a try and you know it stats in Final Fantasy were pretty good and people just weren't taking it and when they were playing it it was bad. So it's like you know what I just see this I
+1:03:151 hour, 3 minutes, 15 secondsjust saw it over and over again. I saw a very clear pattern with the three mana counter spells that in general people are not taking them very highly and they're performing pretty poorly and I'm
+1:03:231 hour, 3 minutes, 23 secondsjust kind of off now. So yeah, I agree with you. It's a cool card. I think maybe this also can get like CC minus for me. Um, maybe it's one of the better three mana counter spells, but I don't
+1:03:311 hour, 3 minutes, 31 secondsthink I like it more than trickery. I don't think I like it more than exclude.
+1:03:341 hour, 3 minutes, 34 secondsSo, you know, it highest for me would be like a C, but maybe C minus.
+1:03:391 hour, 3 minutes, 39 secondsBut I agree. It's cool. It's cool. It's just three mana counter spell. I'm just off of it.
+1:03:421 hour, 3 minutes, 42 secondsYeah, I think it plays fairly well. Um, but it it is it's three mana to, you know, hit a card on the stack. If you're dying, it's not going to do that much
+1:03:501 hour, 3 minutes, 50 secondsfor you. And it it's like it counters like 95% of spells. There are times where this actually doesn't counter something even with the survey. The
+1:03:581 hour, 3 minutes, 58 secondsawkward thing is occasionally you get in those spots where you have to like bend a good card or two good cards in order to uh to get the number high enough to counter your opponent's spell and that always feels really bad.
+1:04:071 hour, 4 minutes, 7 secondsYeah. But I do like this card.
+1:04:081 hour, 4 minutes, 8 secondsIt It's a fun I think it's a fun card to play with. Um amazing acrobatics is one blue blue for an instant. Choose one or both counter target spell and or tap one
+1:04:181 hour, 4 minutes, 18 secondsor two target creatures. I So I played more Spider-Man than probably 99% of other humans. I thought this was an extremely fun card to have in a really
+1:04:261 hour, 4 minutes, 26 secondsterrible format because you you have to you really do have to do like mental gymnastics where you know it's like
+1:04:331 hour, 4 minutes, 33 secondsyou're trained to cast stuff in your post combat or like there's situations where it's like I need to cast this
+1:04:401 hour, 4 minutes, 40 secondsthing. I need to cast a removal spell to try to get in for the attack this turn, but I know Amazing Acrobatics is in the format and I know there's only seven
+1:04:491 hour, 4 minutes, 49 secondscards in this format. So there's good chance that they have Amazing Acrobatics. But if I cast the spell pre- combat, they're going to tap down my attackers and counter my spell. So, a
+1:04:571 hour, 4 minutes, 57 secondslot of times you would have to just like kind of weigh the risks of um you know, am am I supposed to just like get got by this or am I supposed to just have a
+1:05:051 hour, 5 minutes, 5 secondssubpar attack this turn, cast spell main. Uh this card sucks for cube though. So yeah, it was it was and it was good by the way in like the stats on it were
+1:05:121 hour, 5 minutes, 12 secondsgood in retail, but I think ultimately yeah hard to get it out of the D range.
+1:05:151 hour, 5 minutes, 15 secondsI' I'd have a D run D+ fun design for a bad card unfortunately. Uh, Stinkipate
+1:05:221 hour, 5 minutes, 22 secondsis X blue. [laughter] There, there we go again with the X blue. Um, instant counter target spell unless its controller pays X and it exiles uh, the spell if it's countered this way.
+1:05:331 hour, 5 minutes, 33 secondsWe talked about condescend already.
+1:05:341 hour, 5 minutes, 34 secondsSyncopate is worse. Easy enough. After like going through all this, I think I I've got to move the condescend down to a D though. I'm sorry. Like this is just
+1:05:411 hour, 5 minutes, 41 secondsnot condescend is not a good card. Uh, I'm okay, I guess, leaving days and sensor at D+, but I don't even feel very strongly about these. I could even see essence scatter and negate maybe coming
+1:05:491 hour, 5 minutes, 49 secondsup to D+ because these are least playable cards in some context and they're simple. I I have a hard time imagining it with days and sensor to be
+1:05:581 hour, 5 minutes, 58 secondshonest, but okay. Um I'm not fighting you on sync. Nobody's going to fight you on syncopate.
+1:06:031 hour, 6 minutes, 3 secondsAll right, good. [laughter] Let's get back.
+1:06:041 hour, 6 minutes, 4 secondsI was going to say it looked like force of will is coming up next. Like what's going on there? All right, we're out of counter spells. Counter spells are finally done.
+Chapter 9: Bounce spell overview
+1:06:101 hour, 6 minutes, 10 secondsAll right, now we get to do 50,000 bounce spells. [laughter] Um this town ain't big enough. four in a blue for an instant. Uh, cost three less
+1:06:191 hour, 6 minutes, 19 secondsto cast if it targets a permanent you control and it returns up to two target non-land permanence to its owner's hands. Band banned and standard, right?
+1:06:291 hour, 6 minutes, 29 secondsBusted card. Busted card, dude. This card is awesome. I mean, I don't think it's quite as good as another one we're about to talk about um that does this, you know, it goes in the simmer lane,
+1:06:371 hour, 6 minutes, 37 secondsbut this card is really good. Really good card. One of those better cards. Yeah, really, really powerful card.
+1:06:401 hour, 6 minutes, 40 secondsAlso, I think I'm one of like the five people on the planet who really likes OTJ's flavor. So, it's a really really cool flavor as well. You know, cool uh reference to the old old western movies.
+1:06:501 hour, 6 minutes, 50 secondsI'm trying to say a I think again this isn't quite best in class. This isn't isn't quite um the card we're going to talk about soon, but I think this should be in every cube.
+1:06:581 hour, 6 minutes, 58 secondsDo you think maybe it's worth uh it's in 37 cubes, so we don't need to explain that much, but all we said about the card is it's busted and move on, right?
+1:07:061 hour, 7 minutes, 6 secondsLet's explain why this card is busted for someone who's like uh it's busted because you go um bounce your opponent's token, return your
+1:07:151 hour, 7 minutes, 15 secondsNowhere to run to your hand and kill their then recast nowhere to run and in total you've spent four mana and one card to kill their two cards. That's it.
+1:07:231 hour, 7 minutes, 23 secondsThat's the whole thing. It's just like the, you know, or you return any number of things to your hand that are value providing while also either slowing your opponent down or killing their tokens.
+1:07:311 hour, 7 minutes, 31 secondsUm, this is like serious board impact for blue. As long as you're playing it alongside permanent spells that kill things. That's the number one thing I
+1:07:391 hour, 7 minutes, 39 secondswant with this. But or cryen relic and you're just drawing infinite cards, that also works.
+1:07:421 hour, 7 minutes, 42 secondsYou you almost never want to use this to bounce two of your opponent's cards because you really want this to be a two mana card, but it does occasionally come up where you'll you'll do that. Um, one
+1:07:501 hour, 7 minutes, 50 secondsother thing too is this card has a a particularly powerful interaction with cards like uh I guess it'd be like Kishra Trollwler would be the kind of card that comes to mind there of like
+1:07:591 hour, 7 minutes, 59 secondsyou could you sometimes see these patterns of like okay I'm going to play you know this card buys back my this hit town and then this town buys this card back and I bounce one of your things and
+1:08:071 hour, 8 minutes, 7 secondsyou know it's not quite a lock but it is quite lockish lock adjacent also it's a five mana spell that doesn't cost five mana often which is important for things like spear foes of Spider-Man and the like.
+1:08:171 hour, 8 minutes, 17 secondsUm, yeah, just an awesome to me. This is like, you know, people that are stuck in the the I, you know, I prefer playing with cards only from 2014 and before.
+1:08:261 hour, 8 minutes, 26 secondsYou're just missing out on cards like this that are powerful and very cool and very fiddly and lots you can do with them. You know, I think this card is awesome. I I would even go like A+. I think this card is very good. Very cool.
+1:08:361 hour, 8 minutes, 36 secondsAnd I'm not making that up, right? This card was banned instead.
+1:08:391 hour, 8 minutes, 39 secondsI believe it was banned. And hilariously, I think it was terrible in OTJ. again like in the the the history of the bouncy castle um white and blue things is that they're almost never good
+1:08:471 hour, 8 minutes, 47 secondsin retail and this was not good in retail.
+1:08:491 hour, 8 minutes, 49 secondsThe set the set that gave us the unplayable nurturing pixie and limited as well. Yep. Yeah.
+1:08:531 hour, 8 minutes, 53 secondsUm run away together. So this is kind of like the progenitor of the card we were just talking about. It's one in a blue for an instant. Choose two creatures controlled by different players and return them to their owner's hands.
+1:09:021 hour, 9 minutes, 2 secondsUnfortunately, this plays out like a much less flexible version of this town ain't big enough. And this card was good in Eldrain and has appeared in multiple
+1:09:101 hour, 9 minutes, 10 secondsformats since. It was in Bloomberg and something else and it was like really bad in the other times that it's come back.
+1:09:151 hour, 9 minutes, 15 secondsThis one can't bounce or nowhere to run, so I don't I don't really care. Um, also, if you're going to be on this, uh, there's a better version of this card called Tales of Turnville. Is that the
+1:09:241 hour, 9 minutes, 24 secondsname of the Tweil? Yeah. Um, [laughter] Tales of Two and Vevil is an absolutely disgustingly broken alchemy card that's just like run away together on like it's ridiculous.
+1:09:341 hour, 9 minutes, 34 secondsIt makes the thing that you bounce back cheaper every time you bounce it back.
+1:09:371 hour, 9 minutes, 37 secondsAnd the thing your opponent bounces back, I think, gets more expensive.
+1:09:391 hour, 9 minutes, 39 secondsYeah, it gets much more expensive. It's just completely utterly broken. So, the reason why this was good in Eldrain is because there was a one mana creature, a one mana blue creature that
+1:09:481 hour, 9 minutes, 48 secondshad a lot of value to to recast. Um, that's the secret keeper.
+1:09:511 hour, 9 minutes, 51 secondsYeah, secret keeper. And that that's what you need with this card. I think you need specifically one mana creatures in your own deck that you you actively want to be casting over and over again.
+1:09:581 hour, 9 minutes, 58 secondsThere's very few of those in cube. like maybe the inspectors, but that's, you know, there's spy, you know, uh, spy glass siren, but very, very few of those. I think that ultimately this card
+1:10:071 hour, 10 minutes, 7 secondsis these days probably not worth running, but if you like it, then yeah, pair it with one mana value creatures for sure.
+1:10:111 hour, 10 minutes, 11 secondsYeah. And part of that, too, was uh, Eldrain was a quick draft set. Uh, and that was you could get like infinite secret keepers. So, the the format the
+1:10:191 hour, 10 minutes, 19 secondsformat's really messed up. Even after they got it back on premier, that that deck is still really good. It just was completely busted the first time.
+1:10:251 hour, 10 minutes, 25 secondsLiterally, when I was building out my decks in that format, you're I was counting my cards, counting the number of mills I had in my deck. And then Run away Together counted as an extra four
+1:10:331 hour, 10 minutes, 33 secondsmills because you could bounce your own secret keeper back to your hand. So, it's like you just had to count up to like 30. You need to be able to mail 30 cards total with your deck. And Runaway Together was very disgusting time in arena history.
+1:10:421 hour, 10 minutes, 42 secondsYeah, that was that was quite the format. Um, okay, Ether. It's It's finally time.
+1:10:461 hour, 10 minutes, 46 secondsThe whole reason we've been doing these tier listes is so that I could take a fat dump on Etherize because Jesus Christ, this card sucks. People all [laughter] the time, like every time, read the card. Read the car.
+1:10:571 hour, 10 minutes, 57 secondsNo, no, I will not read [laughter] the card. People are like, think of the podcast listeners.
+1:11:021 hour, 11 minutes, 2 secondsPeople are like, "Have you considered Have you considered Etherize?" And I'm like, "No." Hey, 16 people are playing it, so we need to talk to them about it.
+1:11:091 hour, 11 minutes, 9 secondsYeah. Okay. Etherize. Three in a blue.
+1:11:121 hour, 11 minutes, 12 secondsInstant return all attacking creatures to their owner's hands. Okay, I get it.
+1:11:171 hour, 11 minutes, 17 secondsI know why you like this card. because your opponent's gonna attack you with seven things and you're gonna bounce them all back to their hand. What if
+1:11:241 hour, 11 minutes, 24 secondsyou're attacking? What if you're the one attacking? First off, it does nothing.
+1:11:281 hour, 11 minutes, 28 secondsIt's a blank. It's You get to recast all your creatures.
+1:11:321 hour, 11 minutes, 32 secondsWhat [laughter] if What if your opponent What if your opponent attacks you with one thing?
+1:11:351 hour, 11 minutes, 35 secondsWhat if the one thing they attack you with is a value creature?
+1:11:371 hour, 11 minutes, 37 secondsOh, yeah. What if your opponent attacks you with a a justice and a nurturing pixie? Well, you got to etherize that [laughter] back to their hand. This card is this this would be the most dminusy
+1:11:461 hour, 11 minutes, 46 secondsDminus I ever give. I mean, okay, please can you can you like validate me here? Like this card was in Foundations.
+1:11:541 hour, 11 minutes, 54 secondsIt was Please tell me it was not like Oh, no, no. Um, well, okay, Tel, do you give your opinion first and then I'll tell you what the stats are.
+1:12:011 hour, 12 minutes, 1 secondYeah, I [laughter] I think this card is uh quite bad generally speaking. Uh, if your opponent is attacking you with all nonvalue generating three plus card mana
+1:12:091 hour, 12 minutes, 9 secondscards, I mean, I'm sure there's something there. Um, also, it's very very funny in commander when you cast this on your opponent's crater hoof behemoth uh turn. Um, however, generally
+1:12:181 hour, 12 minutes, 18 secondsspeaking, I don't I don't think this card is good, but I imagine there's a high ceiling that people remember the times where you just blow your opponent out, and it probably feels really good
+1:12:261 hour, 12 minutes, 26 secondsto do that. But that that is a that is not a consistent way of of grading a card. This card was an A minus in Foundations.
+1:12:331 hour, 12 minutes, 33 secondsNo, get [laughter] it. It was one of the worst cards. It was one of the worst cards in Foundations. Yeah, this card is
+1:12:411 hour, 12 minutes, 41 secondsterrible. It's really bad. This is this is Marshall Sutcliff's entire career has been dedicated [laughter] to making you not play cards like this. Like give the man some,
+1:12:491 hour, 12 minutes, 49 secondsyou know, the only thing I'll say is uh it's it might be decent against like [clears throat] go wide, especially token go wide, which means it's a that makes it a sideboard only card. And why
+1:12:581 hour, 12 minutes, 58 secondswould you play with a sideboard only card that's only good against one matchup and it's not even necessarily good against that matchup? It's like good in some situations against that matchup. It's just Yeah. Uh bad card. Bad card.
+1:13:061 hour, 13 minutes, 6 secondsNo, please stop suggesting. I know you come from a place of like love and I appreciate that. But uh into the royal
+1:13:141 hour, 13 minutes, 14 secondsand this is a standin for blink of an eye as well. They're the same exact card. In fact, I think there's even a third version of this. There's a lot of versions of this card.
+Chapter 10: Efficient bounce spells
+1:13:201 hour, 13 minutes, 20 secondsUm one in a blue instant return target non-land permanent to its owner's hand.
+1:13:251 hour, 13 minutes, 25 secondsUh kicker cost of one in a blue that lets you draw a card. So for four mana bounce and draw a card.
+1:13:291 hour, 13 minutes, 29 secondsWould you believe me if I told you this card used to be a very powerful and popular standard card?
+1:13:331 hour, 13 minutes, 33 secondsIt's played I mean it's played a lot in peasant. Like I I I aggregated a couple of the you know functional reprint versions of this into the 21 cube count
+1:13:411 hour, 13 minutes, 41 secondsbut um this is played a lot and there was a time yeah where even in limited it had good you know in general it was thought of as being a good card. I think
+1:13:491 hour, 13 minutes, 49 secondsfour mana to bounce a thing and draw a card can still be solid in retail but it can't not four mana to to bounce draw is not good enough in peasant and I think
+1:13:561 hour, 13 minutes, 56 secondstwo I think this is bad modality isn't real modality neither side of this card is a is a card I'm interested in. No, very clean design of a card. Kicker
+1:14:051 hour, 14 minutes, 5 secondskicker draw a card on top of your effect, right? Like um but yeah, that time has not been kind to this sort of card.
+1:14:121 hour, 14 minutes, 12 secondsI think like D plus like Yeah, it it still does a thing. We're going to talk about other versions of kind of this bounce and draw um concept and I
+1:14:191 hour, 14 minutes, 19 secondsjust uh yeah, very little interest for me.
+1:14:221 hour, 14 minutes, 22 secondsYeah, the problem the proliferation of like powerful mana wars is just like I can get on board that that's draw a
+1:14:291 hour, 14 minutes, 29 secondscard, right? And then sure. Yeah, we we should talk about that. Yes, it is very much that the fact that you can play three mana for a three
+1:14:361 hour, 14 minutes, 36 secondsthree for a 32 or a two two flyer or whatever that have other upsides and bounce things just makes these cards not worth it anymore.
+1:14:431 hour, 14 minutes, 43 secondsYeah. Uh repeal blue X for an instant return. Target non land permanent with mana value X to its owner's hand and draw a card.
+1:14:521 hour, 14 minutes, 52 secondsVery similar.
+1:14:531 hour, 14 minutes, 53 secondsPeople People like love and fawn over this card and again it's like I don't quite understand it. the um I I get like one mana, kill a token, draw card.
+1:15:021 hour, 15 minutes, 2 secondsThat's good. That's really I think that's really good. Yeah. Yeah, that is solid.
+1:15:051 hour, 15 minutes, 5 secondsUm that being said, sometimes you have to pay mana for this card and that really sucks.
+1:15:101 hour, 15 minutes, 10 secondsYeah, if you're if you have to target their real thing. I think like basically I view this as either killer token for one mana or bounce their two drop for three mana and you you've kind of gotten
+1:15:181 hour, 15 minutes, 18 secondsa little bit of a discount on the end of the royal, but again difficult to justify versus creatures that do this thing. I think those cards are just better. I think if you're running like
+1:15:261 hour, 15 minutes, 26 secondsan instance and sorceries matters theme, this, you know, and you're also making tokens with those instance and sorceries, then this starts to get a little bit more interesting. I could
+1:15:341 hour, 15 minutes, 34 secondsmaybe get up to C minus with this just because of that one mode of one mana, killer token, draw card, I think, is actually pretty good. Yeah.
+1:15:411 hour, 15 minutes, 41 secondsUh yeah, we we got this from some sort of anthology or something and never really looked at it too too hard.
+1:15:471 hour, 15 minutes, 47 secondsYeah, I'm kind of okay at best. Yeah.
+1:15:501 hour, 15 minutes, 50 secondsBoomerang basics. Uh blue for a lesson sorcery. But by the way, lesson cracks this card in half if that matters for you. Uh, return target non-land
+1:15:591 hour, 15 minutes, 59 secondspermanent to its owner's hand. If you control debt permanent, draw [clears throat] a card. I still treat this like blue draw two cards. This card is
+1:16:071 hour, 16 minutes, 7 secondsIs this card also banned in standard? Am I Stormchaser's talent I think got banned for the sins of boomerang basics?
+1:16:161 hour, 16 minutes, 16 seconds[laughter]
+1:16:171 hour, 16 minutes, 17 secondsAlso, also academic dispute just got banned in Pioneer partially because of the existence of this card. Yeah, this card is incredibly strong. Now,
+1:16:251 hour, 16 minutes, 25 secondsthat being said, um if you haven't played this card and you are thinking of it as a bounce for your opponent's creatures, it is it is not that. This is a nurturing pixie that draws a card instead of giving you a two flyer.
+1:16:351 hour, 16 minutes, 35 secondsYeah, it's it's a Yeah, that is true.
+1:16:371 hour, 16 minutes, 37 secondsAnd but it has the upside of occasionally being able to bounce your opponent's tokens or whatever in those situations. And that that can come up.
+1:16:431 hour, 16 minutes, 43 secondsUm but yeah, this to me is one of the best blue blue cards for peasant ever printed at this point. Uh, I have like shifted away because we were talking
+1:16:511 hour, 16 minutes, 51 secondsabout before with like pixie maximing becoming too much of a thing this year and it just kind of always creeping in.
+1:16:561 hour, 16 minutes, 56 secondsI have tried to scale back significantly on the pixies in white and I'm trying to be like, okay, blue gets to be the pixie color. Um, and I'm I'm interested in
+1:17:041 hour, 17 minutes, 4 secondsthat, you know, approach. This to me is the best the best blue pixie card. I think I even like it more than share soldier, but they're they're kind of neck and neck for me. Um, but yeah, I
+1:17:111 hour, 17 minutes, 11 secondsthink this card is irreplaceable. Really really strong. Yeah, it's also I mean if you are playing with lesson learn I think it's the strongest lesson that that you can have or maybe like crack
+1:17:191 hour, 17 minutes, 19 secondsand earth technique getting to demonic tutor this card is seems completely egregious.
+1:17:231 hour, 17 minutes, 23 secondsMicromancer for this card also quite nice. Yeah.
+1:17:251 hour, 17 minutes, 25 secondsParticularly like if you play uh what's the white one that's a creature um symbology professor. Yeah.
+1:17:301 hour, 17 minutes, 30 secondsUh and then you you you pick this up and then you bount your professor of symbology and play it. Draw a card.
+1:17:351 hour, 17 minutes, 35 secondsKind of wheel spinning but yes that can work. Yeah. Um, can we can we uh tell uh editor tell can you overlay uh old tel
+1:17:431 hour, 17 minutes, 43 secondstalking about why how how why isn't this card an instant in the TLA review? Can you [laughter] throw that on screen? I don't remember that.
+1:17:501 hour, 17 minutes, 50 secondsThose were those were words that I said but we're don't exist. [laughter] But boomerang basics was one of the rare uh Tim dubs where I was like I think this card is like actively amazing. I
+1:17:591 hour, 17 minutes, 59 secondsthink we might have said that in the main wine cube review, not the Look, I'm I'm going to argue every every time we see a creature it's just like what is I always argue they should have flash or be an instant.
+1:18:081 hour, 18 minutes, 8 secondsWell, I think going forward I'm just Yeah, every time we see a a card that's very clearly carved out for the pixie lane, I'm just going to boost it like two grades in my head just because these
+1:18:161 hour, 18 minutes, 16 secondsthese cards underperform in retail. It's just the way it is. But they're so so so good and cute. So yeah.
+1:18:221 hour, 18 minutes, 22 secondsUh Repulse two and a blue for an instant return target creature to its owner's hand and draw a card. This kind of like splitting the difference on like an Into
+1:18:291 hour, 18 minutes, 29 secondsthe Royal where you always get the full effect, but it always costs three mana instead of two or four. Also, again, we have like a white version of this now in the airbending lesson. And it's just
+1:18:391 hour, 18 minutes, 39 secondsfunny to me how I think about all of these different cards that have white versions, and I'm like, is the white version better? Yes, the white version is better, even though they're effectively the same. Why is that? Oh, it's just because white is a better
+1:18:471 hour, 18 minutes, 47 secondscolor than blue in Modern Magic. It it just is. Um, yeah. I This is a is an okay card that I've come off because again, my I I no longer am that excited about three mana interaction in blue.
+1:18:571 hour, 18 minutes, 57 secondsYou just you need your piece your interactive pieces to be cheaper. That's just all it is.
+1:19:001 hour, 19 minutesYeah. I mean, and and again, not to harp on the mana wars too much, but like in order to play non-creature bounce spells, they need to be cheap cards because the creature bounce spells are
+1:19:091 hour, 19 minutes, 9 secondscovering the expensive versions of these effects. Yep. So, again, you can play this card.
+1:19:141 hour, 19 minutes, 14 secondsI don't think it's awful, but I I I think it's pretty low tier these days.
+1:19:171 hour, 19 minutes, 17 secondsEven in a spells lane, the submersible triggers half your spell payoffs, right?
+1:19:211 hour, 19 minutes, 21 secondsSo, um sorry, Repulse is a fine card to cast. It will have an effect on the game. There's just better cards doing the same thing.
+1:19:281 hour, 19 minutes, 28 secondsYep. Uh, Fading Hope is blue for an instant return target creature to its owner's hand if it had mana value three or less scry one. So, this is a strictly
+Chapter 11: Mid-range and utility bounce
+1:19:361 hour, 19 minutes, 36 secondsbetter unsummon. I was talking with Flutter the other day. Um, maybe this is coming off the back of reality fracture, but we were both like, I bet you could
+1:19:431 hour, 19 minutes, 43 secondsput unsummon in like arena powered cube and it would be a good card.
+1:19:481 hour, 19 minutes, 48 secondsYeah, we talked about we talked about the the enchantment unsummon in the blue enchantment section. Talked about how good that card seemed. Just like fresh eyes reading that for the first time.
+1:19:561 hour, 19 minutes, 56 secondsSeal of uh seal of removal. Is that what it's called? Um but yeah, just fresh looking at any one mana bounce bow with fresh eyes, I'm like, "Oh yeah, that card's busted." It's just like these are
+1:20:031 hour, 20 minutes, 3 secondsthese are the if you're if if I can't get a creature attached to my bounce, then make it one mana. That's like kind of what I need. And yeah, I think this card is an S. I think um these again I
+1:20:111 hour, 20 minutes, 11 secondsthink the cards that blue desperately desperately needs the most is pretty reliable one mana interaction. Blue gets cards. It gets to draw cards for free.
+1:20:191 hour, 20 minutes, 19 secondsIt needs ways of interacting for cheap.
+1:20:221 hour, 20 minutes, 22 secondstell you you want S tier for fade and hope for summon plus.
+1:20:261 hour, 20 minutes, 26 secondsI'd be closer to like a range for this card, but I do think it's good. I think I I think she like snap better.
+1:20:321 hour, 20 minutes, 32 secondsYou're probably right that fading hope is better because it's always one. Um I don't know. Like this is a card that it's I've always had the opinion of it's I recognize that it's a really powerful
+1:20:411 hour, 20 minutes, 41 secondsefficient card and it's probably very good. I just never am able to bring myself to draft it in a way that gets into my deck or want to put it in my
+1:20:481 hour, 20 minutes, 48 secondsdeck. It I I know it's good. I just can't bring ever bring myself to put in my deck. Yeah, that's fair.
+1:20:541 hour, 20 minutes, 54 secondsI think I would not that is not a this card problem.
+1:20:571 hour, 20 minutes, 57 secondsI think I would also argue like slightly below S because of cards like B bottomless pool and stuff like that just being like, you know, synergy pieces on top of
+1:21:051 hour, 21 minutes, 5 secondsbounce spells, but uh I do like an unsummon. I've always unsummon was like one of the first cards I just became like attached to.
+1:21:131 hour, 21 minutes, 13 secondsOne mana just is so so important for blue. I think that's and then that's very much I want to I want to make it clear this is something that Flutter really [clears throat] had to convince
+1:21:201 hour, 21 minutes, 20 secondsme of and over time the more I play blue the more I'm like oh yeah so often in these in these games of blue it's like well I could play my draw spell but I
+1:21:271 hour, 21 minutes, 27 secondsthen can't do anything else because I don't have a one minute spell in my hand I have to draw a one spell for this to be a play that I can realistically make and yeah the more one minute interaction
+1:21:351 hour, 21 minutes, 35 secondsyou have the more you can just draw cards which is what blue is best at and this is true of every magic format right the more you play them the more you realize that like when you add cheap cards to your deck it just improves your
+1:21:441 hour, 21 minutes, 44 secondsability especially in cards that trade or in decks that want to trade mana for cards, just being able to then trade your cards to get that mana back is a really nice uh thing to have access to.
+1:21:521 hour, 21 minutes, 52 secondsYep.
+1:21:531 hour, 21 minutes, 53 secondsYep. Uh demon inferior is three in a blue for a sorcery. Cost one less to cast for each card you've drawn this turn and it puts target non-land
+1:22:011 hour, 22 minutes, 1 secondpermanent uh on the owner of target non-land permanent puts it into their library second from the top or on the bottom. And you know, this is a sorcery.
+1:22:111 hour, 22 minutes, 11 secondsIt realistically only costs three mana maximum. often less than that. I'm not a huge fan of this card. Um I think it's totally fine. Like it's a totally fine
+1:22:201 hour, 22 minutes, 20 secondsuh sorcery speed removal spell. Uh what do you guys think?
+1:22:241 hour, 22 minutes, 24 secondsThis card is really strong but a little awkward to use.
+1:22:281 hour, 22 minutes, 28 secondsUm yeah, it's weird because it's kind of a synergy interactive piece, which is not really what I like out of my interaction pieces these days. I kind of want my interaction to largely just
+1:22:361 hour, 22 minutes, 36 secondswork. Um and this one's like, hey, it'll just work as long as you put in some looters in your deck and some draw spells and whatever. It was really good in MH3 and that always has like um you
+1:22:441 hour, 22 minutes, 44 secondsknow a big impact on me when a when a card is really good in the in the most powerful limited format of all time. It makes me more excited about it. Uh I personally I'd say low be high for this.
+1:22:531 hour, 22 minutes, 53 secondsI think that this the fact that this so often can just be a one mana largely kill anything um to me has it it's hard to grade this too low but I I I um I
+1:23:021 hour, 23 minutes, 2 secondswill say that it it gets drafted higher [clears throat] than a lot of the other kind of synergy specific removal spells in my environment. Um, but it's never
+1:23:101 hour, 23 minutes, 10 secondsfelt extremely powerful. It's good with built um, bath song, you know, those are the kinds of cards I really want to combine this with. And that lane hasn't been particularly strong this year for
+1:23:181 hour, 23 minutes, 18 secondsme. And that's kind of coloring my uh, view of this card. But I think, you know, as long as you have looters, as long as you have plenty of draw in your deck, this is going to work pretty well.
+1:23:251 hour, 23 minutes, 25 secondsAnd it it it's solving that same problem that Fading Hope solves of, okay, I can cast my big draw spell because I'm going to have one man uh, interaction after I'm done.
+1:23:341 hour, 23 minutes, 34 secondsSure. Yeah. I would probably go C plus myself. It's not a card I particularly enjoy playing with or drafting very highly.
+1:23:401 hour, 23 minutes, 40 secondsI I I think I'd like I think I'd be in like the low B range, but that's I'm Yeah, I think I'm low be just because of the upside. But I do agree with you,
+1:23:481 hour, 23 minutes, 48 secondsTim, that it's not a card. It's a cool card, but it's not a card that I usually want to play for the reasons you mentioned that it's like kind of a that Dan mentioned that it's kind of a
+1:23:551 hour, 23 minutes, 55 secondssynergy removal spell, which is a little awkward, but it it plays well what blue is really good at doing.
+1:24:001 hour, 24 minutesAnd right now, you know, I've got five different blue two [clears throat] drops that all trigger off drawing extra cards in a turn. So, it's like that blue is is definitely if you're not doing the
+1:24:081 hour, 24 minutes, 8 secondsbouncy castle stuff, I think blue is kind of um heavily about this extra draw theme at the moment.
+1:24:141 hour, 24 minutes, 14 secondsUh into the flood ball, another uh unsummon, strictly better unsummon, though you have to be careful with the way you use it. It's a an instant for
+1:24:211 hour, 24 minutes, 21 secondsblue return target creature an opponent controls to its owner's hand. Uh you can also gift a tapped fish, which means uh
+1:24:281 hour, 24 minutes, 28 secondsyou can give your opponent a one- one blue fish creature token. Uh if you do, then this can return any non-land permanent instead of just a creature. So
+1:24:371 hour, 24 minutes, 37 secondstreat treat it like an unsummon. And if you absolutely must or you get some sort of advantage off of it, you can upgrade it to bouncing non-creatures in exchange for giving your opponent a one.
+1:24:461 hour, 24 minutes, 46 secondsYeah, the fact that it only hits your opponent's stuff doesn't make this exactly strictly better unsummon, but I think it's like strictly more interesting unsummon. Maybe.
+1:24:521 hour, 24 minutes, 52 secondsOh yeah. Yeah. This this cannot unseen your own stuff. Sorry. This is not a strictly better unsummon.
+1:24:571 hour, 24 minutes, 57 secondsNo. Um what's a highly played savior card though? Yeah, but I think in part because of Yeah. its ability to scale up and what it, you know, what it's dealing
+1:25:051 hour, 25 minutes, 5 secondswith, especially C. Yeah. And I just I just don't know if the argument makes nearly as much sense for Peasant. Like giving your opponent a fish is just such a high cost. And I just can't imagine scenarios where I'm going to want to do
+1:25:131 hour, 25 minutes, 13 secondsthat. Like bounce my opponent's non creature and give them a tad fish.
+1:25:161 hour, 25 minutes, 16 secondsIt's also just like the ability to bounce your own things is like half of the value of not half, but it's it's a large percentage of the value of these
+1:25:241 hour, 25 minutes, 24 secondssort of bounce like cheap bounce effects. Like I' i've seen fading one of the reasons Fading Hope is good and I need to really recalculate on it is it its ability to like save your rescue girl for example from a removal spell.
+1:25:341 hour, 25 minutes, 34 secondsYeah. So I'm inclined to say that I I don't know what it would take for me to want to play this card. I'm I'm inclined to think it's it's like a D. Maybe a high D because it does have some upside, but um I think this is something that
+1:25:421 hour, 25 minutes, 42 secondswill trick people more often than it will actually be useful to them.
+1:25:451 hour, 25 minutes, 45 secondsYeah, probably maybe like C C minus like an unsummon as a a base is probably fine. Um I was also I was trying to look
+1:25:521 hour, 25 minutes, 52 secondsup the price. memory serves that this is like a really expensive foil in paper. I think so. Yeah.
+1:25:571 hour, 25 minutes, 57 secondsBut I I couldn't find the price. But uh descant return on target non-land permanent to
+1:26:051 hour, 26 minutes, 5 secondsits owner's hand. If it was attacking, create a one- one colorless drone artifact creature token with flying that can only block flyers. Uh it's this is a
+1:26:141 hour, 26 minutes, 14 secondspixie card. This [laughter] is a pixie card.
+1:26:161 hour, 26 minutes, 16 secondsYeah, it's a bummer because I mean it kind of makes a one one but not always.
+1:26:191 hour, 26 minutes, 19 secondsBut I'll say that like I tried this for a while and this was never uh that impactful. I never I never really saw this card and was like whoa. That did the thing is like it was fine like a
+1:26:271 hour, 26 minutes, 27 secondscouple times. Um but yeah, it largely I feel like it it it's ended up feeling to me like Callus Callus dismissal
+1:26:351 hour, 26 minutes, 35 seconds[clears throat] which is the the sorcery two mana um bounce spell that always makes a 1-1. This kind of just felt like mod modal callous dismissal and that card has also not been all that great.
+1:26:451 hour, 26 minutes, 45 secondsUm, I think you can run this, but again, it's like I I want to keep my interaction as cheap as possible. And I think the upside here of like, oh, if
+1:26:521 hour, 26 minutes, 52 secondsyou if you hit them right the right moment, you get a one-1. It's like it's okay. Um, so C range probably for me on this, maybe even high, but I I don't
+1:27:001 hour, 27 minutesthink that I would, you know, argue for this for the average cube. So flat C maybe.
+1:27:051 hour, 27 minutes, 5 secondsYeah, the art is unfinished for some reason.
+1:27:071 hour, 27 minutes, 7 secondsI I like the art a lot. I think the art Sorry, that was disrespectful to J. Yeah, I think the art is cool.
+1:27:121 hour, 27 minutes, 12 secondsI It's just very Thanosy for some. Right now we have like one C plus by the way and we have a bunch of of season worth. So yeah, we might might have to revisit.
+1:27:201 hour, 27 minutes, 20 secondsSure. Uh Silent Departure blue for a sorcery return target creature to its owner's hand. Uh flashback for for a
+Chapter 12: High-cost and niche bounce
+1:27:271 hour, 27 minutes, 27 secondsblue. Very very classic in it style flash.
+1:27:311 hour, 27 minutes, 31 secondsI've always liked this card, but it is not very good.
+1:27:331 hour, 27 minutes, 33 secondsWe are also talking about Ury's whatever um at some point. Yeah, I should have had that right after here. I'll just skip ahead. You can kind of read this
+1:27:401 hour, 27 minutes, 40 secondscard as like boomerang basics except it always draws you a second unsummon that is incredibly expensive and only targets and boomerang basics
+1:27:481 hour, 27 minutes, 48 secondscan hit your cryogen relic and this cannot which is like a big a pretty massive difference. It's not it's not a boomerang basics.
+1:27:541 hour, 27 minutes, 54 secondsUm energize from Star Trek is is also like very similar vein. Uh yeah I just like part part of the appeal
+1:28:021 hour, 28 minutes, 2 secondsof this card was self-mill discard. you kind of get an extra spell off of it, but five mana to bounce a creature is not. You're not getting away with anything off that. So,
+1:28:101 hour, 28 minutes, 10 secondsno, that's why I think the Uranes is like at least more exciting because you can get that down to like two men up front and then one man on the backside as opposed to one and five. Like I think
+1:28:181 hour, 28 minutes, 18 secondsthat's kind of unacceptable to be honest.
+1:28:191 hour, 28 minutes, 19 secondsSo, yeah, this this to me is a card that I think it's still fun to play with, but has just not stood up like it's just too
+1:28:261 hour, 28 minutes, 26 secondsexpensive. Sorcery speed um that it's been power like this definitional power creep. Agreed. I think it's a deep.
+1:28:331 hour, 28 minutes, 33 secondsUm, sorry. Which, you know, if if you like playing with it, keep playing with it. It's functional.
+1:28:381 hour, 28 minutes, 38 secondsLet's just zoom ahead actually because I didn't change the position to Urany's rebuff.
+1:28:441 hour, 28 minutes, 44 secondsSure. So, Urany's rebuff is one in a blue for a sorcery that returns a creature to its owner's hand. So, more expensive on the front side. And then it
+1:28:501 hour, 28 minutes, 50 secondshas harmonize five blue uh which is basically flashback. You can pay six mana to cast this again. But you can also tap a creature as an additional
+1:28:591 hour, 28 minutes, 59 secondscost and reduce the uh generic mana cost by X equal to that creature's power. So if you tapped like a three three when you harmonize this, it would reduce the
+1:29:081 hour, 29 minutes, 8 secondscost by three, it would only be three to flash at it.
+1:29:101 hour, 29 minutes, 10 secondsSo the awkward thing about that is that blue obviously doesn't have large creatures. And so that might seem like, you know, a bit of a non-bo. However, it does make it a way better blue green
+1:29:181 hour, 29 minutes, 18 secondscard. And I will say like that's I am interested in anything I can do to make blue green a little more playable. I do think that, you know, double bounce is something that green can also make use
+1:29:261 hour, 29 minutes, 26 secondsof pretty well. You know, it's it's creature on the ground able to still get in. So, I like this more than silent departure. I think that gets to like a D+. I still think the average cube wants to play this.
+1:29:351 hour, 29 minutes, 35 secondsSure. Yeah. And I I liked harmonized there, too. There was the cantrip uh harmonized card that I thought would be like, oh, this is a cantrip that'll end up in the seat of blue green drafters.
+1:29:431 hour, 29 minutes, 43 secondsAnd it turns out a nobody drafts blue green and b like blue green didn't really want a cantrip to begin with. And blue red also I think red has in generally speaking red has the second
+1:29:511 hour, 29 minutes, 51 secondslargest creatures but often those have haste which makes the harmoniz a little bit more awkward but yeah is is energize isn't on here right nobody's playing that yet. Yeah
+1:30:001 hour, 30 minutesinteresting [clears throat] because I I think that card has performed decent in retail and uh you know it it does more pixie stuff with be me up so maybe that's in the conversation.
+1:30:071 hour, 30 minutes, 7 secondsOkay. Right. Right. That's the being the app one. Okay. Yeah. Maybe maybe when we we redo grades we'll we'll hit at that one. Uh, unsubstantiate one in a blue
+1:30:141 hour, 30 minutes, 14 secondsfor an instant. Return target spell on the stack or a creature on the battlefield to its owner's hand. Uh, this was supposed to be like the next
+1:30:231 hour, 30 minutes, 23 secondscoming of a venture or whatever when it was printed in Eldrich Moon. It turns out it never really did anything in constructed that much. A lot of a lot of, you know, back and forth discussion
+1:30:311 hour, 30 minutes, 31 secondsabout it. I think this card just plays too poorly. It's atrocious about it. Yeah.
+1:30:341 hour, 30 minutes, 34 secondsYeah. Worse than Reman. Worse than Unsummon. Yes. It gets to put it on the same card, but it just it plays so poorly.
+1:30:401 hour, 30 minutes, 40 secondsYeah. like you know compare this to memory lapse for the counter side like yes I I think the thing is this is mostly the return a creature to his understand side um where you're trying
+1:30:481 hour, 30 minutes, 48 secondsto hit a token or whatever to actually get cards worth of value and then there's these modal you know little bits of modality that just don't matter the majority of the time so yeah
+1:30:561 hour, 30 minutes, 56 secondsju you know just to be very clear like return target spell to its owner's hand for two mana that that alone is not actually that good of a card it's
+1:31:041 hour, 31 minutes, 4 secondsbecause reprieve and remand can trip that's the reason that those cards are so strongly yep agar As far as dismissal, two in a
+1:31:111 hour, 31 minutes, 11 secondsblue for an instant uh return target creature to its owner's hand. Surveill two and it costs two less to cast if it
+1:31:191 hour, 31 minutes, 19 secondstargets an attacking creature. This was a huge huge player in March of the Machine specifically. And I think I I
+1:31:261 hour, 31 minutes, 26 secondsthink we tried this in the extended JDG cube and didn't really get a feel for it. Um just because that cube doesn't get played like quite as often. So I
+1:31:341 hour, 31 minutes, 34 secondsnever really got a feel for it. It feels to me like um obviously outclassed but still like get in the one mana mode on
+1:31:421 hour, 31 minutes, 42 secondsthis especially on a token can be very very powerful.
+1:31:441 hour, 31 minutes, 44 secondsYeah, I tried it for a while and it it never um it never really did much. I think the problem is like a card like I I think if you think about this as the
+1:31:531 hour, 31 minutes, 53 secondsthree mana mode is just never good. Like three mana to bounce a thing surveil two is just never good. That's not a good rate. I don't want to be spending that rate. So it just makes this pretty
+1:32:001 hour, 32 minutesnarrow. like it's only really ever getting played in the more mo most controlling versions of blue and and you know if you're doing that why not just play fading hope that always is one mana
+1:32:091 hour, 32 minutes, 9 secondsand okay you don't get the surveile two on top but you get a surve surveill one or scry one you know a fair amount of the times so I think the fact that fading hope exists kind of makes this
+1:32:161 hour, 32 minutes, 16 secondscard mostly unplayable yeah but it was really good in mom but it was really good in mom yes it was yeah uh divide by zero is an
+1:32:261 hour, 32 minutes, 26 secondsinteresting one to discuss because again west and orange it's two in a blue instant return target spell or permanent with
+1:32:331 hour, 32 minutes, 33 secondsmana value one or greater to its owner's hand. Learn. So, we we just just crapped on unsubstantiate. [laughter]
+1:32:401 hour, 32 minutes, 40 secondsUm, this card is, you know, the base effect of this card is uh usually worse when it's targeting a creature because it can't bounce tokens. But man, learn
+1:32:491 hour, 32 minutes, 49 secondslike I don't know how how many times we have to reiterate this, but learn's broken when this draws you a card with selection and those cards are um you
+1:32:581 hour, 32 minutes, 58 secondsknow, boomerang basics, uh Kraken Earth technique, whatever. Like this card becomes so so so much better.
+1:33:061 hour, 33 minutes, 6 secondsI even think that with selection part isn't that important. Like I I think so often when I saw lesson learned in my environment, it was never selection. It was just that there was one card to go
+1:33:141 hour, 33 minutes, 14 secondsget it. it doesn't matter. The fact that you just get to staple two cards together into one is extremely extremely strong. So yeah, I mean we you know we
+1:33:221 hour, 33 minutes, 22 secondswe gave some like the lesson cards um that like well if you're doing lesson learn then this gets really good. We gave some of those cards C's. I I think
+1:33:291 hour, 33 minutes, 29 secondsgiving the learn cards like the S's is is an important thing to to mark out.
+1:33:341 hour, 33 minutes, 34 secondsThere's really only four that are amazing and I think all four of them are S's. Yes, if you're playing with these, don't trick your drafters. Like, play lesson learn if you're going to be playing with these learn cards, but and
+1:33:421 hour, 33 minutes, 42 secondsand probably play with all four because you need the density for this to actually be a thing that works. But yeah, this as one of the four learn spells that are busted, I think this is like very clearly extremely busted.
+1:33:521 hour, 33 minutes, 52 secondsYeah, after trying with it for a long time, it is very good.
+1:33:551 hour, 33 minutes, 55 secondsUm, even without I know it'd be trickery, but even without lessons to grab, isn't this like just better than refute most of the time? Like, no, because you're spell. You're not
+1:34:041 hour, 34 minutes, 4 secondscountering it. I don't think that makes Yeah, but three mana, not double blue. Like you get the loot off of it.
+1:34:081 hour, 34 minutes, 8 secondsWell, you're not looting either. You got to discard first, right? So, it's like it is worse than than loot. It's rubbish. Discard first. I thought it was draw then discard. It might be discard. It's a rubbish.
+1:34:161 hour, 34 minutes, 16 secondsIt's a rubbage. Yeah. I think Yeah. Or discard a card to draw a card.
+1:34:201 hour, 34 minutes, 20 secondsYeah. But but you know, if you're doing lesson learned, then this is completely insane. Yeah.
+1:34:231 hour, 34 minutes, 23 secondsYeah. Which, you know, lesson learned, super busted thing that we do in um ice magic is one in a blue for a tiered
+Chapter 13: Advanced removal and bounce
+1:34:311 hour, 34 minutes, 31 secondsinstance. So, it's a m it's a kicker spell with multiple different potential kickers. Uh, you can pay zero extra and leave it at two mana to cast Blizzard
+1:34:381 hour, 34 minutes, 38 secondsand return a creature to its owner's hand. For two extra mana, four total, you cast Blazara, which uh puts a creature on top or bottom of its owner's
+1:34:481 hour, 34 minutes, 48 secondslibrary. They get to choose. And then Blazaga is five in a blue extra, which makes this eight mana, and the target creature um shuffles it into their library. The owner shuffles it.
+1:34:591 hour, 34 minutes, 59 secondsYeah. the the scaling on this card is not very good. Like I I think this could be a really compelling card if Blazaga affected like multiple creatures, right?
+1:35:091 hour, 35 minutes, 9 secondsIf you were able to spend eight mana to, you know, put two cards back into your opponent's deck, maybe that'd be busted in I mean probably would have been busted in the limited format. Um but I
+1:35:171 hour, 35 minutes, 17 secondsthink like the Bazaga here is basically fake and so like you're left with a card that it puts it directly on top. Usually this effect, you know, puts it like
+1:35:251 hour, 35 minutes, 25 secondssecond from the top. So they're just going to be a minute before they draw it or you've got a two- mana bounce spell.
+1:35:291 hour, 35 minutes, 29 secondsneither of which are particularly compelling. I liked these tiered spells, but this is uh this is not very good.
+1:35:351 hour, 35 minutes, 35 secondsI wish this one cost one and then Blizzard added one mana and Bizaar added three because then at least it works with Micromancer. Um yeah, I think there's very little reason to run this.
+1:35:441 hour, 35 minutes, 44 secondsIt was very good in its limited format.
+1:35:461 hour, 35 minutes, 46 secondsI think that's the reason why this made it on the list. Um also I just want to note that [clears throat] having no experience with Final Fantasy myself,
+1:35:531 hour, 35 minutes, 53 secondsthis sounds like a a Pokemon. [laughter] It's like Blizzard is the first iteration and then it evolves to Bazara and then Bizara evolves to Bizaga. It's very funny to me.
+1:36:021 hour, 36 minutes, 2 secondsKind of kind of what it is spells. You imagine your spells evolving. Yeah. Um worth noting just for retail like that
+1:36:111 hour, 36 minutes, 11 secondsthere was a whole cast spells with mana value four and then chaos for casting eight mana spells. So like obviously it had more synergy there. Yeah.
+1:36:181 hour, 36 minutes, 18 secondsUh does not get there for Q.
+1:36:201 hour, 36 minutes, 20 secondsUh anchor to the ether. Two in a blue for a sorcery. put a creature on top of its owner's library and scribe it.
+1:36:251 hour, 36 minutes, 25 secondsSo, can you guess of the non rares in Pio um where this ranked in the sats
+1:36:331 hour, 36 minutes, 33 secondsin in Pioneer Pioneer Masters? Okay, so it's worse than Annex and Sinaade.
+1:36:391 hour, 36 minutes, 39 secondsI mean, we're talking about it. So, and uh it's in zero cube. So, I'm going to guess that this card is like blue's best commoner and common.
+1:36:481 hour, 36 minutes, 48 secondsUh it performed better than Annex and Siamede. And it was a top five card. top five card. Top five card in the format.
+1:36:531 hour, 36 minutes, 53 secondsUm I don't think that necessarily means anything. You know, Piner Masters is largely cards that aren't very good. Um far and far and away was the number one
+1:37:001 hour, 37 minutesum card in that format by the way uh by DEQ. But uh you know, three mana, three mana is a right mana for a top effect
+1:37:081 hour, 37 minutes, 8 secondslike this. Like I I I you know, I'm a known hater actually in retail of the four mana versions of this effect. I think they're extremely overrated um by
+1:37:161 hour, 37 minutes, 16 secondsgood players. I think regular players actually rate them more close to how I think they should be rated than good players do. Um because good players have been tricked by the stats into thinking
+1:37:231 hour, 37 minutes, 23 secondsthat they're better than they are. Um but I think three mana is the amount of mana I want to spend on this. This gives you the the upside of the skry one. It can only be cast a sorcery speed. All
+1:37:311 hour, 37 minutes, 31 secondsthis to me makes this like a playable not very good card. It's like a three, you know, it's a it's a card that can deal with a creature kind of. It obviously deals with a a token effectively. You get a little bit of
+1:37:391 hour, 37 minutes, 39 secondsbonus on top. Um so I think this is better than a lot of the four mana versions of sorcery speed deal with a creature we have access to, but that doesn't make it a great card. is just, you know, playableish.
+1:37:491 hour, 37 minutes, 49 secondsSure. I mean, I already said in my piece about like I don't like Demon Ferior that much. So, like I don't know. And and again, I don't value scry. Like scry one, scry two is like that much of upside on.
+1:37:581 hour, 37 minutes, 58 secondsIt's like C minus D plus for me still.
+1:38:001 hour, 38 minutes[clears throat]
+1:38:001 hour, 38 minutesI'm not going to argue with anywhere you want to put it, but I I won't be making a jump to play it myself. There you go.
+1:38:051 hour, 38 minutes, 5 secondsYeah, it's a solid card. Just, you know, the solid doesn't always make the jump. Mhm.
+1:38:091 hour, 38 minutes, 9 secondsUh, berry in books, four in a blue for an instant that puts target creature into its owner's library second from the
+1:38:171 hour, 38 minutes, 17 secondstop and it costs two less to cast if it targets an attacking creature. So, um, correct me if I'm wrong, but I think I
+1:38:241 hour, 38 minutes, 24 secondsthink we've got better versions of this in recent sets that aren't like unless you care about this being a five mana spell specifically. There's like
+1:38:321 hour, 38 minutes, 32 secondsdownwind draft and guidance failure from Star Trek. Aren't those are four mana that cost one less if they hit an attacking creature. So the same
+1:38:401 hour, 38 minutes, 40 secondsOh yes, sure. That those cards aren't being played anywhere and have don't have good stats, so they didn't make it on this list. This is the one person playing Barry and Books.
+1:38:471 hour, 38 minutes, 47 secondsThere you go. You might want There you go. That's fair.
+1:38:501 hour, 38 minutes, 50 secondsUnless you're on Unless you're on um five mana matter or something like that.
+1:38:531 hour, 38 minutes, 53 secondsYeah. Yeah, fair enough. Yeah, this is a beans card I guess for that. I'll give it a D for being a D a beans card. Yeah, D for beans.
+1:39:001 hour, 39 minutesD for beans. Uh, Gist Wave one in a blue instant return target non-wind permanent to its owner's hand if you controlled that permanent draw a card.
+1:39:081 hour, 39 minutes, 8 secondsI liked this card a lot in uh Midnight Hunt.
+1:39:101 hour, 39 minutes, 10 secondsThis is just instant speed uh instant speed boomerang basics, right? Okay, that that that does actually make me slightly more interested in this than I have been ever before reading this card.
+1:39:201 hour, 39 minutes, 20 secondsLike it is just instant speed boomerang basics for one. That is what it is. Yeah.
+1:39:241 hour, 39 minutes, 24 secondsIs um that doesn't seem insanely bad. Like boomerang basics is obviously better, but this doesn't seem all that bad to me. No, I I would have if I if you just
+1:39:321 hour, 39 minutes, 32 secondsshowed me the art and been like what do you think of this card? I would have been like D. This card sucks. Um you cons, you know, putting it in that
+1:39:391 hour, 39 minutes, 39 secondscontext a little bit like maybe C. I don't think it's above C.
+1:39:421 hour, 39 minutes, 42 secondsLike guys, compare guys wave to this town. You know, you draw a card instead of bouncing their thing. That's not that diff that's not like a huge value difference, right? Like am I crazy? This
+1:39:511 hour, 39 minutes, 51 secondsthis card seems actually kind of unplayable to me.
+1:39:531 hour, 39 minutes, 53 secondsUh oh, I see what you're saying. I see what you're saying.
+1:39:551 hour, 39 minutes, 55 secondsThis town and this they both bounce your thing and then you you draw a card, guys. way versus bouncing their thing.
+1:40:001 hour, 40 minutesIt That's This seems actually like kind of solid now that I'm thinking about it.
+1:40:041 hour, 40 minutes, 4 secondsI might have to try this if I'm pushing if if we're trying to push pixie stuff in blue, you know.
+1:40:091 hour, 40 minutes, 9 secondsMaybe there might be something here. I I don't There might be something.
+1:40:121 hour, 40 minutes, 12 secondsI'm going to get like C++ at least. Like I don't know. This seems This seems decent to me. At least moderately compelling. Yeah.
+1:40:171 hour, 40 minutes, 17 secondsI mean, it's not like boomerang basics is Yeah. I don't know. I feel like plus one mana instant speed on my Boomerang Basics is not an awful trade. It's not. Yes, of course.
+1:40:251 hour, 40 minutes, 25 secondsLet me know. This this might be one of those uh discovery moments. Who knows? I I think I'm going to have to give this a try. Thank Thanks to the four people who are playing this that I had to consider consider running this card.
+1:40:351 hour, 40 minutes, 35 secondsUm, expel from Arasga. Are you still on this one right now? Been on it.
+1:40:391 hour, 40 minutes, 39 secondsI think it's going to be hard for me to ever take this card out to be honest, but yeah. [laughter] This card seems kind of busted to me. I mean, it just like two mana bounce is not amazing, but when you upgrade it to
+1:40:471 hour, 40 minutes, 47 secondstwo mana uh time or whatever it is, that's uh that's pretty compelling at instant speed.
+1:40:531 hour, 40 minutes, 53 secondsYeah, it's it's decent. It's a one in a blue um instant return a non-wind permanent to its owner's hand. But if you ascend, if you have the city's bless
+1:41:011 hour, 41 minutes, 1 secondand 10 permanence in play, it puts it on top of the owner's library instead.
+1:41:041 hour, 41 minutes, 4 secondsYeah. The biggest problem I've noted with this card is that it definitely has been like a a good player card as in like good players know that it's good. I
+1:41:121 hour, 41 minutes, 12 secondsremember when I when Cordicalls was rafting my cube and he saw this, he's like, "Oh, like OG's know that this card is good." And a lot of new players don't. They don't. They they just
+1:41:201 hour, 41 minutes, 20 secondsthere's a lot of words on this like, "Oh, I'm never getting to 10 permanence.
+1:41:231 hour, 41 minutes, 23 secondsWhat is this?" It counts your lands. It counts your lands. So, it's not that difficult to get to 10 permanence in a long game. And yeah, in the early game, it's often just going to be a bounce.
+1:41:301 hour, 41 minutes, 30 secondsBut when when you get to turn on ascend, this is like best in class by huge amount for blue. Um like by a very large amount. So, I don't know. I I I think
+1:41:371 hour, 41 minutes, 37 secondsthink it's st solid. I don't think it's busted. I would just give it a straight B. Um it's just hard for me to imagine them ever uh power creeping this effect.
+1:41:441 hour, 41 minutes, 44 secondsSo, I think it's going to be in my cube for the long haul, but I don't think it's like an early pickable card. It's still more just like a a solid interactive spell for blue moment. Yeah,
+1:41:531 hour, 41 minutes, 53 secondsI respect this card. Um, it is, you know what it loses. It's funny how like this becomes a a worse selfbounce card once
+1:42:001 hour, 42 minutesyou hit ascend because you would have to tuck your own card. Um, and that that is the power of unsummons to some degree.
+1:42:061 hour, 42 minutes, 6 secondsBut, uh, yeah, as a removal spell first, this clears something for two mana pretty easily.
+1:42:111 hour, 42 minutes, 11 secondsYeah, that doom blade and blue, if you will. Yeah, it's all crap.
+1:42:151 hour, 42 minutes, 15 secondsUm, we already talked about her rebuff D+. Glad to put it on the list. Uh, just the wind one in a blue instant return a
+Chapter 14: Conditional removal and final review
+1:42:231 hour, 42 minutes, 23 secondscreature to its owner's hand. It has madness for blue. If you discard it, you can cast it from exile for blue.
+1:42:301 hour, 42 minutes, 30 secondsYeah, I don't know. Unless you're explicitly playing around with madness in your cube. Like, this is a classic card. It's a cool card. You It obviously
+1:42:371 hour, 42 minutes, 37 secondsworks kind of cool with looters. Um, there's, you know, a fair number of those, but like I I don't know about y'all, but I tried the the discard stuff and it just doesn't it has not worked as
+1:42:461 hour, 42 minutes, 46 secondsa theme. Um, I think we need a lot better payoffs. I don't think that this is a good enough payoff um to be wanting to discard cards in in my my cube. So,
+1:42:541 hour, 42 minutes, 54 secondspersonally, I just have this as a D. Um if it's fun for you, if you have a lane that makes sense for this, then go for it. I don't think it's terrible, but I I need to be getting that madness effect,
+1:43:021 hour, 43 minutes, 2 secondsyou know, for for this to make any sense.
+1:43:051 hour, 43 minutes, 5 secondsI can see the vision with cards like this, but it just seems unrealistic to make it work.
+1:43:091 hour, 43 minutes, 9 secondsI think, you know, y'all like friction on your cards. This is a quintessential friction card. It's just like so bad if you don't turn on the effect is the problem.
+1:43:181 hour, 43 minutes, 18 secondsLike that's the problem with all these madness cards and the especially with this one. It's like the effect is so bad like you said when you don't cast it.
+1:43:241 hour, 43 minutes, 24 secondsWhen you do cast it, you get like you basically get boomerang basics on a creature, right? You get bounce a it's essentially bounce a card at instant speed, draw a card, right? Because
+1:43:321 hour, 43 minutes, 32 secondsyou're you're probably drawing off the discard. Now, if you're not, I always assume you're drawing a card when you discard, but if you're just playing like an open-ended discard outlet like a was
+1:43:391 hour, 43 minutes, 39 secondsit Liliana's Dunes or whatever that's just like this terrible discard outlet, then you're not really getting anywhere to begin with. So, like I assume you're
+1:43:471 hour, 43 minutes, 47 secondsplaying this with a looter in which case, you know, you are getting some advantage there, but it's it's a lot of setup.
+1:43:521 hour, 43 minutes, 52 secondsYeah, Olivia's draons or Olivia Draons, right?
+1:43:561 hour, 43 minutes, 56 secondsUh it got everything boomerang basics, guys. [laughter] Boomerang. All right, Tim over here spoiling the fun. Not everything can be boomeranging basics.
+1:44:041 hour, 44 minutes, 4 secondsActually, I think I think the next card is actually very similar to boomerang basics in a way.
+1:44:101 hour, 44 minutes, 10 secondsUh, [snorts] roadside blowout. I I already made the Taco Bell joke in 2025 with with this one. I won't do it again.
+1:44:161 hour, 44 minutes, 16 secondsIt's two in a blue for a sorcery. Return target creature or vehicle an opponent controls to its owner's hand and draw a card, but this costs two less to cast if
+1:44:241 hour, 44 minutes, 24 secondsit targets a permanent with mana value exactly one. A card that Dan talked up pretty pretty highly in Ether Drift. Uh,
+1:44:321 hour, 44 minutes, 32 secondswe can revisit two years later. We can revisit uh, you know, where are you at on roadside blowouts?
+1:44:371 hour, 44 minutes, 37 secondsUm, much much down I would say like I I definitely had this idea that like uh, you know, this will just target one manus plays all the time. It's like when
+1:44:451 hour, 44 minutes, 45 secondsyou need a spell like this to cost less, it's when your opponent are playing one drops. That's kind of true, but I'll just say like they have not been power creeping one drops at all. If they had
+1:44:521 hour, 44 minutes, 52 secondsbeen, I think this card might have, you know, been a more interesting card, but they power they're power creeping the two drops. And this doesn't do very good against two drops. This is at its worst
+1:45:001 hour, 45 minutesagainst two drops. Um, so I think unfortunately that makes it probably unplayable.
+1:45:061 hour, 45 minutes, 6 secondsUh, I kind of agree. I'm not not big on this, but you know, if they if they flip things and it goes back to being the one drops that they're power creeping, then
+1:45:141 hour, 45 minutes, 14 secondsthis might get more exciting. But the fact that it is at its worst against twos is is rough.
+1:45:181 hour, 45 minutes, 18 secondsThat does not sound like the direction we're going to be going based on recent statements either. And uh, absolute banger to to, you know, end the list
+1:45:271 hour, 45 minutes, 27 secondswith one cube. Okay. Uh, this must be the flying cubes, right? Uh, Gust of Wind, which is also the name of an OG Pokemon card, by the way. Uh, three in a
+1:45:351 hour, 45 minutes, 35 secondsblue for a sorcery. Return target non-land permanent you don't control to its owner's hand and draw a card. And this costs two less to cast if you control a flyer.
+1:45:441 hour, 45 minutes, 44 secondsSo, there's a lot of different cards like in this vein that have some like if you control or whatever. I I left Lofty Denial on the list and I left Gust of Wind on the list because in my mind,
+1:45:531 hour, 45 minutes, 53 secondshaving a flyer is by far the easiest of all the different riders. like, you know, control an artifact is one that's on a lot of these cards. I think that's a lot harder to do. Just having a flyer,
+1:46:011 hour, 46 minutes, 1 secondI think, is one of the easiest things um for blue to do. Um there's like whole archetypes that are very common in cube that are just based around having flyers. So, that's why I left this on where some other cards got taken off.
+1:46:111 hour, 46 minutes, 11 secondsThe problem that this has is the same problem that Lofty Denial has um which is that it's an interactive spell that only goes into one deck. So, this is becoming like, you know, a card that the
+1:46:191 hour, 46 minutes, 19 secondsblue white player gets to wheel. It's basically a gold card. Is that really the kind of thing you want to be putting [clears throat] in your monocolor section? I would encourage you to not do that. However, if you know, blue as a
+1:46:281 hour, 46 minutes, 28 secondsmono color is heavily about flying independent of white and you're doing like blue red fliers and blue black flyers and whatever, then this card to me gets a lot more compelling. I think
+1:46:351 hour, 46 minutes, 35 secondsyou could run it. I think it's solid enough. But, um, I think the cube the cube curation aspect of this has me down on it. Unless blue is all about flying
+1:46:431 hour, 46 minutes, 43 secondsor or heavily about flying across the color.
+1:46:461 hour, 46 minutes, 46 secondsUm, yeah, the these cards are really powerful when they're two mana. Um, for four mana, obviously, they're they're not great, but that's kind of why they're templated that way. Um, so yeah,
+1:46:551 hour, 46 minutes, 55 secondsI if you're doing flyers, this is pretty good. You know, a couple other shout outs here in the same vein. Uh, what is it? Johan Stopg Gap is the uh the bargain one, which you know, if you're
+1:47:041 hour, 47 minutes, 4 secondsplaying with stuff worth bargaining, more cryogen relics type stuff. That one's interesting. There's one from Marvel Superheroes called Fantastic Bounce, which um the discount on that one is if it targets a tapped creature.
+1:47:161 hour, 47 minutes, 16 secondsI believe it's cheaper, but that one can target any non-land permanent, including your own stuff. So there there's no shortage of cards that are designed like
+1:47:231 hour, 47 minutes, 23 secondsthis and as long as you're doing the thing they are playable. Uh in this case gust of wind like you said control and a flyer is is the thing that is easiest to do.
+1:47:321 hour, 47 minutes, 32 secondsYeah. So there you go. I can respect it. So before we close this out are we cool?
+1:47:381 hour, 47 minutes, 38 secondsSo we have uh a number of things to look at. Number one we only have two things in C++ and one of them is highly speculative. Do any of these other C cards stand out as things that are you
+1:47:471 hour, 47 minutes, 47 secondsknow verging on B I guess? And for me, not really. It may be psionic blast. Maybe, maybe, but I don't think so.
+1:47:541 hour, 47 minutes, 54 secondsI don't really think psionic blast. It's still one for one removal, even if it is unique to the color. I mean, personally, ether gale, but you know, we've said our
+1:48:021 hour, 48 minutes, 2 secondspiece about it. It can stay in C until proven otherwise. Outside of that, not not really. No.
+1:48:081 hour, 48 minutes, 8 secondsUm, you know, maybe there's a there's a tiny bit of disconnect maybe of having like Well, I guess not. I was going to say
+1:48:161 hour, 48 minutes, 16 secondsfade in hope and A but into the flood mall and C but again not being able to bounce your own creature is a pretty big downside on an unsummon. So I don't have
+1:48:231 hour, 48 minutes, 23 secondsany like huge qualms here. I assume a lot of people would probably rate miscal a little bit higher because you know a buyout to your quench not
+1:48:321 hour, 48 minutes, 32 secondsworking or whatever. Counter spell I assume is maybe a little bit contentious to have below like we say the nay but I stand by that.
+1:48:391 hour, 48 minutes, 39 secondsYeah I looking at this I actually I think we're geniuses and did everything right. I mean, the things that I could maybe have Guam, I could maybe see Expel being a B minus. I could maybe see Spell
+1:48:471 hour, 48 minutes, 47 secondsof Pierce coming up or down slightly. I could see Demon inferior coming down slightly. Um, but I think in terms of like the S down to B+, I do like this. I
+1:48:551 hour, 48 minutes, 55 secondsthink I'm I feel pretty good about what we have here. Maybe Spell Slayer is a little bit high. I'm not exactly sure.
+1:49:001 hour, 49 minutesMaybe that's more, you know, a B or low B. But, um, yeah, I like the top of the of the chain. And one question that we got specifically um last time about this
+Chapter 15: Closing thoughts on blue
+1:49:081 hour, 49 minutes, 8 secondstier list was I think Matt's effect was asking how many counter spells do we think we would run like in the cube and decks blah blah blah like how you know
+1:49:161 hour, 49 minutes, 16 secondshow important are counter spells these days and I would just say that like not not I think I think they're not very important is the truth. I think that um
+1:49:251 hour, 49 minutes, 25 secondsthe the best blue stuff to be doing right now in my opinion is the bouncy castle stuff uh or it's like flyers with blue. Um I I have seen, you know, blue
+1:49:331 hour, 49 minutes, 33 secondsred control has had a couple of good results lately. Um blue black control has not had many good results, but like a couple. And the the key thing there is
+1:49:401 hour, 49 minutes, 40 secondsthat I just think that blue is so bad at at pressuring. It is so bad at pressuring. It needs to be paired with the color that can pressure. Um and that
+1:49:491 hour, 49 minutes, 49 secondsbasically means red or white or you're doing the bouncy castle like infinite value stuff. And in which case, yeah, you just need to kill every single creature you see and you're just
+1:49:571 hour, 49 minutes, 57 secondseventually going to outcard them. And I think that strategy, I'm a little skeptical on it. I think Shar S should soldier helps with that, but in no way are counter spells critical to anything
+1:50:061 hour, 50 minutes, 6 secondsthat I've said so far. I've only seen like a couple of decks lately in my cube that are like really heavy counter spell that are actually very good. So, I think you just run the good ones is how I I
+1:50:141 hour, 50 minutes, 14 secondsthink about it. I don't think you needed to reach for mediocre counter spells um to make blue better. Yeah, I was seeing if I Yeah, it's Mr.
+1:50:211 hour, 50 minutes, 21 secondsMatt's. I was just going to read the comment here. Um which you you already answered it, so it's kind of backwards, but whatever. is uh curious to hear what you guys think about uh think is the
+1:50:301 hour, 50 minutes, 30 secondsright number of counter spells. Um also, do they need to counter different things? Do they need to cost different amounts of mana? How about put in both miscalc?
+1:50:401 hour, 50 minutes, 40 secondsWould you or would you not do that because of the two three mana difference?
+1:50:451 hour, 50 minutes, 45 secondsNo, my my my personal attitude is just play with the good counter spells and it doesn't matter that much your density.
+1:50:501 hour, 50 minutes, 50 secondsDon't worry too much about the like, oh well, man and lose focus are really similar or manalik and and mscal are really similar. I don't think that matters. I actually think it's blue isn't good enough in my environment to
+1:50:591 hour, 50 minutes, 59 secondsworry about making the stuff too good. I would much rather the person playing against blue not know what the opponent has and not know what they need to exactly play around. I think that's
+1:51:071 hour, 51 minutes, 7 secondsbetter. Um, if blue has been dominant in your environment, then yeah, okay, maybe be careful about giving blue too many instant speed effects that become impossible to play around. But that's
+1:51:151 hour, 51 minutes, 15 secondsjust not been an issue in my environment. Yeah, at the very least I can say like blue blue is a a decent support color because counter spells can
+1:51:241 hour, 51 minutes, 24 secondsget stapled onto a lot of things that other colors are doing and be really powerful there. Um it's it's a lot like black right now. Blue and black not being
+1:51:321 hour, 51 minutes, 32 secondsnecessarily super strong base colors of a deck. Like you don't want to ship a deck that's like 18 blue cards or 18 black cards. But uh you know you can
+1:51:411 hour, 51 minutes, 41 secondspick up the doom blades. You can pick up the counter spells and staple them on to you know what the other more powerful mardux spectrum or whatever uh spectrum you know colors are doing.
+1:51:491 hour, 51 minutes, 49 secondsI think and the reason for that is just the blue and black don't pressure as well as the other colors. They don't have the good the creatures that the other colors have. So yeah I would say you know the the counter spells we like
+1:51:571 hour, 51 minutes, 57 secondsyou know we're saying manage is pretty busted. I don't know that I I would say that I like it but I do think it's pretty busted. But I really like stern scolding. Um I like you know again
+1:52:041 hour, 52 minutes, 4 secondsmemorab stuff. I like mana leak. I like booze focus. I like remman speller. We say the n. this is the package of cards that I liked a lot and then even once you get down to counter spell, I'm kind
+1:52:121 hour, 52 minutes, 12 secondsof like could take it or leave it just because it requires you to be playing a heavier blue deck and that's just not really what I want to be doing um right now. But I think it's totally fine to
+1:52:191 hour, 52 minutes, 19 secondsjust play good counter spells and don't worry too much about the spread, you know, uh just play the good ones.
+1:52:251 hour, 52 minutes, 25 secondsFunny at 360 like might be on the if if we get another, you know, quench plus variant might be on the verge of cutting counter spell from from I thought about it last time.
+1:52:341 hour, 52 minutes, 34 secondsUm we'll see. I know that's hearsay for a lot of community members. 67 people or whatever we're playing cover.
+1:52:391 hour, 52 minutes, 39 secondsI just It's just nostalgic and it's classic, but I Yeah, I don't think it's great. Yep. Uh I care nothing about nostalgia. I care nothing at all about nostalgia.
+1:52:481 hour, 52 minutes, 48 secondsKill your darlings or whatever.
+1:52:491 hour, 52 minutes, 49 secondsKill your darlings. Got to do it sometimes. Um actually, you don't. You don't. That that's that's something a takeaway. You actually do not have whatever you want.
+1:52:571 hour, 52 minutes, 57 secondsIf you just want to play with cards that make you happy, you're allowed to do that. So, let me not pedal the pedal that nonsense. Um okay, let's go ahead
+1:53:041 hour, 53 minutes, 4 secondsand wrap it up there. Uh, blue. We will be back with um what's what's the other draw draw and miscellaneous blue draw and miscellaneous stuff basically.
+1:53:111 hour, 53 minutes, 11 secondsYeah. So, all the interaction here all the rest there and then we'll be wrapped up with blue. Maybe the the only other color I can think of that you know red
+1:53:201 hour, 53 minutes, 20 secondsmight come close to having just a ton of instance and sorceries to talk about as well. We'll see when we get there. But this should wrap it up for blue. Uh the
+1:53:271 hour, 53 minutes, 27 secondsnext episode should wrap it up for blue and then we'll move on with this series in black. And I highly encourage people to check out uh by the time you're listening to this, check out the uh end of year review that we all did for 2026.
+1:53:391 hour, 53 minutes, 39 secondsIt was super fun episode where we got to look back at all the sets and all the interesting and cool and uh you know, annoying things that happened to Peasant Cube this year. So that's a cool one. Uh
+1:53:481 hour, 53 minutes, 48 secondsthanks as always to the listener. Check out the Jen Divergaming Discord down below as well as jank divergaming.com where you can check out all these tier
+1:53:551 hour, 53 minutes, 55 secondslists. The alias peasant cube is linked below as well and you can go play that yourself in the limited level up server.
+1:54:021 hour, 54 minutes, 2 secondsAnd uh we will be back. I don't this might be the last episode of the the last tier list of the year maybe. I have no idea.
+1:54:081 hour, 54 minutes, 8 secondsIf it if it's if it is then happy new year. We'll be back in the new year. If it's not then whatever. Uh [laughter] thanks for hanging out. We'll we'll catch you all next time. See you 200.
+

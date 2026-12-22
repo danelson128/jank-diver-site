@@ -655,6 +655,37 @@
   ],
   "layout": "normal"
  },
+ "aether gale": {
+  "name": "Aether Gale",
+  "wanted": "Aether Gale",
+  "set": "c14",
+  "set_name": "Commander 2014",
+  "collector_number": "11",
+  "released": "2014-11-07",
+  "rarity": "rare",
+  "mana_cost": "{3}{U}{U}",
+  "cmc": 5.0,
+  "type_line": "Sorcery",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/d/1/d1ae3672-8361-4bdb-979a-75dd909d77ba.jpg?1783938872",
+   "large": "https://cards.scryfall.io/large/front/d/1/d1ae3672-8361-4bdb-979a-75dd909d77ba.jpg?1783938872",
+   "small": "https://cards.scryfall.io/small/front/d/1/d1ae3672-8361-4bdb-979a-75dd909d77ba.jpg?1783938872"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/c14/11/aether-gale?utm_source=api",
+  "oracle_text": "Return six target nonland permanents to their owners' hands.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
+  "layout": "normal"
+ },
  "aether spellbomb": {
   "name": "Aether Spellbomb",
   "wanted": "Aether Spellbomb",
@@ -715,6 +746,37 @@
   "keywords": [
    "Flying"
   ],
+  "layout": "normal"
+ },
+ "aetherize": {
+  "name": "Aetherize",
+  "wanted": "Aetherize",
+  "set": "gtc",
+  "set_name": "Gatecrash",
+  "collector_number": "29",
+  "released": "2013-02-01",
+  "rarity": "uncommon",
+  "mana_cost": "{3}{U}",
+  "cmc": 4.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/3/3/33303859-c6e0-4ebd-bb5f-44be7f5d7459.jpg?1783940140",
+   "large": "https://cards.scryfall.io/large/front/3/3/33303859-c6e0-4ebd-bb5f-44be7f5d7459.jpg?1783940140",
+   "small": "https://cards.scryfall.io/small/front/3/3/33303859-c6e0-4ebd-bb5f-44be7f5d7459.jpg?1783940140"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/gtc/29/aetherize?utm_source=api",
+  "oracle_text": "Return all attacking creatures to their owner's hand.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
   "layout": "normal"
  },
  "affectionate indrik": {
@@ -1540,6 +1602,37 @@
   ],
   "layout": "normal"
  },
+ "amazing acrobatics": {
+  "name": "Amazing Acrobatics",
+  "wanted": "Amazing Acrobatics",
+  "set": "spm",
+  "set_name": "Marvel's Spider-Man",
+  "collector_number": "25",
+  "released": "2025-09-26",
+  "rarity": "common",
+  "mana_cost": "{1}{U}{U}",
+  "cmc": 3.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/9/a/9a2f6d84-3d83-4f48-9906-11f681171930.jpg?1783905357",
+   "large": "https://cards.scryfall.io/large/front/9/a/9a2f6d84-3d83-4f48-9906-11f681171930.jpg?1783905357",
+   "small": "https://cards.scryfall.io/small/front/9/a/9a2f6d84-3d83-4f48-9906-11f681171930.jpg?1783905357"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/spm/25/amazing-acrobatics?utm_source=api",
+  "oracle_text": "Choose one or both —\n• Counter target spell.\n• Tap one or two target creatures.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
+  "layout": "normal"
+ },
  "ambitious farmhand // seasoned cathar": {
   "name": "Ambitious Farmhand // Seasoned Cathar",
   "wanted": "Ambitious Farmhand // Seasoned Cathar",
@@ -1780,6 +1873,39 @@
   ],
   "layout": "normal"
  },
+ "an offer you can't refuse": {
+  "name": "An Offer You Can't Refuse",
+  "wanted": "An Offer You Can't Refuse",
+  "set": "snc",
+  "set_name": "Streets of New Capenna",
+  "collector_number": "51",
+  "released": "2022-04-29",
+  "rarity": "uncommon",
+  "mana_cost": "{U}",
+  "cmc": 1.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/b/9/b9d349f3-5be2-4b1f-a4c3-ba94822cf0cf.jpg?1783923143",
+   "large": "https://cards.scryfall.io/large/front/b/9/b9d349f3-5be2-4b1f-a4c3-ba94822cf0cf.jpg?1783923143",
+   "small": "https://cards.scryfall.io/small/front/b/9/b9d349f3-5be2-4b1f-a4c3-ba94822cf0cf.jpg?1783923143"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/snc/51/an-offer-you-cant-refuse?utm_source=api",
+  "oracle_text": "Counter target noncreature spell. Its controller creates two Treasure tokens. (They're artifacts with \"{T}, Sacrifice this token: Add one mana of any color.\")",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [
+   "Treasure"
+  ],
+  "layout": "normal"
+ },
  "anax, hardened in the forge": {
   "name": "Anax, Hardened in the Forge",
   "wanted": "Anax, Hardened in the Forge",
@@ -1841,6 +1967,39 @@
   "loyalty": null,
   "keywords": [
    "Equip"
+  ],
+  "layout": "normal"
+ },
+ "anchor to the aether": {
+  "name": "Anchor to the Aether",
+  "wanted": "Anchor to the Aether",
+  "set": "ori",
+  "set_name": "Magic Origins",
+  "collector_number": "44",
+  "released": "2015-07-17",
+  "rarity": "uncommon",
+  "mana_cost": "{2}{U}",
+  "cmc": 3.0,
+  "type_line": "Sorcery",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/1/5/15058f91-d266-4804-96af-fc050b6c8436.jpg?1783938355",
+   "large": "https://cards.scryfall.io/large/front/1/5/15058f91-d266-4804-96af-fc050b6c8436.jpg?1783938355",
+   "small": "https://cards.scryfall.io/small/front/1/5/15058f91-d266-4804-96af-fc050b6c8436.jpg?1783938355"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/ori/44/anchor-to-the-aether?utm_source=api",
+  "oracle_text": "Put target creature on top of its owner's library. Scry 1. (Look at the top card of your library. You may put that card on the bottom.)",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [
+   "Scry"
   ],
   "layout": "normal"
  },
@@ -6304,6 +6463,37 @@
   ],
   "layout": "normal"
  },
+ "boomerang basics": {
+  "name": "Boomerang Basics",
+  "wanted": "Boomerang Basics",
+  "set": "tla",
+  "set_name": "Avatar: The Last Airbender",
+  "collector_number": "46",
+  "released": "2025-11-21",
+  "rarity": "uncommon",
+  "mana_cost": "{U}",
+  "cmc": 1.0,
+  "type_line": "Sorcery — Lesson",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/1/7/17ab958a-abc6-472e-ad6a-97c731d89c74.jpg?1783904990",
+   "large": "https://cards.scryfall.io/large/front/1/7/17ab958a-abc6-472e-ad6a-97c731d89c74.jpg?1783904990",
+   "small": "https://cards.scryfall.io/small/front/1/7/17ab958a-abc6-472e-ad6a-97c731d89c74.jpg?1783904990"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/tla/46/boomerang-basics?utm_source=api",
+  "oracle_text": "Return target nonland permanent to its owner's hand. If you controlled that permanent, draw a card.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
+  "layout": "normal"
+ },
  "boon satyr": {
   "name": "Boon Satyr",
   "wanted": "Boon Satyr",
@@ -7310,6 +7500,37 @@
   "keywords": [
    "Trample"
   ],
+  "layout": "normal"
+ },
+ "bury in books": {
+  "name": "Bury in Books",
+  "wanted": "Bury in Books",
+  "set": "stx",
+  "set_name": "Strixhaven: School of Mages",
+  "collector_number": "39",
+  "released": "2021-04-23",
+  "rarity": "common",
+  "mana_cost": "{4}{U}",
+  "cmc": 5.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/a/c/ac2a2cf5-80cf-4c06-8b04-bc04a5460de5.jpg?1783927380",
+   "large": "https://cards.scryfall.io/large/front/a/c/ac2a2cf5-80cf-4c06-8b04-bc04a5460de5.jpg?1783927380",
+   "small": "https://cards.scryfall.io/small/front/a/c/ac2a2cf5-80cf-4c06-8b04-bc04a5460de5.jpg?1783927380"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/stx/39/bury-in-books?utm_source=api",
+  "oracle_text": "This spell costs {2} less to cast if it targets an attacking creature.\nPut target creature into its owner's library second from the top.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
   "layout": "normal"
  },
  "bushy bodyguard": {
@@ -8403,6 +8624,39 @@
   "loyalty": null,
   "keywords": [
    "Explore"
+  ],
+  "layout": "normal"
+ },
+ "censor": {
+  "name": "Censor",
+  "wanted": "Censor",
+  "set": "akh",
+  "set_name": "Amonkhet",
+  "collector_number": "46",
+  "released": "2017-04-28",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{U}",
+  "cmc": 2.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/4/c/4cb4e315-1a77-479a-9f15-fb23575de805.jpg?1783936525",
+   "large": "https://cards.scryfall.io/large/front/4/c/4cb4e315-1a77-479a-9f15-fb23575de805.jpg?1783936525",
+   "small": "https://cards.scryfall.io/small/front/4/c/4cb4e315-1a77-479a-9f15-fb23575de805.jpg?1783936525"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/akh/46/censor?utm_source=api",
+  "oracle_text": "Counter target spell unless its controller pays {1}.\nCycling {U} ({U}, Discard this card: Draw a card.)",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [
+   "Cycling"
   ],
   "layout": "normal"
  },
@@ -10254,6 +10508,39 @@
   ],
   "layout": "normal"
  },
+ "condescend": {
+  "name": "Condescend",
+  "wanted": "Condescend",
+  "set": "5dn",
+  "set_name": "Fifth Dawn",
+  "collector_number": "27",
+  "released": "2004-06-04",
+  "rarity": "common",
+  "mana_cost": "{X}{U}",
+  "cmc": 1.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/e/8/e8303b80-e29a-46b8-90b0-c0cfe551b435.jpg?1783944406",
+   "large": "https://cards.scryfall.io/large/front/e/8/e8303b80-e29a-46b8-90b0-c0cfe551b435.jpg?1783944406",
+   "small": "https://cards.scryfall.io/small/front/e/8/e8303b80-e29a-46b8-90b0-c0cfe551b435.jpg?1783944406"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/5dn/27/condescend?utm_source=api",
+  "oracle_text": "Counter target spell unless its controller pays {X}. Scry 2. (Look at the top two cards of your library, then put any number of them on the bottom and the rest on top in any order.)",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [
+   "Scry"
+  ],
+  "layout": "normal"
+ },
  "conductive machete": {
   "name": "Conductive Machete",
   "wanted": "Conductive Machete",
@@ -10349,6 +10636,37 @@
   "keywords": [
    "Enchant"
   ],
+  "layout": "normal"
+ },
+ "confounding riddle": {
+  "name": "Confounding Riddle",
+  "wanted": "Confounding Riddle",
+  "set": "lci",
+  "set_name": "The Lost Caverns of Ixalan",
+  "collector_number": "50",
+  "released": "2023-11-17",
+  "rarity": "uncommon",
+  "mana_cost": "{2}{U}",
+  "cmc": 3.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/f/2/f2ae23db-c391-402c-9568-65447cada66e.jpg?1783913798",
+   "large": "https://cards.scryfall.io/large/front/f/2/f2ae23db-c391-402c-9568-65447cada66e.jpg?1783913798",
+   "small": "https://cards.scryfall.io/small/front/f/2/f2ae23db-c391-402c-9568-65447cada66e.jpg?1783913798"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/lci/50/confounding-riddle?utm_source=api",
+  "oracle_text": "Choose one —\n• Look at the top four cards of your library. Put one of them into your hand and the rest into your graveyard.\n• Counter target spell unless its controller pays {4}.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
   "layout": "normal"
  },
  "confusticate and bebother": {
@@ -10449,6 +10767,39 @@
    "Aftermath"
   ],
   "layout": "split"
+ },
+ "consign to memory": {
+  "name": "Consign to Memory",
+  "wanted": "Consign to Memory",
+  "set": "mh3",
+  "set_name": "Modern Horizons 3",
+  "collector_number": "54",
+  "released": "2024-06-14",
+  "rarity": "uncommon",
+  "mana_cost": "{U}",
+  "cmc": 1.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/b/c/bc95af55-d1dd-4fe6-adb0-3ad6db20d986.jpg?1783911293",
+   "large": "https://cards.scryfall.io/large/front/b/c/bc95af55-d1dd-4fe6-adb0-3ad6db20d986.jpg?1783911293",
+   "small": "https://cards.scryfall.io/small/front/b/c/bc95af55-d1dd-4fe6-adb0-3ad6db20d986.jpg?1783911293"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/mh3/54/consign-to-memory?utm_source=api",
+  "oracle_text": "Replicate {1} (When you cast this spell, copy it for each time you paid its replicate cost. You may choose new targets for the copies.)\nCounter target triggered ability or colorless spell.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [
+   "Replicate"
+  ],
+  "layout": "normal"
  },
  "constable odo": {
   "name": "Constable Odo",
@@ -10862,6 +11213,37 @@
   "oracle_text": "This artifact enters with two +1/+1 counters on it.\n{T}: Move a +1/+1 counter from this artifact onto target creature you control. Activate only as a sorcery.\nWhenever a modified creature you control leaves the battlefield, put a +1/+1 counter on this artifact. (Equipment, Auras you control, and counters are modifications.)",
   "colors": [
    "W"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
+  "layout": "normal"
+ },
+ "counterspell": {
+  "name": "Counterspell",
+  "wanted": "Counterspell",
+  "set": "lea",
+  "set_name": "Limited Edition Alpha",
+  "collector_number": "54",
+  "released": "1993-08-05",
+  "rarity": "uncommon",
+  "mana_cost": "{U}{U}",
+  "cmc": 2.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/0/d/0df55e3f-14de-46ef-b6b1-616618724d9e.jpg?1783948707",
+   "large": "https://cards.scryfall.io/large/front/0/d/0df55e3f-14de-46ef-b6b1-616618724d9e.jpg?1783948707",
+   "small": "https://cards.scryfall.io/small/front/0/d/0df55e3f-14de-46ef-b6b1-616618724d9e.jpg?1783948707"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/lea/54/counterspell?utm_source=api",
+  "oracle_text": "Counter target spell.",
+  "colors": [
+   "U"
   ],
   "power": null,
   "toughness": null,
@@ -12263,6 +12645,37 @@
   ],
   "layout": "normal"
  },
+ "daze": {
+  "name": "Daze",
+  "wanted": "Daze",
+  "set": "nem",
+  "set_name": "Nemesis",
+  "collector_number": "30",
+  "released": "2000-02-14",
+  "rarity": "common",
+  "mana_cost": "{1}{U}",
+  "cmc": 2.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/d/0/d03bff25-0d5e-4dcf-8d75-6df846afea3b.jpg?1789015977",
+   "large": "https://cards.scryfall.io/large/front/d/0/d03bff25-0d5e-4dcf-8d75-6df846afea3b.jpg?1789015977",
+   "small": "https://cards.scryfall.io/small/front/d/0/d03bff25-0d5e-4dcf-8d75-6df846afea3b.jpg?1789015977"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/nem/30/daze?utm_source=api",
+  "oracle_text": "You may return an Island you control to its owner's hand rather than pay this spell's mana cost.\nCounter target spell unless its controller pays {1}.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
+  "layout": "normal"
+ },
  "dazzling angel": {
   "name": "Dazzling Angel",
   "wanted": "Dazzling Angel",
@@ -12499,6 +12912,37 @@
   "keywords": [
    "Cycling"
   ],
+  "layout": "normal"
+ },
+ "deem inferior": {
+  "name": "Deem Inferior",
+  "wanted": "Deem Inferior",
+  "set": "mh3",
+  "set_name": "Modern Horizons 3",
+  "collector_number": "57",
+  "released": "2024-06-14",
+  "rarity": "common",
+  "mana_cost": "{3}{U}",
+  "cmc": 4.0,
+  "type_line": "Sorcery",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/c/c/cc0835c7-58ca-4f16-984a-c590ce6a229a.jpg?1783911291",
+   "large": "https://cards.scryfall.io/large/front/c/c/cc0835c7-58ca-4f16-984a-c590ce6a229a.jpg?1783911291",
+   "small": "https://cards.scryfall.io/small/front/c/c/cc0835c7-58ca-4f16-984a-c590ce6a229a.jpg?1783911291"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/mh3/57/deem-inferior?utm_source=api",
+  "oracle_text": "This spell costs {1} less to cast for each card you've drawn this turn.\nThe owner of target nonland permanent puts it into their library second from the top or on the bottom.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
   "layout": "normal"
  },
  "deep-cavern bat": {
@@ -12834,6 +13278,37 @@
   "keywords": [
    "Endure"
   ],
+  "layout": "normal"
+ },
+ "desculpting blast": {
+  "name": "Desculpting Blast",
+  "wanted": "Desculpting Blast",
+  "set": "eoe",
+  "set_name": "Edge of Eternities",
+  "collector_number": "54",
+  "released": "2025-08-01",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{U}",
+  "cmc": 2.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/7/7/77fdbf32-b5f4-4346-846d-d8e0e53e6e53.jpg?1783905983",
+   "large": "https://cards.scryfall.io/large/front/7/7/77fdbf32-b5f4-4346-846d-d8e0e53e6e53.jpg?1783905983",
+   "small": "https://cards.scryfall.io/small/front/7/7/77fdbf32-b5f4-4346-846d-d8e0e53e6e53.jpg?1783905983"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/eoe/54/desculpting-blast?utm_source=api",
+  "oracle_text": "Return target nonland permanent to its owner's hand. If it was attacking, create a 1/1 colorless Drone artifact creature token with flying and \"This token can block only creatures with flying.\"",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
   "layout": "normal"
  },
  "desolation prowler": {
@@ -13695,6 +14170,39 @@
   "loyalty": null,
   "keywords": [
    "Flying"
+  ],
+  "layout": "normal"
+ },
+ "divide by zero": {
+  "name": "Divide by Zero",
+  "wanted": "Divide by Zero",
+  "set": "stx",
+  "set_name": "Strixhaven: School of Mages",
+  "collector_number": "41",
+  "released": "2021-04-23",
+  "rarity": "uncommon",
+  "mana_cost": "{2}{U}",
+  "cmc": 3.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/1/9/1958d96e-ec44-48ab-80b1-5b01a24ac7b8.jpg?1783927380",
+   "large": "https://cards.scryfall.io/large/front/1/9/1958d96e-ec44-48ab-80b1-5b01a24ac7b8.jpg?1783927380",
+   "small": "https://cards.scryfall.io/small/front/1/9/1958d96e-ec44-48ab-80b1-5b01a24ac7b8.jpg?1783927380"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/stx/41/divide-by-zero?utm_source=api",
+  "oracle_text": "Return target spell or permanent with mana value 1 or greater to its owner's hand.\nLearn. (You may reveal a Lesson card you own from outside the game and put it into your hand, or discard a card to draw a card.)",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [
+   "Learn"
   ],
   "layout": "normal"
  },
@@ -16439,6 +16947,39 @@
   "keywords": [],
   "layout": "normal"
  },
+ "ephara's dispersal": {
+  "name": "Ephara's Dispersal",
+  "wanted": "Ephara's Dispersal",
+  "set": "mom",
+  "set_name": "March of the Machine",
+  "collector_number": "55",
+  "released": "2023-04-21",
+  "rarity": "common",
+  "mana_cost": "{2}{U}",
+  "cmc": 3.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/b/0/b0bcc71f-72ec-4a76-9393-ed3ea61eeeb6.jpg?1783917039",
+   "large": "https://cards.scryfall.io/large/front/b/0/b0bcc71f-72ec-4a76-9393-ed3ea61eeeb6.jpg?1783917039",
+   "small": "https://cards.scryfall.io/small/front/b/0/b0bcc71f-72ec-4a76-9393-ed3ea61eeeb6.jpg?1783917039"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/mom/55/epharas-dispersal?utm_source=api",
+  "oracle_text": "This spell costs {2} less to cast if it targets an attacking creature.\nReturn target creature to its owner's hand. Surveil 2. (Look at the top two cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [
+   "Surveil"
+  ],
+  "layout": "normal"
+ },
  "ephemerate": {
   "name": "Ephemerate",
   "wanted": "Ephemerate",
@@ -16556,6 +17097,37 @@
   "oracle_text": "{T}: Return another target permanent you control and all Auras you control attached to it to their owner's hand. Activate only during your turn.",
   "colors": [
    "W"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
+  "layout": "normal"
+ },
+ "essence scatter": {
+  "name": "Essence Scatter",
+  "wanted": "Essence Scatter",
+  "set": "m10",
+  "set_name": "Magic 2010",
+  "collector_number": "51",
+  "released": "2009-07-17",
+  "rarity": "common",
+  "mana_cost": "{1}{U}",
+  "cmc": 2.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/c/2/c231101e-6620-46fc-a0ad-a53291d12dc2.jpg?1783942393",
+   "large": "https://cards.scryfall.io/large/front/c/2/c231101e-6620-46fc-a0ad-a53291d12dc2.jpg?1783942393",
+   "small": "https://cards.scryfall.io/small/front/c/2/c231101e-6620-46fc-a0ad-a53291d12dc2.jpg?1783942393"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/m10/51/essence-scatter?utm_source=api",
+  "oracle_text": "Counter target creature spell.",
+  "colors": [
+   "U"
   ],
   "power": null,
   "toughness": null,
@@ -17022,6 +17594,37 @@
   ],
   "layout": "normal"
  },
+ "exclude": {
+  "name": "Exclude",
+  "wanted": "Exclude",
+  "set": "inv",
+  "set_name": "Invasion",
+  "collector_number": "56",
+  "released": "2000-10-02",
+  "rarity": "common",
+  "mana_cost": "{2}{U}",
+  "cmc": 3.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/a/e/aeb359c8-209c-455f-84b2-970e5678a9fa.jpg?1783945707",
+   "large": "https://cards.scryfall.io/large/front/a/e/aeb359c8-209c-455f-84b2-970e5678a9fa.jpg?1783945707",
+   "small": "https://cards.scryfall.io/small/front/a/e/aeb359c8-209c-455f-84b2-970e5678a9fa.jpg?1783945707"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/inv/56/exclude?utm_source=api",
+  "oracle_text": "Counter target creature spell.\nDraw a card.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
+  "layout": "normal"
+ },
  "exdeath, void warlock // neo exdeath, dimension's end": {
   "name": "Exdeath, Void Warlock // Neo Exdeath, Dimension's End",
   "wanted": "Exdeath, Void Warlock // Neo Exdeath, Dimension's End",
@@ -17091,6 +17694,39 @@
   "toughness": null,
   "loyalty": null,
   "keywords": [],
+  "layout": "normal"
+ },
+ "expel from orazca": {
+  "name": "Expel from Orazca",
+  "wanted": "Expel from Orazca",
+  "set": "rix",
+  "set_name": "Rivals of Ixalan",
+  "collector_number": "37",
+  "released": "2018-01-19",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{U}",
+  "cmc": 2.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/6/4/64f5119f-3921-48a5-a8fb-0cb1bbabde30.jpg?1783935325",
+   "large": "https://cards.scryfall.io/large/front/6/4/64f5119f-3921-48a5-a8fb-0cb1bbabde30.jpg?1783935325",
+   "small": "https://cards.scryfall.io/small/front/6/4/64f5119f-3921-48a5-a8fb-0cb1bbabde30.jpg?1783935325"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/rix/37/expel-from-orazca?utm_source=api",
+  "oracle_text": "Ascend (If you control ten or more permanents, you get the city's blessing for the rest of the game.)\nReturn target nonland permanent to its owner's hand. If you have the city's blessing, you may put that permanent on top of its owner's library instead.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [
+   "Ascend"
+  ],
   "layout": "normal"
  },
  "expendable lackey": {
@@ -17389,6 +18025,39 @@
   "keywords": [
    "Flying",
    "Learn"
+  ],
+  "layout": "normal"
+ },
+ "fading hope": {
+  "name": "Fading Hope",
+  "wanted": "Fading Hope",
+  "set": "mid",
+  "set_name": "Innistrad: Midnight Hunt",
+  "collector_number": "51",
+  "released": "2021-09-24",
+  "rarity": "uncommon",
+  "mana_cost": "{U}",
+  "cmc": 1.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/c/2/c2fb1fff-12be-4bd5-8dba-c36e84d49651.jpg?1783925643",
+   "large": "https://cards.scryfall.io/large/front/c/2/c2fb1fff-12be-4bd5-8dba-c36e84d49651.jpg?1783925643",
+   "small": "https://cards.scryfall.io/small/front/c/2/c2fb1fff-12be-4bd5-8dba-c36e84d49651.jpg?1783925643"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/mid/51/fading-hope?utm_source=api",
+  "oracle_text": "Return target creature to its owner's hand. If its mana value was 3 or less, scry 1. (Look at the top card of your library. You may put that card on the bottom.)",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [
+   "Scry"
   ],
   "layout": "normal"
  },
@@ -19571,6 +20240,68 @@
   ],
   "layout": "normal"
  },
+ "force of will": {
+  "name": "Force of Will",
+  "wanted": "Force of Will",
+  "set": "all",
+  "set_name": "Alliances",
+  "collector_number": "28",
+  "released": "1996-06-10",
+  "rarity": "uncommon",
+  "mana_cost": "{3}{U}{U}",
+  "cmc": 5.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/9/a/9a879b60-4381-447d-8a5a-8e0b6a1d49ca.jpg?1783947196",
+   "large": "https://cards.scryfall.io/large/front/9/a/9a879b60-4381-447d-8a5a-8e0b6a1d49ca.jpg?1783947196",
+   "small": "https://cards.scryfall.io/small/front/9/a/9a879b60-4381-447d-8a5a-8e0b6a1d49ca.jpg?1783947196"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/all/28/force-of-will?utm_source=api",
+  "oracle_text": "You may pay 1 life and exile a blue card from your hand rather than pay this spell's mana cost.\nCounter target spell.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
+  "layout": "normal"
+ },
+ "force spike": {
+  "name": "Force Spike",
+  "wanted": "Force Spike",
+  "set": "leg",
+  "set_name": "Legends",
+  "collector_number": "58",
+  "released": "1994-06-01",
+  "rarity": "common",
+  "mana_cost": "{U}",
+  "cmc": 1.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/7/0/70e64028-ae96-4950-aa6c-9d347409fad3.jpg?1783948076",
+   "large": "https://cards.scryfall.io/large/front/7/0/70e64028-ae96-4950-aa6c-9d347409fad3.jpg?1783948076",
+   "small": "https://cards.scryfall.io/small/front/7/0/70e64028-ae96-4950-aa6c-9d347409fad3.jpg?1783948076"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/leg/58/force-spike?utm_source=api",
+  "oracle_text": "Counter target spell unless its controller pays {1}.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
+  "layout": "normal"
+ },
  "forecasting fortune teller": {
   "name": "Forecasting Fortune Teller",
   "wanted": "Forecasting Fortune Teller",
@@ -21156,6 +21887,37 @@
   ],
   "layout": "normal"
  },
+ "geistwave": {
+  "name": "Geistwave",
+  "wanted": "Geistwave",
+  "set": "mid",
+  "set_name": "Innistrad: Midnight Hunt",
+  "collector_number": "56",
+  "released": "2021-09-24",
+  "rarity": "common",
+  "mana_cost": "{1}{U}",
+  "cmc": 2.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/f/0/f0e3d1ac-bec2-4bba-a6cf-a823996dde2d.jpg?1783925641",
+   "large": "https://cards.scryfall.io/large/front/f/0/f0e3d1ac-bec2-4bba-a6cf-a823996dde2d.jpg?1783925641",
+   "small": "https://cards.scryfall.io/small/front/f/0/f0e3d1ac-bec2-4bba-a6cf-a823996dde2d.jpg?1783925641"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/mid/56/geistwave?utm_source=api",
+  "oracle_text": "Return target nonland permanent to its owner's hand. If you controlled that permanent, draw a card.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
+  "layout": "normal"
+ },
  "gene pollinator": {
   "name": "Gene Pollinator",
   "wanted": "Gene Pollinator",
@@ -21488,6 +22250,37 @@
   "keywords": [
    "Trample"
   ],
+  "layout": "normal"
+ },
+ "get out": {
+  "name": "Get Out",
+  "wanted": "Get Out",
+  "set": "dsk",
+  "set_name": "Duskmourn: House of Horror",
+  "collector_number": "60",
+  "released": "2024-09-27",
+  "rarity": "uncommon",
+  "mana_cost": "{U}{U}",
+  "cmc": 2.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/5/d/5d9471c8-2db9-4ce3-a1e5-42b85134cb8e.jpg?1783909494",
+   "large": "https://cards.scryfall.io/large/front/5/d/5d9471c8-2db9-4ce3-a1e5-42b85134cb8e.jpg?1783909494",
+   "small": "https://cards.scryfall.io/small/front/5/d/5d9471c8-2db9-4ce3-a1e5-42b85134cb8e.jpg?1783909494"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/dsk/60/get-out?utm_source=api",
+  "oracle_text": "Choose one —\n• Counter target creature or enchantment spell.\n• Return one or two target creatures and/or enchantments you own to your hand.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
   "layout": "normal"
  },
  "getaway glamer": {
@@ -24972,6 +25765,37 @@
   ],
   "layout": "normal"
  },
+ "gust of wind": {
+  "name": "Gust of Wind",
+  "wanted": "Gust of Wind",
+  "set": "iko",
+  "set_name": "Ikoria: Lair of Behemoths",
+  "collector_number": "54",
+  "released": "2020-04-24",
+  "rarity": "common",
+  "mana_cost": "{3}{U}",
+  "cmc": 4.0,
+  "type_line": "Sorcery",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/f/a/faabea92-d8cf-4591-b528-3e597d56b31f.jpg?1783931074",
+   "large": "https://cards.scryfall.io/large/front/f/a/faabea92-d8cf-4591-b528-3e597d56b31f.jpg?1783931074",
+   "small": "https://cards.scryfall.io/small/front/f/a/faabea92-d8cf-4591-b528-3e597d56b31f.jpg?1783931074"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/iko/54/gust-of-wind?utm_source=api",
+  "oracle_text": "This spell costs {2} less to cast if you control a creature with flying.\nReturn target nonland permanent you don't control to its owner's hand.\nDraw a card.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
+  "layout": "normal"
+ },
  "gut, true soul zealot": {
   "name": "Gut, True Soul Zealot",
   "wanted": "Gut, True Soul Zealot",
@@ -27659,6 +28483,42 @@
   "keywords": [],
   "layout": "normal"
  },
+ "ice magic": {
+  "name": "Ice Magic",
+  "wanted": "Ice Magic",
+  "set": "fin",
+  "set_name": "Final Fantasy",
+  "collector_number": "56",
+  "released": "2025-06-13",
+  "rarity": "common",
+  "mana_cost": "{1}{U}",
+  "cmc": 2.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/9/d/9dabd626-7ec3-4913-babb-d5d3fd5e32d5.jpg?1783906635",
+   "large": "https://cards.scryfall.io/large/front/9/d/9dabd626-7ec3-4913-babb-d5d3fd5e32d5.jpg?1783906635",
+   "small": "https://cards.scryfall.io/small/front/9/d/9dabd626-7ec3-4913-babb-d5d3fd5e32d5.jpg?1783906635"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/fin/56/ice-magic?utm_source=api",
+  "oracle_text": "Tiered (Choose one additional cost.)\n• Blizzard — {0} — Return target creature to its owner's hand.\n• Blizzara — {2} — Target creature's owner puts it on their choice of the top or bottom of their library.\n• Blizzaga — {5}{U} — Target creature's owner shuffles it into their library.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [
+   "Blizzard",
+   "Blizzara",
+   "Blizzaga",
+   "Tiered"
+  ],
+  "layout": "normal"
+ },
  "icewrought sentry": {
   "name": "Icewrought Sentry",
   "wanted": "Icewrought Sentry",
@@ -28891,6 +29751,72 @@
   "toughness": null,
   "loyalty": null,
   "keywords": [],
+  "layout": "normal"
+ },
+ "into the flood maw": {
+  "name": "Into the Flood Maw",
+  "wanted": "Into the Flood Maw",
+  "set": "blb",
+  "set_name": "Bloomburrow",
+  "collector_number": "52",
+  "released": "2024-08-02",
+  "rarity": "uncommon",
+  "mana_cost": "{U}",
+  "cmc": 1.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/5/0/50b9575a-53d9-4df7-b86c-cda021107d3f.jpg?1783910850",
+   "large": "https://cards.scryfall.io/large/front/5/0/50b9575a-53d9-4df7-b86c-cda021107d3f.jpg?1783910850",
+   "small": "https://cards.scryfall.io/small/front/5/0/50b9575a-53d9-4df7-b86c-cda021107d3f.jpg?1783910850"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/blb/52/into-the-flood-maw?utm_source=api",
+  "oracle_text": "Gift a tapped Fish (You may promise an opponent a gift as you cast this spell. If you do, they create a tapped 1/1 blue Fish creature token before its other effects.)\nReturn target creature an opponent controls to its owner's hand. If the gift was promised, instead return target nonland permanent an opponent controls to its owner's hand.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [
+   "Gift"
+  ],
+  "layout": "normal"
+ },
+ "into the roil": {
+  "name": "Into the Roil",
+  "wanted": "Into the Roil",
+  "set": "zen",
+  "set_name": "Zendikar",
+  "collector_number": "48",
+  "released": "2009-10-02",
+  "rarity": "common",
+  "mana_cost": "{1}{U}",
+  "cmc": 2.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/5/d/5dba9972-dd8b-407b-9374-a8f0ed1a96db.jpg?1783942164",
+   "large": "https://cards.scryfall.io/large/front/5/d/5dba9972-dd8b-407b-9374-a8f0ed1a96db.jpg?1783942164",
+   "small": "https://cards.scryfall.io/small/front/5/d/5dba9972-dd8b-407b-9374-a8f0ed1a96db.jpg?1783942164"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/zen/48/into-the-roil?utm_source=api",
+  "oracle_text": "Kicker {1}{U} (You may pay an additional {1}{U} as you cast this spell.)\nReturn target nonland permanent to its owner's hand. If this spell was kicked, draw a card.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [
+   "Kicker"
+  ],
   "layout": "normal"
  },
  "intrepid ace": {
@@ -30424,6 +31350,39 @@
   "toughness": "1",
   "loyalty": null,
   "keywords": [],
+  "layout": "normal"
+ },
+ "just the wind": {
+  "name": "Just the Wind",
+  "wanted": "Just the Wind",
+  "set": "soi",
+  "set_name": "Shadows over Innistrad",
+  "collector_number": "71",
+  "released": "2016-04-08",
+  "rarity": "common",
+  "mana_cost": "{1}{U}",
+  "cmc": 2.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/9/8/98b3d18c-7029-4eff-a918-f75e7d9d79d7.jpg?1783937795",
+   "large": "https://cards.scryfall.io/large/front/9/8/98b3d18c-7029-4eff-a918-f75e7d9d79d7.jpg?1783937795",
+   "small": "https://cards.scryfall.io/small/front/9/8/98b3d18c-7029-4eff-a918-f75e7d9d79d7.jpg?1783937795"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/soi/71/just-the-wind?utm_source=api",
+  "oracle_text": "Return target creature to its owner's hand.\nMadness {U} (If you discard this card, discard it into exile. When you do, cast it for its madness cost or put it into your graveyard.)",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [
+   "Madness"
+  ],
   "layout": "normal"
  },
  "justice strike": {
@@ -33717,6 +34676,37 @@
   ],
   "layout": "transform"
  },
+ "lofty denial": {
+  "name": "Lofty Denial",
+  "wanted": "Lofty Denial",
+  "set": "m21",
+  "set_name": "Core Set 2021",
+  "collector_number": "56",
+  "released": "2020-07-03",
+  "rarity": "common",
+  "mana_cost": "{1}{U}",
+  "cmc": 2.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/6/4/64832674-beb1-446e-b2f7-8a5e271139a5.jpg?1783930725",
+   "large": "https://cards.scryfall.io/large/front/6/4/64832674-beb1-446e-b2f7-8a5e271139a5.jpg?1783930725",
+   "small": "https://cards.scryfall.io/small/front/6/4/64832674-beb1-446e-b2f7-8a5e271139a5.jpg?1783930725"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/m21/56/lofty-denial?utm_source=api",
+  "oracle_text": "Counter target spell unless its controller pays {1}. If you control a creature with flying, counter that spell unless its controller pays {4} instead.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
+  "layout": "normal"
+ },
  "lone rider // it that rides as one": {
   "name": "Lone Rider // It That Rides as One",
   "wanted": "Lone Rider // It That Rides as One",
@@ -33986,6 +34976,39 @@
   "toughness": null,
   "loyalty": null,
   "keywords": [],
+  "layout": "normal"
+ },
+ "lose focus": {
+  "name": "Lose Focus",
+  "wanted": "Lose Focus",
+  "set": "mh2",
+  "set_name": "Modern Horizons 2",
+  "collector_number": "49",
+  "released": "2021-06-18",
+  "rarity": "common",
+  "mana_cost": "{1}{U}",
+  "cmc": 2.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/9/8/985bdb0c-ce6c-4506-8163-76f3b2fdf5fb.jpg?1797747375",
+   "large": "https://cards.scryfall.io/large/front/9/8/985bdb0c-ce6c-4506-8163-76f3b2fdf5fb.jpg?1797747375",
+   "small": "https://cards.scryfall.io/small/front/9/8/985bdb0c-ce6c-4506-8163-76f3b2fdf5fb.jpg?1797747375"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/mh2/49/lose-focus?utm_source=api",
+  "oracle_text": "Replicate {U} (When you cast this spell, copy it for each time you paid its replicate cost. You may choose new targets for the copies.)\nCounter target spell unless its controller pays {2}.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [
+   "Replicate"
+  ],
   "layout": "normal"
  },
  "lotleth giant": {
@@ -34459,6 +35482,39 @@
   ],
   "layout": "normal"
  },
+ "make disappear": {
+  "name": "Make Disappear",
+  "wanted": "Make Disappear",
+  "set": "snc",
+  "set_name": "Streets of New Capenna",
+  "collector_number": "49",
+  "released": "2022-04-29",
+  "rarity": "common",
+  "mana_cost": "{1}{U}",
+  "cmc": 2.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/3/f/3f2d6a21-ea77-484b-9e3a-1bd49806f907.jpg?1783923144",
+   "large": "https://cards.scryfall.io/large/front/3/f/3f2d6a21-ea77-484b-9e3a-1bd49806f907.jpg?1783923144",
+   "small": "https://cards.scryfall.io/small/front/3/f/3f2d6a21-ea77-484b-9e3a-1bd49806f907.jpg?1783923144"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/snc/49/make-disappear?utm_source=api",
+  "oracle_text": "Casualty 1 (As you cast this spell, you may sacrifice a creature with power 1 or greater. When you do, copy this spell and you may choose a new target for the copy.)\nCounter target spell unless its controller pays {2}.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [
+   "Casualty"
+  ],
+  "layout": "normal"
+ },
  "make your own luck": {
   "name": "Make Your Own Luck",
   "wanted": "Make Your Own Luck",
@@ -34622,6 +35678,68 @@
   "keywords": [
    "Ward"
   ],
+  "layout": "normal"
+ },
+ "mana drain": {
+  "name": "Mana Drain",
+  "wanted": "Mana Drain",
+  "set": "leg",
+  "set_name": "Legends",
+  "collector_number": "65",
+  "released": "1994-06-01",
+  "rarity": "uncommon",
+  "mana_cost": "{U}{U}",
+  "cmc": 2.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/e/6/e691adef-3027-4e6a-889f-9f4e2df36a7c.jpg?1783948074",
+   "large": "https://cards.scryfall.io/large/front/e/6/e691adef-3027-4e6a-889f-9f4e2df36a7c.jpg?1783948074",
+   "small": "https://cards.scryfall.io/small/front/e/6/e691adef-3027-4e6a-889f-9f4e2df36a7c.jpg?1783948074"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/leg/65/mana-drain?utm_source=api",
+  "oracle_text": "Counter target spell. At the beginning of your next main phase, add an amount of {C} equal to that spell's mana value.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
+  "layout": "normal"
+ },
+ "mana leak": {
+  "name": "Mana Leak",
+  "wanted": "Mana Leak",
+  "set": "sth",
+  "set_name": "Stronghold",
+  "collector_number": "36",
+  "released": "1998-03-02",
+  "rarity": "common",
+  "mana_cost": "{1}{U}",
+  "cmc": 2.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/a/b/abcaf16d-aa02-43e2-aa38-bb1835d47a05.jpg?1783946567",
+   "large": "https://cards.scryfall.io/large/front/a/b/abcaf16d-aa02-43e2-aa38-bb1835d47a05.jpg?1783946567",
+   "small": "https://cards.scryfall.io/small/front/a/b/abcaf16d-aa02-43e2-aa38-bb1835d47a05.jpg?1783946567"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/sth/36/mana-leak?utm_source=api",
+  "oracle_text": "Counter target spell unless its controller pays {3}.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
   "layout": "normal"
  },
  "mana tithe": {
@@ -35550,6 +36668,37 @@
    "Flying",
    "Affinity"
   ],
+  "layout": "normal"
+ },
+ "memory lapse": {
+  "name": "Memory Lapse",
+  "wanted": "Memory Lapse",
+  "set": "hml",
+  "set_name": "Homelands",
+  "collector_number": "32a",
+  "released": "1995-10-01",
+  "rarity": "common",
+  "mana_cost": "{1}{U}",
+  "cmc": 2.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/3/d/3d2cc591-3a81-468a-91a4-3c3aac83a21a.jpg?1783947296",
+   "large": "https://cards.scryfall.io/large/front/3/d/3d2cc591-3a81-468a-91a4-3c3aac83a21a.jpg?1783947296",
+   "small": "https://cards.scryfall.io/small/front/3/d/3d2cc591-3a81-468a-91a4-3c3aac83a21a.jpg?1783947296"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/hml/32a/memory-lapse?utm_source=api",
+  "oracle_text": "Counter target spell. If that spell is countered this way, put it on top of its owner's library instead of into that player's graveyard.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
   "layout": "normal"
  },
  "meneldor, swift savior": {
@@ -36741,6 +37890,39 @@
   "keywords": [
    "Ward",
    "Channel"
+  ],
+  "layout": "normal"
+ },
+ "miscalculation": {
+  "name": "Miscalculation",
+  "wanted": "Miscalculation",
+  "set": "ulg",
+  "set_name": "Urza's Legacy",
+  "collector_number": "36",
+  "released": "1999-02-15",
+  "rarity": "common",
+  "mana_cost": "{1}{U}",
+  "cmc": 2.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/4/b/4b4956a2-9a39-4152-9c98-70e4b2acfa26.jpg?1783946245",
+   "large": "https://cards.scryfall.io/large/front/4/b/4b4956a2-9a39-4152-9c98-70e4b2acfa26.jpg?1783946245",
+   "small": "https://cards.scryfall.io/small/front/4/b/4b4956a2-9a39-4152-9c98-70e4b2acfa26.jpg?1783946245"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/ulg/36/miscalculation?utm_source=api",
+  "oracle_text": "Counter target spell unless its controller pays {2}.\nCycling {2} ({2}, Discard this card: Draw a card.)",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [
+   "Cycling"
   ],
   "layout": "normal"
  },
@@ -38502,6 +39684,37 @@
   "keywords": [
    "Food"
   ],
+  "layout": "normal"
+ },
+ "negate": {
+  "name": "Negate",
+  "wanted": "Negate",
+  "set": "mor",
+  "set_name": "Morningtide",
+  "collector_number": "43",
+  "released": "2008-02-01",
+  "rarity": "common",
+  "mana_cost": "{1}{U}",
+  "cmc": 2.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/5/a/5a501252-e722-4ebf-bcf7-f53a42745fa7.jpg?1783942799",
+   "large": "https://cards.scryfall.io/large/front/5/a/5a501252-e722-4ebf-bcf7-f53a42745fa7.jpg?1783942799",
+   "small": "https://cards.scryfall.io/small/front/5/a/5a501252-e722-4ebf-bcf7-f53a42745fa7.jpg?1783942799"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/mor/43/negate?utm_source=api",
+  "oracle_text": "Counter target noncreature spell.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
   "layout": "normal"
  },
  "neighborhood guardian": {
@@ -41761,6 +42974,39 @@
   "keywords": [],
   "layout": "normal"
  },
+ "phantom interference": {
+  "name": "Phantom Interference",
+  "wanted": "Phantom Interference",
+  "set": "otj",
+  "set_name": "Outlaws of Thunder Junction",
+  "collector_number": "61",
+  "released": "2024-04-19",
+  "rarity": "common",
+  "mana_cost": "{U}",
+  "cmc": 1.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/0/0/00bf4dd1-5468-4594-9c7b-0737610f19d4.jpg?1783911842",
+   "large": "https://cards.scryfall.io/large/front/0/0/00bf4dd1-5468-4594-9c7b-0737610f19d4.jpg?1783911842",
+   "small": "https://cards.scryfall.io/small/front/0/0/00bf4dd1-5468-4594-9c7b-0737610f19d4.jpg?1783911842"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/otj/61/phantom-interference?utm_source=api",
+  "oracle_text": "Spree (Choose one or more additional costs.)\n+ {3} — Create a 2/2 white Spirit creature token with flying.\n+ {1} — Counter target spell unless its controller pays {2}.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [
+   "Spree"
+  ],
+  "layout": "normal"
+ },
  "phoenix chick": {
   "name": "Phoenix Chick",
   "wanted": "Phoenix Chick",
@@ -43729,6 +44975,37 @@
   "keywords": [
    "Proliferate"
   ],
+  "layout": "normal"
+ },
+ "psionic blast": {
+  "name": "Psionic Blast",
+  "wanted": "Psionic Blast",
+  "set": "lea",
+  "set_name": "Limited Edition Alpha",
+  "collector_number": "74",
+  "released": "1993-08-05",
+  "rarity": "uncommon",
+  "mana_cost": "{2}{U}",
+  "cmc": 3.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/a/6/a6a86e6e-bfff-46af-9d36-c912901fea92.jpg?1783948702",
+   "large": "https://cards.scryfall.io/large/front/a/6/a6a86e6e-bfff-46af-9d36-c912901fea92.jpg?1783948702",
+   "small": "https://cards.scryfall.io/small/front/a/6/a6a86e6e-bfff-46af-9d36-c912901fea92.jpg?1783948702"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/lea/74/psionic-blast?utm_source=api",
+  "oracle_text": "Psionic Blast deals 4 damage to any target and 2 damage to you.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
   "layout": "normal"
  },
  "psychic symbiont": {
@@ -46012,6 +47289,37 @@
   "keywords": [],
   "layout": "normal"
  },
+ "refute": {
+  "name": "Refute",
+  "wanted": "Refute",
+  "set": "fdn",
+  "set_name": "Foundations",
+  "collector_number": "48",
+  "released": "2024-11-15",
+  "rarity": "common",
+  "mana_cost": "{1}{U}{U}",
+  "cmc": 3.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/3/8/38806934-dd9c-4ad4-a59c-a16dce03a14a.jpg?1783909115",
+   "large": "https://cards.scryfall.io/large/front/3/8/38806934-dd9c-4ad4-a59c-a16dce03a14a.jpg?1783909115",
+   "small": "https://cards.scryfall.io/small/front/3/8/38806934-dd9c-4ad4-a59c-a16dce03a14a.jpg?1783909115"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/fdn/48/refute?utm_source=api",
+  "oracle_text": "Counter target spell. Draw a card, then discard a card.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
+  "layout": "normal"
+ },
  "reinforced ronin": {
   "name": "Reinforced Ronin",
   "wanted": "Reinforced Ronin",
@@ -46110,6 +47418,37 @@
   ],
   "layout": "normal"
  },
+ "remand": {
+  "name": "Remand",
+  "wanted": "Remand",
+  "set": "rav",
+  "set_name": "Ravnica: City of Guilds",
+  "collector_number": "63",
+  "released": "2005-10-07",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{U}",
+  "cmc": 2.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/5/8/581f3780-c480-48c6-b15c-1618f2feccb9.jpg?1783943680",
+   "large": "https://cards.scryfall.io/large/front/5/8/581f3780-c480-48c6-b15c-1618f2feccb9.jpg?1783943680",
+   "small": "https://cards.scryfall.io/small/front/5/8/581f3780-c480-48c6-b15c-1618f2feccb9.jpg?1783943680"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/rav/63/remand?utm_source=api",
+  "oracle_text": "Counter target spell. If that spell is countered this way, put it into its owner's hand instead of into that player's graveyard.\nDraw a card.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
+  "layout": "normal"
+ },
  "renegade rallier": {
   "name": "Renegade Rallier",
   "wanted": "Renegade Rallier",
@@ -46176,6 +47515,37 @@
   "keywords": [],
   "layout": "normal"
  },
+ "repeal": {
+  "name": "Repeal",
+  "wanted": "Repeal",
+  "set": "gpt",
+  "set_name": "Guildpact",
+  "collector_number": "32",
+  "released": "2006-02-03",
+  "rarity": "common",
+  "mana_cost": "{X}{U}",
+  "cmc": 1.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/9/e/9e7dd929-4bba-46a6-86c9-b8ed853eb721.jpg?1783943517",
+   "large": "https://cards.scryfall.io/large/front/9/e/9e7dd929-4bba-46a6-86c9-b8ed853eb721.jpg?1783943517",
+   "small": "https://cards.scryfall.io/small/front/9/e/9e7dd929-4bba-46a6-86c9-b8ed853eb721.jpg?1783943517"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/gpt/32/repeal?utm_source=api",
+  "oracle_text": "Return target nonland permanent with mana value X to its owner's hand.\nDraw a card.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
+  "layout": "normal"
+ },
  "repel calamity": {
   "name": "Repel Calamity",
   "wanted": "Repel Calamity",
@@ -46231,6 +47601,37 @@
   "oracle_text": "Return target spell to its owner's hand.\nDraw a card.",
   "colors": [
    "W"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
+  "layout": "normal"
+ },
+ "repulse": {
+  "name": "Repulse",
+  "wanted": "Repulse",
+  "set": "inv",
+  "set_name": "Invasion",
+  "collector_number": "70",
+  "released": "2000-10-02",
+  "rarity": "common",
+  "mana_cost": "{2}{U}",
+  "cmc": 3.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/9/a/9a04e9be-48be-440e-9825-cfffd4c2b1a4.jpg?1783945703",
+   "large": "https://cards.scryfall.io/large/front/9/a/9a04e9be-48be-440e-9825-cfffd4c2b1a4.jpg?1783945703",
+   "small": "https://cards.scryfall.io/small/front/9/a/9a04e9be-48be-440e-9825-cfffd4c2b1a4.jpg?1783945703"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/inv/70/repulse?utm_source=api",
+  "oracle_text": "Return target creature to its owner's hand.\nDraw a card.",
+  "colors": [
+   "U"
   ],
   "power": null,
   "toughness": null,
@@ -47363,6 +48764,37 @@
   ],
   "layout": "normal"
  },
+ "roadside blowout": {
+  "name": "Roadside Blowout",
+  "wanted": "Roadside Blowout",
+  "set": "dft",
+  "set_name": "Aetherdrift",
+  "collector_number": "58",
+  "released": "2025-02-14",
+  "rarity": "uncommon",
+  "mana_cost": "{2}{U}",
+  "cmc": 3.0,
+  "type_line": "Sorcery",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/d/6/d6153a76-56f7-46ee-bba5-b62c0143388a.jpg?1783907905",
+   "large": "https://cards.scryfall.io/large/front/d/6/d6153a76-56f7-46ee-bba5-b62c0143388a.jpg?1783907905",
+   "small": "https://cards.scryfall.io/small/front/d/6/d6153a76-56f7-46ee-bba5-b62c0143388a.jpg?1783907905"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/dft/58/roadside-blowout?utm_source=api",
+  "oracle_text": "This spell costs {2} less to cast if it targets a permanent with mana value 1.\nReturn target creature or Vehicle an opponent controls to its owner's hand.\nDraw a card.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
+  "layout": "normal"
+ },
  "roar of the wurm": {
   "name": "Roar of the Wurm",
   "wanted": "Roar of the Wurm",
@@ -47898,6 +49330,37 @@
    "Flying",
    "Lifelink"
   ],
+  "layout": "normal"
+ },
+ "run away together": {
+  "name": "Run Away Together",
+  "wanted": "Run Away Together",
+  "set": "eld",
+  "set_name": "Throne of Eldraine",
+  "collector_number": "62",
+  "released": "2019-10-04",
+  "rarity": "common",
+  "mana_cost": "{1}{U}",
+  "cmc": 2.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/a/e/aeffc3c0-567c-442f-ba06-b7d9617c5789.jpg?1783932653",
+   "large": "https://cards.scryfall.io/large/front/a/e/aeffc3c0-567c-442f-ba06-b7d9617c5789.jpg?1783932653",
+   "small": "https://cards.scryfall.io/small/front/a/e/aeffc3c0-567c-442f-ba06-b7d9617c5789.jpg?1783932653"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/eld/62/run-away-together?utm_source=api",
+  "oracle_text": "Choose two target creatures controlled by different players. Return those creatures to their owners' hands.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
   "layout": "normal"
  },
  "rune of flight": {
@@ -51184,6 +52647,39 @@
   "keywords": [],
   "layout": "normal"
  },
+ "silent departure": {
+  "name": "Silent Departure",
+  "wanted": "Silent Departure",
+  "set": "isd",
+  "set_name": "Innistrad",
+  "collector_number": "75",
+  "released": "2011-09-30",
+  "rarity": "common",
+  "mana_cost": "{U}",
+  "cmc": 1.0,
+  "type_line": "Sorcery",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/a/1/a18dea16-d535-4310-94ff-836645253d73.jpg?1783940966",
+   "large": "https://cards.scryfall.io/large/front/a/1/a18dea16-d535-4310-94ff-836645253d73.jpg?1783940966",
+   "small": "https://cards.scryfall.io/small/front/a/1/a18dea16-d535-4310-94ff-836645253d73.jpg?1783940966"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/isd/75/silent-departure?utm_source=api",
+  "oracle_text": "Return target creature to its owner's hand.\nFlashback {4}{U} (You may cast this card from your graveyard for its flashback cost. Then exile it.)",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [
+   "Flashback"
+  ],
+  "layout": "normal"
+ },
  "silvan reveler": {
   "name": "Silvan Reveler",
   "wanted": "Silvan Reveler",
@@ -52408,6 +53904,37 @@
   ],
   "layout": "normal"
  },
+ "snap": {
+  "name": "Snap",
+  "wanted": "Snap",
+  "set": "ulg",
+  "set_name": "Urza's Legacy",
+  "collector_number": "43",
+  "released": "1999-02-15",
+  "rarity": "common",
+  "mana_cost": "{1}{U}",
+  "cmc": 2.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/f/7/f7e0549e-2d23-4ea8-b8d1-ae21af2c9091.jpg?1783946245",
+   "large": "https://cards.scryfall.io/large/front/f/7/f7e0549e-2d23-4ea8-b8d1-ae21af2c9091.jpg?1783946245",
+   "small": "https://cards.scryfall.io/small/front/f/7/f7e0549e-2d23-4ea8-b8d1-ae21af2c9091.jpg?1783946245"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/ulg/43/snap?utm_source=api",
+  "oracle_text": "Return target creature to its owner's hand. Untap up to two lands.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
+  "layout": "normal"
+ },
  "snaremaster sprite": {
   "name": "Snaremaster Sprite",
   "wanted": "Snaremaster Sprite",
@@ -53274,6 +54801,68 @@
   ],
   "power": "2",
   "toughness": "2",
+  "loyalty": null,
+  "keywords": [],
+  "layout": "normal"
+ },
+ "spell pierce": {
+  "name": "Spell Pierce",
+  "wanted": "Spell Pierce",
+  "set": "zen",
+  "set_name": "Zendikar",
+  "collector_number": "67",
+  "released": "2009-10-02",
+  "rarity": "common",
+  "mana_cost": "{U}",
+  "cmc": 1.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/c/b/cb3d3901-e4a6-45ab-a7b5-c65d91e1875e.jpg?1783942160",
+   "large": "https://cards.scryfall.io/large/front/c/b/cb3d3901-e4a6-45ab-a7b5-c65d91e1875e.jpg?1783942160",
+   "small": "https://cards.scryfall.io/small/front/c/b/cb3d3901-e4a6-45ab-a7b5-c65d91e1875e.jpg?1783942160"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/zen/67/spell-pierce?utm_source=api",
+  "oracle_text": "Counter target noncreature spell unless its controller pays {2}.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
+  "layout": "normal"
+ },
+ "spell snare": {
+  "name": "Spell Snare",
+  "wanted": "Spell Snare",
+  "set": "dis",
+  "set_name": "Dissension",
+  "collector_number": "33",
+  "released": "2006-05-05",
+  "rarity": "uncommon",
+  "mana_cost": "{U}",
+  "cmc": 1.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/3/5/35554fdf-c70a-4baa-a35a-414caa9978be.jpg?1783943435",
+   "large": "https://cards.scryfall.io/large/front/3/5/35554fdf-c70a-4baa-a35a-414caa9978be.jpg?1783943435",
+   "small": "https://cards.scryfall.io/small/front/3/5/35554fdf-c70a-4baa-a35a-414caa9978be.jpg?1783943435"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/dis/33/spell-snare?utm_source=api",
+  "oracle_text": "Counter target spell with mana value 2.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
   "loyalty": null,
   "keywords": [],
   "layout": "normal"
@@ -54778,6 +56367,37 @@
   ],
   "power": "1",
   "toughness": "2",
+  "loyalty": null,
+  "keywords": [],
+  "layout": "normal"
+ },
+ "stern scolding": {
+  "name": "Stern Scolding",
+  "wanted": "Stern Scolding",
+  "set": "ltr",
+  "set_name": "The Lord of the Rings: Tales of Middle-earth",
+  "collector_number": "71",
+  "released": "2023-06-23",
+  "rarity": "uncommon",
+  "mana_cost": "{U}",
+  "cmc": 1.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/3/c/3ca1e1de-b916-445f-b3b2-0f4d0cc7ceeb.jpg?1783916310",
+   "large": "https://cards.scryfall.io/large/front/3/c/3ca1e1de-b916-445f-b3b2-0f4d0cc7ceeb.jpg?1783916310",
+   "small": "https://cards.scryfall.io/small/front/3/c/3ca1e1de-b916-445f-b3b2-0f4d0cc7ceeb.jpg?1783916310"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/ltr/71/stern-scolding?utm_source=api",
+  "oracle_text": "Counter target creature spell with power or toughness 2 or less.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
   "loyalty": null,
   "keywords": [],
   "layout": "normal"
@@ -56401,6 +58021,39 @@
   "keywords": [],
   "layout": "normal"
  },
+ "swallowed by leviathan": {
+  "name": "Swallowed by Leviathan",
+  "wanted": "Swallowed by Leviathan",
+  "set": "fin",
+  "set_name": "Final Fantasy",
+  "collector_number": "79",
+  "released": "2025-06-13",
+  "rarity": "uncommon",
+  "mana_cost": "{2}{U}",
+  "cmc": 3.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/2/2/2270642d-fe2a-4265-aff0-a24a43ebe0a1.jpg?1783906627",
+   "large": "https://cards.scryfall.io/large/front/2/2/2270642d-fe2a-4265-aff0-a24a43ebe0a1.jpg?1783906627",
+   "small": "https://cards.scryfall.io/small/front/2/2/2270642d-fe2a-4265-aff0-a24a43ebe0a1.jpg?1783906627"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/fin/79/swallowed-by-leviathan?utm_source=api",
+  "oracle_text": "Choose target spell. Surveil 2, then counter the chosen spell unless its controller pays {1} for each card in your graveyard. (To surveil 2, look at the top two cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [
+   "Surveil"
+  ],
+  "layout": "normal"
+ },
  "swarm, being of bees": {
   "name": "Swarm, Being of Bees",
   "wanted": "Swarm, Being of Bees",
@@ -56627,6 +58280,37 @@
   ],
   "power": "1",
   "toughness": "1",
+  "loyalty": null,
+  "keywords": [],
+  "layout": "normal"
+ },
+ "syncopate": {
+  "name": "Syncopate",
+  "wanted": "Syncopate",
+  "set": "ody",
+  "set_name": "Odyssey",
+  "collector_number": "103",
+  "released": "2001-10-01",
+  "rarity": "common",
+  "mana_cost": "{X}{U}",
+  "cmc": 1.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/b/7/b7850794-4c85-4844-a461-650cd4eaec93.jpg?1783945256",
+   "large": "https://cards.scryfall.io/large/front/b/7/b7850794-4c85-4844-a461-650cd4eaec93.jpg?1783945256",
+   "small": "https://cards.scryfall.io/small/front/b/7/b7850794-4c85-4844-a461-650cd4eaec93.jpg?1783945256"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/ody/103/syncopate?utm_source=api",
+  "oracle_text": "Counter target spell unless its controller pays {X}. If that spell is countered this way, exile it instead of putting it into its owner's graveyard.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
   "loyalty": null,
   "keywords": [],
   "layout": "normal"
@@ -58598,6 +60282,37 @@
   ],
   "power": "2",
   "toughness": "1",
+  "loyalty": null,
+  "keywords": [],
+  "layout": "normal"
+ },
+ "this town ain't big enough": {
+  "name": "This Town Ain't Big Enough",
+  "wanted": "This Town Ain't Big Enough",
+  "set": "otj",
+  "set_name": "Outlaws of Thunder Junction",
+  "collector_number": "74",
+  "released": "2024-04-19",
+  "rarity": "uncommon",
+  "mana_cost": "{4}{U}",
+  "cmc": 5.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/b/b/bb206e27-da4d-4abe-9d8c-6d18c5f2f52a.jpg?1783911838",
+   "large": "https://cards.scryfall.io/large/front/b/b/bb206e27-da4d-4abe-9d8c-6d18c5f2f52a.jpg?1783911838",
+   "small": "https://cards.scryfall.io/small/front/b/b/bb206e27-da4d-4abe-9d8c-6d18c5f2f52a.jpg?1783911838"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/otj/74/this-town-aint-big-enough?utm_source=api",
+  "oracle_text": "This spell costs {3} less to cast if it targets a permanent you control.\nReturn up to two target nonland permanents to their owners' hands.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
   "loyalty": null,
   "keywords": [],
   "layout": "normal"
@@ -61981,6 +63696,37 @@
   ],
   "layout": "normal"
  },
+ "unsubstantiate": {
+  "name": "Unsubstantiate",
+  "wanted": "Unsubstantiate",
+  "set": "emn",
+  "set_name": "Eldritch Moon",
+  "collector_number": "79",
+  "released": "2016-07-22",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{U}",
+  "cmc": 2.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/b/a/ba5dac3d-4b49-44c4-a7b2-0a99485252c9.jpg?1783937489",
+   "large": "https://cards.scryfall.io/large/front/b/a/ba5dac3d-4b49-44c4-a7b2-0a99485252c9.jpg?1783937489",
+   "small": "https://cards.scryfall.io/small/front/b/a/ba5dac3d-4b49-44c4-a7b2-0a99485252c9.jpg?1783937489"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/emn/79/unsubstantiate?utm_source=api",
+  "oracle_text": "Return target spell or creature to its owner's hand.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
+  "layout": "normal"
+ },
  "untamed kavu": {
   "name": "Untamed Kavu",
   "wanted": "Untamed Kavu",
@@ -62176,6 +63922,39 @@
   "toughness": "1",
   "loyalty": null,
   "keywords": [],
+  "layout": "normal"
+ },
+ "ureni's rebuff": {
+  "name": "Ureni's Rebuff",
+  "wanted": "Ureni's Rebuff",
+  "set": "tdm",
+  "set_name": "Tarkir: Dragonstorm",
+  "collector_number": "63",
+  "released": "2025-04-11",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{U}",
+  "cmc": 2.0,
+  "type_line": "Sorcery",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/7/2/722716df-9cea-40a7-924b-c28497e227e6.jpg?1783907386",
+   "large": "https://cards.scryfall.io/large/front/7/2/722716df-9cea-40a7-924b-c28497e227e6.jpg?1783907386",
+   "small": "https://cards.scryfall.io/small/front/7/2/722716df-9cea-40a7-924b-c28497e227e6.jpg?1783907386"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/tdm/63/urenis-rebuff?utm_source=api",
+  "oracle_text": "Return target creature to its owner's hand.\nHarmonize {5}{U} (You may cast this card from your graveyard for its harmonize cost. You may tap a creature you control to reduce that cost by {X}, where X is its power. Then exile this spell.)",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [
+   "Harmonize"
+  ],
   "layout": "normal"
  },
  "usher of the fallen": {
@@ -64539,6 +66318,39 @@
   "keywords": [
    "Surveil",
    "Empower Jace"
+  ],
+  "layout": "normal"
+ },
+ "we say thee nay!": {
+  "name": "We Say Thee Nay!",
+  "wanted": "We Say Thee Nay!",
+  "set": "msh",
+  "set_name": "Marvel Super Heroes",
+  "collector_number": "82",
+  "released": "2026-06-26",
+  "rarity": "common",
+  "mana_cost": "{1}{U}",
+  "cmc": 2.0,
+  "type_line": "Instant — Arcane",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/1/3/13b70321-75bd-4d44-b9f6-5f062a5dda0f.jpg?1783902948",
+   "large": "https://cards.scryfall.io/large/front/1/3/13b70321-75bd-4d44-b9f6-5f062a5dda0f.jpg?1783902948",
+   "small": "https://cards.scryfall.io/small/front/1/3/13b70321-75bd-4d44-b9f6-5f062a5dda0f.jpg?1783902948"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/msh/82/we-say-thee-nay!?utm_source=api",
+  "oracle_text": "Teamwork 2 (As an additional cost to cast this spell, you may tap any number of creatures you control with total power 2 or more.)\nCounter target spell unless its controller pays {2}. Counter that spell unless its controller pays {4} instead if this spell was cast using teamwork.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [
+   "Teamwork"
   ],
   "layout": "normal"
  },
