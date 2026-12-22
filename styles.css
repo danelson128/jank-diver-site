@@ -490,3 +490,30 @@ a.art-card:hover { text-decoration: none; }
   .syntax-help .syntax td { display: block; width: auto !important; padding: 1px 12px; }
 }
 .adv-link { display: inline-block; margin-top: 8px; font-family: var(--font-mono); font-size: .78rem; color: var(--accent); }
+
+/* Jail: a flag on a grade. Bars over the card, as in the tier list tool. */
+.jailed .img, .big.jailed, .strip button.jailed { position: relative; }
+.jailbars {
+  position: absolute; inset: 0; border-radius: inherit; pointer-events: none; z-index: 1; opacity: .92;
+  background-image:
+    linear-gradient(180deg, transparent 6%, #3a3d46 6%, #d9dce4 7.2%, #6d717c 8.4%, transparent 8.4%,
+                            transparent 91.6%, #3a3d46 91.6%, #d9dce4 92.8%, #6d717c 94%, transparent 94%),
+    linear-gradient(90deg, transparent 43%, #2e3038 43%, #e2e5ec 49%, #5d616c 57%, transparent 57%);
+  background-size: 100% 100%, 25% 100%; background-repeat: no-repeat, repeat-x;
+  filter: drop-shadow(0 1px 1.5px rgba(0, 0, 0, .75));
+}
+.jailed img { filter: grayscale(.2) brightness(.86); }
+.art-card.jailed .g, .art-card.jailed .ts { z-index: 2; }
+.jtag {
+  display: inline-flex; align-items: center; gap: 4px; margin-left: 6px; padding: 1px 7px; vertical-align: middle;
+  background: #1c1d22; color: #d5d8e1; border: 1px solid #6d717c; border-radius: 4px;
+  font-family: var(--font-mono); font-size: .66rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; white-space: nowrap;
+}
+.jtag svg, .chip-j svg, .jail-note svg { width: 1em; height: 1em; fill: none; flex: none; }
+.cp-grade-text .jtag { margin: 0; justify-self: start; }
+.chip-j { display: inline-flex; margin-right: 3px; color: #c3c6d0; vertical-align: -1px; }
+.jail-note {
+  display: flex; gap: 10px; align-items: flex-start; margin: 10px 0 14px; padding: 8px 12px; max-width: 900px;
+  background: #1c1d22; border: 1px solid #6d717c; border-left: 3px solid #c3c6d0; color: #d5d8e1; font-size: .88rem;
+}
+.jail-note svg { width: 18px; height: 18px; margin-top: 1px; color: #c3c6d0; }

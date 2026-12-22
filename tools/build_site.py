@@ -221,8 +221,29 @@ def page(site, *, title, description, path, image="", sub="", body, scripts=""):
 """
 
 
+JAIL_NOTE = "In jail: we suggest you do not run this card in your cube, whatever its power."
+JAIL_ICON = ('<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4v16M9.7 4v16M14.3 4v16M19 4v16" stroke="currentColor" stroke-width="2"/>'
+             '<path d="M3 3.5h18M3 20.5h18" stroke="currentColor" stroke-width="2.4"/></svg>')
+
+
+def jail_tag(c):
+    return f'<span class="jtag" title="{JAIL_NOTE}">{JAIL_ICON}Jail</span>' if c.get("jail") else ""
+
+
+def jail_bars(c):
+    return '<span class="jailbars" aria-hidden="true"></span>' if c.get("jail") else ""
+
+
+def jailed(c):
+    return " jailed" if c.get("jail") else ""
+
+
+def jail_text(c):
+    return " (in jail)" if c.get("jail") else ""
+
+
 def pill(c):
-    return f'<span class="gpill" style="background:{grade_color(grade_index(c))}">{E(grade_label(c))}</span>'
+    return f'<span class="gpill" style="background:{grade_color(grade_index(c))}">{E(grade_label(c))}</span>{jail_tag(c)}'
 
 
 def img(cards, name, size="normal", cls=""):
@@ -263,7 +284,7 @@ def card_page(site, cards, slugs, entry):
             watch = '<span class="muted mono">Video coming soon</span>'
         grades.append(f"""      <div class="cp-grade">
         <span class="cp-pill" style="background:{grade_color(grade_index(c))}">{E(grade_label(c))}</span>
-        <div class="cp-grade-text">
+        <div class="cp-grade-text">{jail_tag(c)}
           <a class="cp-list" href="/tierlists/{l['slug']}/">{E(l['title'])}</a>
           <span class="mono muted">{E(fmt_date(l['date'], l['approx']))}{(" · " + E(l['video_title'])) if l['video_title'] else ""}</span>
           <div class="cp-actions">{watch}<a class="btn-tile" href="/#/tierlist/{l['slug']}?card={E(quote(name, safe=''))}">See it in the tier list</a></div>
@@ -276,8 +297,8 @@ def card_page(site, cards, slugs, entry):
         same = [x for x in best_first(l["cards"]) if x["tier"] == c["tier"] and norm(x["name"]) != norm(name)][:8]
         if not same:
             continue
-        tiles = "".join(f"""<a class="rel-card" href="/cards/{slugs[norm(x['name'])]}/" title="{E(x['name'])}">
-            <span class="img">{img(cards, x['name'])}</span><span class="g" style="background:{grade_color(grade_index(x))}">{E(grade_label(x))}</span>
+        tiles = "".join(f"""<a class="rel-card{jailed(x)}" href="/cards/{slugs[norm(x['name'])]}/" title="{E(x['name'])}{jail_text(x)}">
+            <span class="img">{img(cards, x['name'])}{jail_bars(x)}</span><span class="g" style="background:{grade_color(grade_index(x))}">{E(grade_label(x))}</span>
             <span class="rel-name">{E(x['name'])}</span></a>""" for x in same)
         related.append(f"""    <section class="cp-related">
       <h2>Other {E(c['tier'])}-tier cards in {E(l['title'])}</h2>
@@ -289,12 +310,13 @@ def card_page(site, cards, slugs, entry):
     body = f"""    <nav class="crumbs mono" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/cards/">Cards</a> › <span>{E(name)}</span></nav>
     <article class="card-page" id="card-page">
       <div class="cp-art">
-        <div class="big">{img(cards, name, "large", "cp-img")}</div>
+        <div class="big{jailed(main_card)}">{img(cards, name, "large", "cp-img")}{jail_bars(main_card)}</div>
         {flip}
       </div>
       <div class="cp-info">
         <h1>{E(name)}</h1>
         {f'<div class="type mono">{E(type_line)}</div>' if type_line else ""}
+        {f'<p class="jail-note">{JAIL_ICON}<span>{JAIL_NOTE}</span></p>' if main_card.get("jail") else ""}
         <span class="label">Our grade{"s" if len(entries) > 1 else ""}</span>
         <div class="cp-grades">
 {chr(10).join(grades)}
@@ -325,8 +347,8 @@ def tierlist_page(site, cards, slugs, l):
         cs = best_first([c for c in l["cards"] if c["tier"] == t])
         if not cs and t == "F":
             continue
-        tiles = "".join(f"""<a class="art-card" href="/cards/{slugs[norm(c['name'])]}/" title="{E(c['name'])}: {E(grade_label(c))}">
-            <span class="img">{img(cards, c['name'])}</span><span class="g" style="background:{grade_color(grade_index(c))}">{E(grade_label(c))}</span></a>""" for c in cs)
+        tiles = "".join(f"""<a class="art-card{jailed(c)}" href="/cards/{slugs[norm(c['name'])]}/" title="{E(c['name'])}: {E(grade_label(c))}{jail_text(c)}">
+            <span class="img">{img(cards, c['name'])}{jail_bars(c)}</span><span class="g" style="background:{grade_color(grade_index(c))}">{E(grade_label(c))}</span></a>""" for c in cs)
         rows.append(f"""      <div class="grade-row">
         <div class="grade-label" style="border-color:{grade_color(TIERS.index(t) * 3 + 1)}">{t}</div>
         {f'<div class="art-chips">{tiles}</div>' if cs else '<div class="chips"><span class="empty">No cards</span></div>'}
@@ -343,6 +365,7 @@ def tierlist_page(site, cards, slugs, l):
       <p>{len(l['cards'])} cards · {E(fmt_date(l['date'], l['approx']))} · Peasant Cube tier list</p></div>
       <a class="btn-outline" href="/#/tierlist/{l['slug']}">Interactive view</a>
     </div>
+    {f'<p class="jail-note">{JAIL_ICON}<span>Cards behind bars are in jail: we suggest you do not run them in your cube, whatever their power.</span></p>' if any(c.get("jail") for c in l["cards"]) else ""}
     <div class="watch-bar">{video}</div>
     <div class="board">
 {chr(10).join(rows)}
@@ -432,8 +455,8 @@ def top_page(site, cards, slugs, index):
     for t in ("S", "A"):
         cs = sorted([x for x in top if x[1]["tier"] == t],
                     key=lambda x: (grade_index(x[1]), order.index(x[2]), slugify(x[1]["name"])))
-        tiles = "".join(f"""<a class="art-card" data-s="{sec}" href="/cards/{slugs[norm(c['name'])]}/" title="{E(c['name'])}: {E(grade_label(c))} in {E(l['title'])}">
-            <span class="img">{img(cards, c['name'])}</span><span class="g" style="background:{grade_color(grade_index(c))}">{E(grade_label(c))}</span>
+        tiles = "".join(f"""<a class="art-card{jailed(c)}" data-s="{sec}" href="/cards/{slugs[norm(c['name'])]}/" title="{E(c['name'])}: {E(grade_label(c))}{jail_text(c)} in {E(l['title'])}">
+            <span class="img">{img(cards, c['name'])}{jail_bars(c)}</span><span class="g" style="background:{grade_color(grade_index(c))}">{E(grade_label(c))}</span>
             <span class="src">{E(l['title'])} · {E(fmt_date(l['date'], l['approx']))}</span></a>""" for l, c, sec in cs)
         rows.append(f"""      <div class="grade-row">
         <div class="grade-label" style="border-color:{grade_color(TIERS.index(t) * 3 + 1)}">{t}</div>
@@ -514,8 +537,8 @@ def cube_page(site, cards, slugs, index, cube):
             cs.sort(key=lambda r: (grade_index(r[2]), order.index(r[4]), slugify(r[0]["name"])))
             for x, l, c, key, sec in cs:
                 pic = f'<img src="{E(scryfall_img(x["scryfall_id"]))}" alt="{E(x["name"])}" loading="lazy">' if x["scryfall_id"] else img(cards, c["name"])
-                tiles.append(f"""<a class="art-card" data-s="{sec}" href="/cards/{slugs[key]}/" title="{E(c['name'])}: {E(grade_label(c))} in {E(l['title'])}">
-            <span class="img">{pic}</span><span class="g" style="background:{grade_color(grade_index(c))}">{E(grade_label(c))}</span>
+                tiles.append(f"""<a class="art-card{jailed(c)}" data-s="{sec}" href="/cards/{slugs[key]}/" title="{E(c['name'])}: {E(grade_label(c))}{jail_text(c)} in {E(l['title'])}">
+            <span class="img">{pic}{jail_bars(c)}</span><span class="g" style="background:{grade_color(grade_index(c))}">{E(grade_label(c))}</span>
             <span class="src">{E(l['title'])} · {E(fmt_date(l['date'], l['approx']))}</span></a>""")
         label = t if t != "?" else "Not graded"
         color = grade_color(TIERS.index(t) * 3 + 1) if t != "?" else "var(--line)"

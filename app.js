@@ -64,7 +64,13 @@
     const src = imgSrc(name, size);
     return src ? `<img src="${esc(src)}" alt="${esc(name)}" loading="lazy">` : `<span>${esc(name)}</span>`;
   };
-  const gpill = (c) => `<span class="gpill" style="background:${cardGradeColor(c)}">${esc(gradeLabel(c))}</span>`;
+  // Jail: a flag on a grade. We suggest you do not run the card in your cube, whatever its power.
+  const JAIL_NOTE = "In jail: we suggest you do not run this card in your cube, whatever its power.";
+  const JAIL_ICON = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4v16M9.7 4v16M14.3 4v16M19 4v16" stroke="currentColor" stroke-width="2"/><path d="M3 3.5h18M3 20.5h18" stroke="currentColor" stroke-width="2.4"/></svg>`;
+  const jailTag = (c) => (c?.jail ? `<span class="jtag" title="${JAIL_NOTE}">${JAIL_ICON}Jail</span>` : "");
+  const jailBars = (c) => (c?.jail ? `<span class="jailbars" aria-hidden="true"></span>` : "");
+  const jailText = (c) => (c?.jail ? " (in jail)" : "");
+  const gpill = (c) => `<span class="gpill" style="background:${cardGradeColor(c)}">${esc(gradeLabel(c))}</span>${jailTag(c)}`;
 
   function distHTML(list) {
     const counts = TIERS.map((t) => list.cards.filter((c) => c.tier === t).length);
@@ -209,7 +215,7 @@
       <div class="mini-row">
         <span class="t" style="border-color:${tierColor(t)}">${t}</span>
         <div class="strip">${bestFirst(latest.cards.filter((c) => c.tier === t)).map((c) =>
-          `<button data-card="${esc(c.name)}" title="${esc(c.name)} — ${esc(gradeLabel(c))}">${imgHTML(c.name, "small")}</button>`).join("")}</div>
+          `<button data-card="${esc(c.name)}" title="${esc(c.name)} — ${esc(gradeLabel(c))}${jailText(c)}"${c.jail ? ' class="jailed"' : ""}>${imgHTML(c.name, "small")}${jailBars(c)}</button>`).join("")}</div>
       </div>`).join("") : "";
 
     app.innerHTML = `
@@ -363,10 +369,10 @@
         <div class="grade-label" style="border-color:${tierColor(t)}">${t}</div>
         ${!cs.length ? `<div class="chips"><span class="empty" style="padding:8px 4px">No cards</span></div>`
           : mode === "cards"
-          ? `<div class="art-chips">${cs.map((c) => `<div class="art-card${norm(c.name) === focus ? " highlight" : ""}" data-card="${esc(c.name)}" data-rarity="${esc(c.rarity)}">
-              <button class="img" title="${esc(c.name)} — ${esc(gradeLabel(c))}" aria-label="${esc(c.name)}, ${esc(gradeLabel(c))}">${imgHTML(c.name)}</button>
+          ? `<div class="art-chips">${cs.map((c) => `<div class="art-card${norm(c.name) === focus ? " highlight" : ""}${c.jail ? " jailed" : ""}" data-card="${esc(c.name)}" data-rarity="${esc(c.rarity)}">
+              <button class="img" title="${esc(c.name)} — ${esc(gradeLabel(c))}${jailText(c)}" aria-label="${esc(c.name)}, ${esc(gradeLabel(c))}${jailText(c)}">${imgHTML(c.name)}${jailBars(c)}</button>
               <span class="g" style="background:${cardGradeColor(c)}">${esc(gradeLabel(c))}</span>${tsLink(list, c)}</div>`).join("")}</div>`
-          : `<div class="chips">${cs.map((c) => `<button class="chip${norm(c.name) === focus ? " highlight" : ""}" data-card="${esc(c.name)}" data-rarity="${esc(c.rarity)}" data-preview><span class="chip-name">${esc(c.name)}</span><span class="chip-g">${esc(MOD_SIGN[modOf(c)])}</span></button>`).join("")}</div>`}
+          : `<div class="chips">${cs.map((c) => `<button class="chip${norm(c.name) === focus ? " highlight" : ""}" data-card="${esc(c.name)}" data-rarity="${esc(c.rarity)}" data-preview><span class="chip-name">${esc(c.name)}</span><span class="chip-g">${c.jail ? `<span class="chip-j" title="${JAIL_NOTE}">${JAIL_ICON}</span>` : ""}${esc(MOD_SIGN[modOf(c)])}</span></button>`).join("")}</div>`}
       </div>`;
     }).join("");
 
@@ -419,6 +425,7 @@
         ${list.description ? `<span class="muted">${esc(list.description)}</span>` : ""}
       </div>
       <div id="embed-slot" class="embed-slot${P.list === list ? " open" : ""}">${P.list === list ? `<div class="embed-space"></div>` : ""}</div>
+      ${list.cards.some((c) => c.jail) ? `<p class="jail-note">${JAIL_ICON}<span>Cards behind bars are in jail: we suggest you do not run them in your cube, whatever their power.</span></p>` : ""}
       ${mode === "order" ? orderHTML : `<div class="board">${rowsHTML}</div>`}
       <div class="legend" style="margin-top:10px">${rarities.map((r) => `<span style="--c:var(--r-${r})">${r}</span>`).join("")}</div>`;
 
@@ -475,7 +482,7 @@
     advRecs = [...state.index].map(([k, e]) => {
       const { list, card } = e.entries[0];
       return {
-        name: e.name, info: state.cards[k] || null, gi: gradeIndex(card), card, list,
+        name: e.name, info: state.cards[k] || null, gi: gradeIndex(card), jail: !!card.jail, card, list,
         lists: e.entries.map((x) => x.list.title),
         cubes: cubeOf.get(k) || cubeOf.get(norm(e.name.split(" // ")[0])) || [],
       };
@@ -515,8 +522,8 @@
     if (!results.length) return `${warn}<p class="empty">No graded cards match.</p>`;
     const shown = results.slice(0, limit);
     return `${warn}<p class="label">${results.length} card${results.length === 1 ? "" : "s"} found · ${sortedBy}</p>
-      <div class="art-chips adv-results">${shown.map((r) => `<div class="art-card" data-card="${esc(r.name)}">
-        <button class="img" title="${esc(r.name)} — ${esc(gradeLabel(r.card))} in ${esc(r.list.title)}" aria-label="${esc(r.name)}, ${esc(gradeLabel(r.card))}">${imgHTML(r.name)}</button>
+      <div class="art-chips adv-results">${shown.map((r) => `<div class="art-card${r.card.jail ? " jailed" : ""}" data-card="${esc(r.name)}">
+        <button class="img" title="${esc(r.name)} — ${esc(gradeLabel(r.card))}${jailText(r.card)} in ${esc(r.list.title)}" aria-label="${esc(r.name)}, ${esc(gradeLabel(r.card))}${jailText(r.card)}">${imgHTML(r.name)}${jailBars(r.card)}</button>
         <span class="g" style="background:${cardGradeColor(r.card)}">${esc(gradeLabel(r.card))}</span>
         <span class="src">${esc(r.list.title)}</span></div>`).join("")}</div>
       ${results.length > shown.length ? `<p class="more-wrap"><button type="button" class="btn-outline" id="adv-more">Show all ${results.length} cards</button></p>` : ""}`;
@@ -534,6 +541,7 @@
     ["kw:flying", "Keyword"],
     ["r:common  r>=u", "Rarity of the printing on the site"],
     ["s:mh3", "Set code of the printing on the site"],
+    ["is:jail  -is:jail", "Cards in jail: we suggest you do not run them in your cube"],
     ["is:mdfc  is:dfc  is:adventure  is:vanilla", "Card layout and more"],
     ["list:guild  list:\"blue 2\"", "A tier list that graded the card"],
     ["cube:jdgp  cube:allstars", "Cards in one of our cubes"],
@@ -618,12 +626,13 @@
     const info = cardInfo(name);
     modalBody.innerHTML = `
       <div>
-        <div class="big">${imgHTML(name, "large")}</div>
+        <div class="big${entry.entries[0].card.jail ? " jailed" : ""}">${imgHTML(name, "large")}${jailBars(entry.entries[0].card)}</div>
         ${info?.back_image ? `<button class="btn-outline" id="flip" style="margin-top:10px;width:100%;justify-content:center">Flip card</button>` : ""}
       </div>
       <div>
         <h2 id="modal-title">${esc(entry.name)}</h2>
         ${info ? `<div class="type">${esc(info.type_line)}</div>` : ""}
+        ${entry.entries[0].card.jail ? `<p class="jail-note">${JAIL_ICON}<span>${JAIL_NOTE}</span></p>` : ""}
         <span class="label">Our grades</span>
         <div class="apps">${appearancesHTML(entry.entries)}</div>
         ${cardPageUrl(entry.name) ? `<p class="page-link"><a class="more" href="${cardPageUrl(entry.name)}">Card page</a></p>` : ""}

@@ -2,7 +2,7 @@
    query.js has no page code, so tools and tests can load it in Node.
 
    JDGQuery.parse(text) -> { test(rec) -> bool, order, dir, warnings }
-   A rec is { name, info (from cards.json), gi (grade index, S+ = 0 ... F− = 17),
+   A rec is { name, info (from cards.json), gi (grade index, S+ = 0 ... F− = 17), jail (bool),
               lists: [titles of the lists that graded the card], cubes: [cube keys], date }. */
 (function (root) {
   "use strict";
@@ -187,6 +187,8 @@
     multicolor: (i) => (i.colors || []).length > 1,
     colorless: (i) => !(i.colors || []).length,
   };
+  // Keys about our grade, not the card: they read the record, not cards.json.
+  const IS_REC = { jail: (r) => !!r.jail, jailed: (r) => !!r.jail };
 
   /* ---------- Terms ---------- */
 
@@ -257,8 +259,9 @@
         };
       }
       case "is": case "not": {
+        if (IS_REC[v]) return key === "is" ? IS_REC[v] : (r) => !IS_REC[v](r);
         const f = IS[v];
-        if (!f) { warn(`We do not support “${t.key}:${raw}”. Try ${Object.keys(IS).join(", ")}.`); return yes; }
+        if (!f) { warn(`We do not support “${t.key}:${raw}”. Try jail, ${Object.keys(IS).join(", ")}.`); return yes; }
         return key === "is" ? (r) => !!r.info && f(r.info) : (r) => !r.info || !f(r.info);
       }
       case "grade": {
