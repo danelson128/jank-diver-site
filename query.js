@@ -18,7 +18,10 @@
     bant: "gwu", esper: "wub", grixis: "ubr", jund: "brg", naya: "rgw",
     abzan: "wbg", jeskai: "urw", sultai: "bgu", mardu: "rwb", temur: "gur",
   };
-  const RARITY = { c: 0, common: 0, u: 1, uncommon: 1, r: 2, rare: 2, m: 3, mythic: 3, s: 4, special: 4, bonus: 4 };
+  // Scryfall's order: common < uncommon < rare < special < mythic.
+  const RARITY = { c: 0, common: 0, u: 1, uncommon: 1, r: 2, rare: 2, s: 3, special: 3, bonus: 3, m: 4, mythic: 4 };
+  // A card's "prints" (from fetch_cards.py) are game + rarity codes, such as "pc" (paper common) or "ar" (Arena rare).
+  const GAMES = { paper: "p", arena: "a", mtga: "a", mtgo: "m", online: "m" };
   const KEYS = {
     name: "name", n: "name",
     o: "oracle", oracle: "oracle", fo: "oracle", text: "oracle",
@@ -28,6 +31,7 @@
     mv: "mv", cmc: "mv", manavalue: "mv",
     pow: "pow", power: "pow", tou: "tou", toughness: "tou", loy: "loy", loyalty: "loy",
     r: "rarity", rarity: "rarity",
+    game: "game", in: "game",
     s: "set", e: "set", set: "set", edition: "set",
     kw: "keyword", keyword: "keyword",
     m: "mana", mana: "mana",
@@ -245,8 +249,14 @@
         };
       }
       case "rarity": {
-        if (!(v in RARITY)) { warn(`“${raw}” is not a rarity. Use common, uncommon, rare or mythic.`); return yes; }
-        return (r) => r.info && cmp(op, RARITY[r.info.rarity] ?? -1, RARITY[v]);
+        // Alone, r: looks at paper printings. With game:, it looks at that game's printings.
+        const f = rarityTest(t, warn);
+        return f ? (r) => printsOf(r).some((x) => x[0] === "p" && f(x)) : yes;
+      }
+      case "game": {
+        const g = gameCode(t, warn);
+        if (!g) return yes;
+        return op === "!=" ? (r) => !printsOf(r).some((x) => x[0] === g) : (r) => printsOf(r).some((x) => x[0] === g);
       }
       case "set": onlyColon(); return (r) => norm(r.info?.set) === v || norm(r.info?.set_name) === v;
       case "mana": {
@@ -281,9 +291,38 @@
     return yes;
   }
 
+  function printsOf(r) {
+    if (r.info?.prints) return r.info.prints;
+    const c = { common: "c", uncommon: "u", rare: "r", special: "s", mythic: "m" }[r.info?.rarity];
+    return c ? ["p" + c] : []; // No printing data yet: use the printing shown on the site.
+  }
+  function rarityTest(t, warn) {
+    const v = norm(t.v);
+    if (!(v in RARITY)) { warn(`“${t.v}” is not a rarity. Use common, uncommon, rare or mythic.`); return null; }
+    return (x) => cmp(t.op, RARITY[x[1]], RARITY[v]);
+  }
+  function gameCode(t, warn) {
+    const g = GAMES[norm(t.v)];
+    if (!g) warn(`“${t.v}” is not a game. Use paper, arena or mtgo.`);
+    return g || null;
+  }
+
+  // Like Scryfall, game: and r: in the same group must match the same printing:
+  // "game:arena r<=u" means "has an Arena printing at uncommon or lower".
+  function compileAnd(parts, warn, opts) {
+    const isKey = (n, k) => n.k === "term" && KEYS[n.key] === k && n.op !== "!=";
+    const games = parts.filter((n) => isKey(n, "game"));
+    const rars = parts.filter((n) => isKey(n, "rarity"));
+    if (!games.length || !rars.length) return parts.map((n) => compile(n, warn, opts));
+    const gs = games.map((n) => gameCode(n, warn)).filter(Boolean);
+    const fs = rars.map((n) => rarityTest(n, warn)).filter(Boolean);
+    const both = (r) => gs.every((g) => printsOf(r).some((x) => x[0] === g && fs.every((f) => f(x))));
+    return [both, ...parts.filter((n) => !games.includes(n) && !rars.includes(n)).map((n) => compile(n, warn, opts))];
+  }
+
   function compile(node, warn, opts) {
     if (node.or) { const fs = node.or.map((n) => compile(n, warn, opts)); return (r) => fs.some((f) => f(r)); }
-    if (node.and) { const fs = node.and.map((n) => compile(n, warn, opts)); return (r) => fs.every((f) => f(r)); }
+    if (node.and) { const fs = compileAnd(node.and, warn, opts); return (r) => fs.every((f) => f(r)); }
     if (node.not) { const f = compile(node.not, warn, opts); return (r) => !f(r); }
     return compileTerm(node, warn, opts);
   }

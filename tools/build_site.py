@@ -242,6 +242,21 @@ def jail_text(c):
     return " (in jail)" if c.get("jail") else ""
 
 
+RAR_NAME = {"c": "common", "u": "uncommon", "r": "rare", "s": "special", "m": "mythic"}
+
+
+def avail(info):
+    """Lowest rarity in each game, as in availHTML() in app.js."""
+    pr = info.get("prints")
+    if not pr:
+        return ""
+    parts = []
+    for g, label in (("p", "Paper"), ("a", "Arena"), ("m", "MTGO")):
+        low = next((r for r in "cursm" if g + r in pr), None)
+        parts.append(f"{label}: <b>{RAR_NAME[low]}</b>" if low else f'{label}: <span class="no">not available</span>')
+    return f'<div class="avail" title="Lowest rarity it has been printed at">{" · ".join(parts)}</div>'
+
+
 def pill(c):
     return f'<span class="gpill" style="background:{grade_color(grade_index(c))}">{E(grade_label(c))}</span>{jail_tag(c)}'
 
@@ -316,6 +331,7 @@ def card_page(site, cards, slugs, entry):
       <div class="cp-info">
         <h1>{E(name)}</h1>
         {f'<div class="type mono">{E(type_line)}</div>' if type_line else ""}
+        {avail(info)}
         {f'<p class="jail-note">{JAIL_ICON}<span>{JAIL_NOTE}</span></p>' if main_card.get("jail") else ""}
         <span class="label">Our grade{"s" if len(entries) > 1 else ""}</span>
         <div class="cp-grades">

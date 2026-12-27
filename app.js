@@ -70,6 +70,17 @@
   const jailTag = (c) => (c?.jail ? `<span class="jtag" title="${JAIL_NOTE}">${JAIL_ICON}Jail</span>` : "");
   const jailBars = (c) => (c?.jail ? `<span class="jailbars" aria-hidden="true"></span>` : "");
   const jailText = (c) => (c?.jail ? " (in jail)" : "");
+  // Lowest rarity in each game, such as "Paper: common · Arena: rare · MTGO: common".
+  const RAR_NAME = { c: "common", u: "uncommon", r: "rare", s: "special", m: "mythic" };
+  const availHTML = (info) => {
+    const pr = info?.prints;
+    if (!pr) return "";
+    const parts = [["p", "Paper"], ["a", "Arena"], ["m", "MTGO"]].map(([g, label]) => {
+      const low = "cursm".split("").find((r) => pr.includes(g + r));
+      return low ? `${label}: <b>${RAR_NAME[low]}</b>` : `${label}: <span class="no">not available</span>`;
+    });
+    return `<div class="avail" title="Lowest rarity it has been printed at">${parts.join(" · ")}</div>`;
+  };
   const gpill = (c) => `<span class="gpill" style="background:${cardGradeColor(c)}">${esc(gradeLabel(c))}</span>${jailTag(c)}`;
 
   function distHTML(list) {
@@ -539,7 +550,9 @@
     ["pow>=3  tou<=1  pow>tou", "Power and toughness"],
     ["m:rr  m:{2}{W}", "Mana cost symbols"],
     ["kw:flying", "Keyword"],
-    ["r:common  r>=u", "Rarity of the printing on the site"],
+    ["r:common  r<=u", "Rarity. Alone, it checks paper printings."],
+    ["game:arena  -game:paper", "Printed on Arena, paper or MTGO"],
+    ["game:arena r<=u", "With game:, r: checks that game's printings: here, common or uncommon on Arena"],
     ["s:mh3", "Set code of the printing on the site"],
     ["is:jail  -is:jail", "Cards in jail: we suggest you do not run them in your cube"],
     ["is:mdfc  is:dfc  is:adventure  is:vanilla", "Card layout and more"],
@@ -632,6 +645,7 @@
       <div>
         <h2 id="modal-title">${esc(entry.name)}</h2>
         ${info ? `<div class="type">${esc(info.type_line)}</div>` : ""}
+        ${availHTML(info)}
         ${entry.entries[0].card.jail ? `<p class="jail-note">${JAIL_ICON}<span>${JAIL_NOTE}</span></p>` : ""}
         <span class="label">Our grades</span>
         <div class="apps">${appearancesHTML(entry.entries)}</div>

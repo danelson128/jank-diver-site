@@ -517,3 +517,8 @@ a.art-card:hover { text-decoration: none; }
   background: #1c1d22; border: 1px solid #6d717c; border-left: 3px solid #c3c6d0; color: #d5d8e1; font-size: .88rem;
 }
 .jail-note svg { width: 18px; height: 18px; margin-top: 1px; color: #c3c6d0; }
+
+/* Lowest rarity per game, on the card window and card pages */
+.avail { font-family: var(--font-mono); font-size: .74rem; color: var(--muted); margin: 2px 0 10px; }
+.avail b { color: var(--text); font-weight: 500; }
+.avail .no { opacity: .7; }

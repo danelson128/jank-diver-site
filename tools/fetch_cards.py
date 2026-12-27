@@ -13,6 +13,11 @@ The search on the site also needs each card's rules text, colors, power and
 toughness. The script adds them to cards that do not have them yet, 75 cards per
 request (python3 tools/fetch_cards.py --details looks them up again for all cards).
 
+It also saves, for each card, which games it is in (paper, Arena, MTGO) and at
+which rarities, so the search can answer "game:arena r<=u". This takes one request
+per card. python3 tools/fetch_cards.py --prints looks them up again for all cards
+(do this now and then: Arena and new sets add printings).
+
 To force a specific printing, add it to data/card-overrides.json:
 
     { "Mother of Runes": { "set": "ulg", "collector_number": "14" } }
@@ -121,6 +126,37 @@ def add_details(cards, everything=False):
                 print("  no details for", cards[k]["name"])
 
 
+GAME = {"paper": "p", "arena": "a", "mtgo": "m"}
+RAR = {"common": "c", "uncommon": "u", "rare": "r", "special": "s", "mythic": "m", "bonus": "s"}
+
+
+def add_prints(cards, everything=False):
+    """cards[k]["prints"]: each game and rarity a card has been printed at, such as
+    ["pc", "pu", "ar", "mc"] (paper common, paper uncommon, Arena rare, MTGO common)."""
+    todo = [k for k, v in cards.items() if everything or "prints" not in v]
+    print(f"{len(todo)} cards need their printings (one request each).")
+    for i, k in enumerate(todo, 1):
+        front = cards[k]["name"].split(" // ")[0].strip()
+        url = f"{API}/cards/search?" + urllib.parse.urlencode({"q": f'!"{front}"', "unique": "prints"})
+        combos = set()
+        while url:
+            res = get(url)
+            if not res:
+                break
+            for c in res.get("data", []):
+                r = RAR.get(c.get("rarity"))
+                for g in c.get("games", []):
+                    if g in GAME and r:
+                        combos.add(GAME[g] + r)
+            url = res.get("next_page") if res.get("has_more") else None
+        if combos:
+            cards[k]["prints"] = sorted(combos)
+        else:
+            print("  no printings for", cards[k]["name"])
+        if i % 200 == 0:
+            print(f"  {i}/{len(todo)}")
+
+
 def summarize(card, wanted):
     front, back = images(card)
     faces = card.get("card_faces") or [card]
@@ -178,6 +214,7 @@ def main():
     # Drop cards that are no longer in any tier list.
     cards = {k: v for k, v in sorted(cards.items()) if k in unique}
     add_details(cards, "--details" in sys.argv)
+    add_prints(cards, "--prints" in sys.argv)
     OUT.write_text(json.dumps(cards, indent=1, ensure_ascii=False) + "\n")
     print(f"Wrote {len(cards)} cards to {OUT.relative_to(ROOT)}.")
     if missing:
