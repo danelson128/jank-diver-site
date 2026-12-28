@@ -47,6 +47,7 @@ Each `.txt` file in this folder is a list of chapters for one video: one line pe
 | [Join The Golgari Safari (Golgari)](https://youtu.be/SN1xbsWXXrA) | `golgari-guild-cards.txt` |
 | [That's Why They Call It The Blues (Blue 4-Drop Creatures)](https://youtu.be/8z6gJ0rWaZg) | `blue-4-drops.txt` |
 | [1,000 Ways To Say NO! (Blue Interaction)](https://youtu.be/qkwyfV1ehN8) | `blue-interaction.txt` |
+| [Infinite Draw Power! (Blue Draw & More)](https://youtu.be/_cFUXeMP4-E) | `blue-draw-and-more.txt` |
 
 **Some videos already have chapters on YouTube** (for example Reality Fracture, The Hobbit and Orzhov). They seem to be YouTube's automatic chapters: the card names are spelled loosely, and in long videos the times drift several minutes away from where each card is actually introduced. The files here replace them with exact times.
 

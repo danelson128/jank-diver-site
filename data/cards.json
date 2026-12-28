@@ -3826,6 +3826,44 @@
    "pc"
   ]
  },
+ "artistic refusal": {
+  "name": "Artistic Refusal",
+  "wanted": "Artistic Refusal",
+  "set": "mom",
+  "set_name": "March of the Machine",
+  "collector_number": "46",
+  "released": "2023-04-21",
+  "rarity": "uncommon",
+  "mana_cost": "{4}{U}{U}",
+  "cmc": 6.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/2/b/2bd05f97-ef8b-4cbe-a44b-6501aa5895b0.jpg?1783917045",
+   "large": "https://cards.scryfall.io/large/front/2/b/2bd05f97-ef8b-4cbe-a44b-6501aa5895b0.jpg?1783917045",
+   "small": "https://cards.scryfall.io/small/front/2/b/2bd05f97-ef8b-4cbe-a44b-6501aa5895b0.jpg?1783917045"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/mom/46/artistic-refusal?utm_source=api",
+  "oracle_text": "Convoke (Your creatures can help cast this spell. Each creature you tap while casting this spell pays for {1} or one mana of that creature's color.)\nChoose one or both —\n• Counter target spell.\n• Draw two cards, then discard a card.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [
+   "Convoke"
+  ],
+  "layout": "normal",
+  "prints": [
+   "au",
+   "mu",
+   "pu"
+  ]
+ },
  "asgardian inspiration": {
   "name": "Asgardian Inspiration",
   "wanted": "Asgardian Inspiration",
@@ -5671,6 +5709,45 @@
    "pu"
   ]
  },
+ "behold the multiverse": {
+  "name": "Behold the Multiverse",
+  "wanted": "Behold the Multiverse",
+  "set": "khm",
+  "set_name": "Kaldheim",
+  "collector_number": "46",
+  "released": "2021-02-05",
+  "rarity": "common",
+  "mana_cost": "{3}{U}",
+  "cmc": 4.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/2/7/27855a38-a682-4f97-ad22-ac625e86faec.jpg?1783928268",
+   "large": "https://cards.scryfall.io/large/front/2/7/27855a38-a682-4f97-ad22-ac625e86faec.jpg?1783928268",
+   "small": "https://cards.scryfall.io/small/front/2/7/27855a38-a682-4f97-ad22-ac625e86faec.jpg?1783928268"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/khm/46/behold-the-multiverse?utm_source=api",
+  "oracle_text": "Scry 2, then draw two cards.\nForetell {1}{U} (During your turn, you may pay {2} and exile this card from your hand face down. Cast it on a later turn for its foretell cost.)",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [
+   "Foretell",
+   "Scry"
+  ],
+  "layout": "normal",
+  "prints": [
+   "ac",
+   "mc",
+   "pc"
+  ]
+ },
  "behold the unspeakable // vision of the unspeakable": {
   "name": "Behold the Unspeakable // Vision of the Unspeakable",
   "wanted": "Behold the Unspeakable // Vision of the Unspeakable",
@@ -5974,6 +6051,46 @@
   "loyalty": null,
   "keywords": [],
   "layout": "normal",
+  "prints": [
+   "au",
+   "mu",
+   "pu"
+  ]
+ },
+ "beyeen veil // beyeen coast": {
+  "name": "Beyeen Veil // Beyeen Coast",
+  "wanted": "Beyeen Veil // Beyeen Coast",
+  "set": "znr",
+  "set_name": "Zendikar Rising",
+  "collector_number": "46",
+  "released": "2020-09-25",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{U}",
+  "cmc": 2.0,
+  "type_line": "Instant // Land",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/5/f/5f411f08-45dd-4d73-8894-daf51c175150.jpg?1783929412",
+   "large": "https://cards.scryfall.io/large/front/5/f/5f411f08-45dd-4d73-8894-daf51c175150.jpg?1783929412",
+   "small": "https://cards.scryfall.io/small/front/5/f/5f411f08-45dd-4d73-8894-daf51c175150.jpg?1783929412"
+  },
+  "back_image": {
+   "normal": "https://cards.scryfall.io/normal/back/5/f/5f411f08-45dd-4d73-8894-daf51c175150.jpg?1783929412",
+   "large": "https://cards.scryfall.io/large/back/5/f/5f411f08-45dd-4d73-8894-daf51c175150.jpg?1783929412",
+   "small": "https://cards.scryfall.io/small/back/5/f/5f411f08-45dd-4d73-8894-daf51c175150.jpg?1783929412"
+  },
+  "scryfall_uri": "https://scryfall.com/card/znr/46/beyeen-veil-beyeen-coast?utm_source=api",
+  "oracle_text": "Creatures your opponents control get -2/-0 until end of turn.\n//\nThis land enters tapped.\n{T}: Add {U}.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
+  "layout": "modal_dfc",
   "prints": [
    "au",
    "mu",
@@ -7517,6 +7634,44 @@
    "pu"
   ]
  },
+ "boon of the wish-giver": {
+  "name": "Boon of the Wish-Giver",
+  "wanted": "Boon of the Wish-Giver",
+  "set": "iko",
+  "set_name": "Ikoria: Lair of Behemoths",
+  "collector_number": "43",
+  "released": "2020-04-24",
+  "rarity": "uncommon",
+  "mana_cost": "{4}{U}{U}",
+  "cmc": 6.0,
+  "type_line": "Sorcery",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/0/e/0e790851-f0f7-4f1a-80e6-94be649499b6.jpg?1783931078",
+   "large": "https://cards.scryfall.io/large/front/0/e/0e790851-f0f7-4f1a-80e6-94be649499b6.jpg?1783931078",
+   "small": "https://cards.scryfall.io/small/front/0/e/0e790851-f0f7-4f1a-80e6-94be649499b6.jpg?1783931078"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/iko/43/boon-of-the-wish-giver?utm_source=api",
+  "oracle_text": "Draw four cards.\nCycling {1} ({1}, Discard this card: Draw a card.)",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [
+   "Cycling"
+  ],
+  "layout": "normal",
+  "prints": [
+   "au",
+   "mu",
+   "pu"
+  ]
+ },
  "boon satyr": {
   "name": "Boon Satyr",
   "wanted": "Boon Satyr",
@@ -7862,6 +8017,129 @@
   "keywords": [
    "Lifelink"
   ],
+  "layout": "normal",
+  "prints": [
+   "au",
+   "mu",
+   "pu"
+  ]
+ },
+ "brain freeze": {
+  "name": "Brain Freeze",
+  "wanted": "Brain Freeze",
+  "set": "scg",
+  "set_name": "Scourge",
+  "collector_number": "29",
+  "released": "2003-05-26",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{U}",
+  "cmc": 2.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/5/9/59a43ef5-08f0-44fc-802d-b6cfd56b7d1f.jpg?1789015952",
+   "large": "https://cards.scryfall.io/large/front/5/9/59a43ef5-08f0-44fc-802d-b6cfd56b7d1f.jpg?1789015952",
+   "small": "https://cards.scryfall.io/small/front/5/9/59a43ef5-08f0-44fc-802d-b6cfd56b7d1f.jpg?1789015952"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/scg/29/brain-freeze?utm_source=api",
+  "oracle_text": "Target player mills three cards.\nStorm (When you cast this spell, copy it for each spell cast before it this turn. You may choose new targets for the copies.)",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [
+   "Storm",
+   "Mill"
+  ],
+  "layout": "normal",
+  "prints": [
+   "ar",
+   "au",
+   "mr",
+   "mu",
+   "pr",
+   "pu"
+  ]
+ },
+ "brainstorm": {
+  "name": "Brainstorm",
+  "wanted": "Brainstorm",
+  "set": "ice",
+  "set_name": "Ice Age",
+  "collector_number": "61",
+  "released": "1995-06-03",
+  "rarity": "common",
+  "mana_cost": "{U}",
+  "cmc": 1.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/8/d/8d42d7aa-7f53-4cfc-842a-086aab2448d1.jpg?1783947518",
+   "large": "https://cards.scryfall.io/large/front/8/d/8d42d7aa-7f53-4cfc-842a-086aab2448d1.jpg?1783947518",
+   "small": "https://cards.scryfall.io/small/front/8/d/8d42d7aa-7f53-4cfc-842a-086aab2448d1.jpg?1783947518"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/ice/61/brainstorm?utm_source=api",
+  "oracle_text": "Draw three cards, then put two cards from your hand on top of your library in any order.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
+  "layout": "normal",
+  "prints": [
+   "ac",
+   "am",
+   "ar",
+   "au",
+   "mc",
+   "mm",
+   "mr",
+   "mu",
+   "pc",
+   "pm",
+   "pr",
+   "pu"
+  ]
+ },
+ "brainsurge": {
+  "name": "Brainsurge",
+  "wanted": "Brainsurge",
+  "set": "mh3",
+  "set_name": "Modern Horizons 3",
+  "collector_number": "53",
+  "released": "2024-06-14",
+  "rarity": "uncommon",
+  "mana_cost": "{2}{U}",
+  "cmc": 3.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/e/d/ed48f805-b57c-4d7f-a3c2-d16ae71bce2d.jpg?1783911293",
+   "large": "https://cards.scryfall.io/large/front/e/d/ed48f805-b57c-4d7f-a3c2-d16ae71bce2d.jpg?1783911293",
+   "small": "https://cards.scryfall.io/small/front/e/d/ed48f805-b57c-4d7f-a3c2-d16ae71bce2d.jpg?1783911293"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/mh3/53/brainsurge?utm_source=api",
+  "oracle_text": "Draw four cards, then put two cards from your hand on top of your library in any order.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
   "layout": "normal",
   "prints": [
    "au",
@@ -9385,6 +9663,43 @@
    "pu"
   ]
  },
+ "careful study": {
+  "name": "Careful Study",
+  "wanted": "Careful Study",
+  "set": "ody",
+  "set_name": "Odyssey",
+  "collector_number": "70",
+  "released": "2001-10-01",
+  "rarity": "common",
+  "mana_cost": "{U}",
+  "cmc": 1.0,
+  "type_line": "Sorcery",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/d/e/dea15b53-2940-40e7-8d48-8ec11341da83.jpg?1783945264",
+   "large": "https://cards.scryfall.io/large/front/d/e/dea15b53-2940-40e7-8d48-8ec11341da83.jpg?1783945264",
+   "small": "https://cards.scryfall.io/small/front/d/e/dea15b53-2940-40e7-8d48-8ec11341da83.jpg?1783945264"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/ody/70/careful-study?utm_source=api",
+  "oracle_text": "Draw two cards, then discard two cards.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
+  "layout": "normal",
+  "prints": [
+   "ac",
+   "mc",
+   "pc",
+   "pr"
+  ]
+ },
  "careless celebrant": {
   "name": "Careless Celebrant",
   "wanted": "Careless Celebrant",
@@ -10315,6 +10630,42 @@
    "pu"
   ]
  },
+ "chart a course": {
+  "name": "Chart a Course",
+  "wanted": "Chart a Course",
+  "set": "xln",
+  "set_name": "Ixalan",
+  "collector_number": "48",
+  "released": "2017-09-29",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{U}",
+  "cmc": 2.0,
+  "type_line": "Sorcery",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/9/8/98291778-2ec2-47e2-ac99-5f8cfbb3cf24.jpg?1783935786",
+   "large": "https://cards.scryfall.io/large/front/9/8/98291778-2ec2-47e2-ac99-5f8cfbb3cf24.jpg?1783935786",
+   "small": "https://cards.scryfall.io/small/front/9/8/98291778-2ec2-47e2-ac99-5f8cfbb3cf24.jpg?1783935786"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/xln/48/chart-a-course?utm_source=api",
+  "oracle_text": "Draw two cards. Then discard a card unless you attacked this turn.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
+  "layout": "normal",
+  "prints": [
+   "au",
+   "mu",
+   "pu"
+  ]
+ },
  "cheeky house-mouse // squeak by": {
   "name": "Cheeky House-Mouse // Squeak By",
   "wanted": "Cheeky House-Mouse // Squeak By",
@@ -10345,6 +10696,45 @@
   "loyalty": null,
   "keywords": [],
   "layout": "adventure",
+  "prints": [
+   "au",
+   "mu",
+   "pu"
+  ]
+ },
+ "chemister's insight": {
+  "name": "Chemister's Insight",
+  "wanted": "Chemister's Insight",
+  "set": "grn",
+  "set_name": "Guilds of Ravnica",
+  "collector_number": "32",
+  "released": "2018-10-05",
+  "rarity": "uncommon",
+  "mana_cost": "{3}{U}",
+  "cmc": 4.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/0/e/0e13a295-0d51-4b56-8c58-0896eb41c567.jpg?1783934192",
+   "large": "https://cards.scryfall.io/large/front/0/e/0e13a295-0d51-4b56-8c58-0896eb41c567.jpg?1783934192",
+   "small": "https://cards.scryfall.io/small/front/0/e/0e13a295-0d51-4b56-8c58-0896eb41c567.jpg?1783934192"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/grn/32/chemisters-insight?utm_source=api",
+  "oracle_text": "Draw two cards.\nJump-start (You may cast this card from your graveyard by discarding a card in addition to paying its other costs. Then exile this card.)",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [
+   "Jump",
+   "Jump-start"
+  ],
+  "layout": "normal",
   "prints": [
    "au",
    "mu",
@@ -11832,6 +12222,42 @@
    "pu"
   ]
  },
+ "combat tutorial": {
+  "name": "Combat Tutorial",
+  "wanted": "Combat Tutorial",
+  "set": "fin",
+  "set_name": "Final Fantasy",
+  "collector_number": "48",
+  "released": "2025-06-13",
+  "rarity": "common",
+  "mana_cost": "{2}{U}",
+  "cmc": 3.0,
+  "type_line": "Sorcery",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/e/c/ec195607-ac30-4931-acfd-f9d8ac8b047f.jpg?1783906638",
+   "large": "https://cards.scryfall.io/large/front/e/c/ec195607-ac30-4931-acfd-f9d8ac8b047f.jpg?1783906638",
+   "small": "https://cards.scryfall.io/small/front/e/c/ec195607-ac30-4931-acfd-f9d8ac8b047f.jpg?1783906638"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/fin/48/combat-tutorial?utm_source=api",
+  "oracle_text": "Target player draws two cards. Put a +1/+1 counter on up to one target creature you control.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
+  "layout": "normal",
+  "prints": [
+   "ac",
+   "mc",
+   "pc"
+  ]
+ },
  "combine chrysalis": {
   "name": "Combine Chrysalis",
   "wanted": "Combine Chrysalis",
@@ -12430,6 +12856,48 @@
    "au",
    "mu",
    "pu"
+  ]
+ },
+ "consider": {
+  "name": "Consider",
+  "wanted": "Consider",
+  "set": "mid",
+  "set_name": "Innistrad: Midnight Hunt",
+  "collector_number": "44",
+  "released": "2021-09-24",
+  "rarity": "common",
+  "mana_cost": "{U}",
+  "cmc": 1.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/a/2/a211d505-4d40-4914-a9da-220770d6ddbc.jpg?1783925647",
+   "large": "https://cards.scryfall.io/large/front/a/2/a211d505-4d40-4914-a9da-220770d6ddbc.jpg?1783925647",
+   "small": "https://cards.scryfall.io/small/front/a/2/a211d505-4d40-4914-a9da-220770d6ddbc.jpg?1783925647"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/mid/44/consider?utm_source=api",
+  "oracle_text": "Surveil 1. (Look at the top card of your library. You may put it into your graveyard.)\nDraw a card.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [
+   "Surveil"
+  ],
+  "layout": "normal",
+  "prints": [
+   "ac",
+   "am",
+   "mc",
+   "mm",
+   "pc",
+   "pm",
+   "pr"
   ]
  },
  "consign // oblivion": {
@@ -14971,6 +15439,47 @@
    "pu"
   ]
  },
+ "deduce": {
+  "name": "Deduce",
+  "wanted": "Deduce",
+  "set": "mkm",
+  "set_name": "Murders at Karlov Manor",
+  "collector_number": "52",
+  "released": "2024-02-09",
+  "rarity": "common",
+  "mana_cost": "{1}{U}",
+  "cmc": 2.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/7/c/7cbb17af-e17e-438a-ad72-0c942e6706b6.jpg?1783912912",
+   "large": "https://cards.scryfall.io/large/front/7/c/7cbb17af-e17e-438a-ad72-0c942e6706b6.jpg?1783912912",
+   "small": "https://cards.scryfall.io/small/front/7/c/7cbb17af-e17e-438a-ad72-0c942e6706b6.jpg?1783912912"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/mkm/52/deduce?utm_source=api",
+  "oracle_text": "Draw a card. Investigate. (Create a Clue token. It's an artifact with \"{2}, Sacrifice this token: Draw a card.\")",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [
+   "Investigate"
+  ],
+  "layout": "normal",
+  "prints": [
+   "ac",
+   "au",
+   "mc",
+   "mu",
+   "pc",
+   "pu"
+  ]
+ },
  "deem inferior": {
   "name": "Deem Inferior",
   "wanted": "Deem Inferior",
@@ -15005,6 +15514,48 @@
    "ac",
    "mc",
    "pc"
+  ]
+ },
+ "deep analysis": {
+  "name": "Deep Analysis",
+  "wanted": "Deep Analysis",
+  "set": "tor",
+  "set_name": "Torment",
+  "collector_number": "36",
+  "released": "2002-02-04",
+  "rarity": "common",
+  "mana_cost": "{3}{U}",
+  "cmc": 4.0,
+  "type_line": "Sorcery",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/0/1/01e3c2e9-d8df-4a7a-be86-7be8c6254fa2.jpg?1783945162",
+   "large": "https://cards.scryfall.io/large/front/0/1/01e3c2e9-d8df-4a7a-be86-7be8c6254fa2.jpg?1783945162",
+   "small": "https://cards.scryfall.io/small/front/0/1/01e3c2e9-d8df-4a7a-be86-7be8c6254fa2.jpg?1783945162"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/tor/36/deep-analysis?utm_source=api",
+  "oracle_text": "Target player draws two cards.\nFlashback—{1}{U}, Pay 3 life. (You may cast this card from your graveyard for its flashback cost. Then exile it.)",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [
+   "Flashback"
+  ],
+  "layout": "normal",
+  "prints": [
+   "ac",
+   "au",
+   "mc",
+   "mu",
+   "pc",
+   "pr",
+   "pu"
   ]
  },
  "deep-cavern bat": {
@@ -15825,6 +16376,48 @@
    "pu"
   ]
  },
+ "dig through time": {
+  "name": "Dig Through Time",
+  "wanted": "Dig Through Time",
+  "set": "ktk",
+  "set_name": "Khans of Tarkir",
+  "collector_number": "36",
+  "released": "2014-09-26",
+  "rarity": "rare",
+  "mana_cost": "{6}{U}{U}",
+  "cmc": 8.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/5/c/5c18c2d8-995c-4736-bdef-464abcd1d31a.jpg?1783939089",
+   "large": "https://cards.scryfall.io/large/front/5/c/5c18c2d8-995c-4736-bdef-464abcd1d31a.jpg?1783939089",
+   "small": "https://cards.scryfall.io/small/front/5/c/5c18c2d8-995c-4736-bdef-464abcd1d31a.jpg?1783939089"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/ktk/36/dig-through-time?utm_source=api",
+  "oracle_text": "Delve (Each card you exile from your graveyard while casting this spell pays for {1}.)\nLook at the top seven cards of your library. Put two of them into your hand and the rest on the bottom of your library in any order.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [
+   "Delve"
+  ],
+  "layout": "normal",
+  "prints": [
+   "am",
+   "ar",
+   "mm",
+   "mr",
+   "pm",
+   "pr",
+   "pu"
+  ]
+ },
  "dimensional exile": {
   "name": "Dimensional Exile",
   "wanted": "Dimensional Exile",
@@ -16216,6 +16809,43 @@
    "pu"
   ]
  },
+ "dismiss": {
+  "name": "Dismiss",
+  "wanted": "Dismiss",
+  "set": "tmp",
+  "set_name": "Tempest",
+  "collector_number": "58",
+  "released": "1997-10-14",
+  "rarity": "uncommon",
+  "mana_cost": "{2}{U}{U}",
+  "cmc": 4.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/1/e/1e55d6be-7682-4786-9872-e847afd710b0.jpg?1783946657",
+   "large": "https://cards.scryfall.io/large/front/1/e/1e55d6be-7682-4786-9872-e847afd710b0.jpg?1783946657",
+   "small": "https://cards.scryfall.io/small/front/1/e/1e55d6be-7682-4786-9872-e847afd710b0.jpg?1783946657"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/tmp/58/dismiss?utm_source=api",
+  "oracle_text": "Counter target spell.\nDraw a card.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
+  "layout": "normal",
+  "prints": [
+   "au",
+   "mu",
+   "pr",
+   "pu"
+  ]
+ },
  "disruptive stormbrood // petty revenge": {
   "name": "Disruptive Stormbrood // Petty Revenge",
   "wanted": "Disruptive Stormbrood // Petty Revenge",
@@ -16366,6 +16996,42 @@
    "au",
    "mu",
    "pu"
+  ]
+ },
+ "dive down": {
+  "name": "Dive Down",
+  "wanted": "Dive Down",
+  "set": "xln",
+  "set_name": "Ixalan",
+  "collector_number": "53",
+  "released": "2017-09-29",
+  "rarity": "common",
+  "mana_cost": "{U}",
+  "cmc": 1.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/b/3/b33e493e-1aef-43b3-9716-52158b002430.jpg?1783935783",
+   "large": "https://cards.scryfall.io/large/front/b/3/b33e493e-1aef-43b3-9716-52158b002430.jpg?1783935783",
+   "small": "https://cards.scryfall.io/small/front/b/3/b33e493e-1aef-43b3-9716-52158b002430.jpg?1783935783"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/xln/53/dive-down?utm_source=api",
+  "oracle_text": "Target creature you control gets +0/+3 and gains hexproof until end of turn. (It can't be the target of spells or abilities your opponents control.)",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
+  "layout": "normal",
+  "prints": [
+   "ac",
+   "mc",
+   "pc"
   ]
  },
  "divergent equation": {
@@ -19803,6 +20469,46 @@
    "pu"
   ]
  },
+ "essence flux": {
+  "name": "Essence Flux",
+  "wanted": "Essence Flux",
+  "set": "soi",
+  "set_name": "Shadows over Innistrad",
+  "collector_number": "61",
+  "released": "2016-04-08",
+  "rarity": "uncommon",
+  "mana_cost": "{U}",
+  "cmc": 1.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/6/3/639bdbb5-8c2d-439d-bcea-dc54da9686ea.jpg?1783937799",
+   "large": "https://cards.scryfall.io/large/front/6/3/639bdbb5-8c2d-439d-bcea-dc54da9686ea.jpg?1783937799",
+   "small": "https://cards.scryfall.io/small/front/6/3/639bdbb5-8c2d-439d-bcea-dc54da9686ea.jpg?1783937799"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/soi/61/essence-flux?utm_source=api",
+  "oracle_text": "Exile target creature you control, then return that card to the battlefield under its owner's control. If it's a Spirit, put a +1/+1 counter on it.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
+  "layout": "normal",
+  "prints": [
+   "ac",
+   "au",
+   "mc",
+   "mu",
+   "pc",
+   "pr",
+   "pu"
+  ]
+ },
  "essence reliquary": {
   "name": "Essence Reliquary",
   "wanted": "Essence Reliquary",
@@ -20656,6 +21362,44 @@
    "pu"
   ]
  },
+ "experimental augury": {
+  "name": "Experimental Augury",
+  "wanted": "Experimental Augury",
+  "set": "one",
+  "set_name": "Phyrexia: All Will Be One",
+  "collector_number": "49",
+  "released": "2023-02-10",
+  "rarity": "common",
+  "mana_cost": "{1}{U}",
+  "cmc": 2.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/e/5/e508ae5d-ffb5-4480-be90-a4394954b559.jpg?1783918065",
+   "large": "https://cards.scryfall.io/large/front/e/5/e508ae5d-ffb5-4480-be90-a4394954b559.jpg?1783918065",
+   "small": "https://cards.scryfall.io/small/front/e/5/e508ae5d-ffb5-4480-be90-a4394954b559.jpg?1783918065"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/one/49/experimental-augury?utm_source=api",
+  "oracle_text": "Look at the top three cards of your library. Put one of them into your hand and the rest on the bottom of your library in any order. Proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [
+   "Proliferate"
+  ],
+  "layout": "normal",
+  "prints": [
+   "ac",
+   "mc",
+   "pc"
+  ]
+ },
  "experimental confectioner": {
   "name": "Experimental Confectioner",
   "wanted": "Experimental Confectioner",
@@ -20927,6 +21671,44 @@
   "prints": [
    "au",
    "mu",
+   "pu"
+  ]
+ },
+ "fact or fiction": {
+  "name": "Fact or Fiction",
+  "wanted": "Fact or Fiction",
+  "set": "inv",
+  "set_name": "Invasion",
+  "collector_number": "57",
+  "released": "2000-10-02",
+  "rarity": "uncommon",
+  "mana_cost": "{3}{U}",
+  "cmc": 4.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/7/f/7fd4d018-dcf3-4439-8445-02d66e44f7d3.jpg?1783945707",
+   "large": "https://cards.scryfall.io/large/front/7/f/7fd4d018-dcf3-4439-8445-02d66e44f7d3.jpg?1783945707",
+   "small": "https://cards.scryfall.io/small/front/7/f/7fd4d018-dcf3-4439-8445-02d66e44f7d3.jpg?1783945707"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/inv/57/fact-or-fiction?utm_source=api",
+  "oracle_text": "Reveal the top five cards of your library. An opponent separates those cards into two piles. Put one pile into your hand and the other into your graveyard.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
+  "layout": "normal",
+  "prints": [
+   "mm",
+   "mu",
+   "pm",
+   "pr",
    "pu"
   ]
  },
@@ -24100,6 +24882,43 @@
    "pu"
   ]
  },
+ "frantic search": {
+  "name": "Frantic Search",
+  "wanted": "Frantic Search",
+  "set": "ulg",
+  "set_name": "Urza's Legacy",
+  "collector_number": "32",
+  "released": "1999-02-15",
+  "rarity": "common",
+  "mana_cost": "{2}{U}",
+  "cmc": 3.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/1/9/1904db14-6df7-424f-afa5-e3dfab31300a.jpg?1783946247",
+   "large": "https://cards.scryfall.io/large/front/1/9/1904db14-6df7-424f-afa5-e3dfab31300a.jpg?1783946247",
+   "small": "https://cards.scryfall.io/small/front/1/9/1904db14-6df7-424f-afa5-e3dfab31300a.jpg?1783946247"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/ulg/32/frantic-search?utm_source=api",
+  "oracle_text": "Draw two cards, then discard two cards. Untap up to three lands.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
+  "layout": "normal",
+  "prints": [
+   "ac",
+   "mc",
+   "pc",
+   "pr"
+  ]
+ },
  "frenzied goblin": {
   "name": "Frenzied Goblin",
   "wanted": "Frenzied Goblin",
@@ -26055,6 +26874,42 @@
    "pu"
   ]
  },
+ "ghostly flicker": {
+  "name": "Ghostly Flicker",
+  "wanted": "Ghostly Flicker",
+  "set": "avr",
+  "set_name": "Avacyn Restored",
+  "collector_number": "57",
+  "released": "2012-05-04",
+  "rarity": "common",
+  "mana_cost": "{2}{U}",
+  "cmc": 3.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/f/0/f0a44373-0c50-4e14-a7c6-0de66796b81e.jpg?1783940717",
+   "large": "https://cards.scryfall.io/large/front/f/0/f0a44373-0c50-4e14-a7c6-0de66796b81e.jpg?1783940717",
+   "small": "https://cards.scryfall.io/small/front/f/0/f0a44373-0c50-4e14-a7c6-0de66796b81e.jpg?1783940717"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/avr/57/ghostly-flicker?utm_source=api",
+  "oracle_text": "Exile two target artifacts, creatures, and/or lands you control, then return those cards to the battlefield under your control.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
+  "layout": "normal",
+  "prints": [
+   "mc",
+   "pc",
+   "pr"
+  ]
+ },
  "ghostly prison": {
   "name": "Ghostly Prison",
   "wanted": "Ghostly Prison",
@@ -26507,6 +27362,42 @@
    "ac",
    "mc",
    "pc"
+  ]
+ },
+ "gitaxian probe": {
+  "name": "Gitaxian Probe",
+  "wanted": "Gitaxian Probe",
+  "set": "nph",
+  "set_name": "New Phyrexia",
+  "collector_number": "35",
+  "released": "2011-05-13",
+  "rarity": "common",
+  "mana_cost": "{U/P}",
+  "cmc": 1.0,
+  "type_line": "Sorcery",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/9/9/995486ce-58bb-4753-a812-0ca73ef1a235.jpg?1783941320",
+   "large": "https://cards.scryfall.io/large/front/9/9/995486ce-58bb-4753-a812-0ca73ef1a235.jpg?1783941320",
+   "small": "https://cards.scryfall.io/small/front/9/9/995486ce-58bb-4753-a812-0ca73ef1a235.jpg?1783941320"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/nph/35/gitaxian-probe?utm_source=api",
+  "oracle_text": "({U/P} can be paid with either {U} or 2 life.)\nLook at target player's hand.\nDraw a card.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
+  "layout": "normal",
+  "prints": [
+   "mc",
+   "pc",
+   "pr"
   ]
  },
  "githzerai monk": {
@@ -29906,6 +30797,43 @@
    "ps"
   ]
  },
+ "gush": {
+  "name": "Gush",
+  "wanted": "Gush",
+  "set": "mmq",
+  "set_name": "Mercadian Masques",
+  "collector_number": "82",
+  "released": "1999-10-04",
+  "rarity": "common",
+  "mana_cost": "{4}{U}",
+  "cmc": 5.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/e/7/e755bbef-bf34-49c0-ae72-d70e3599de52.jpg?1783945965",
+   "large": "https://cards.scryfall.io/large/front/e/7/e755bbef-bf34-49c0-ae72-d70e3599de52.jpg?1783945965",
+   "small": "https://cards.scryfall.io/small/front/e/7/e755bbef-bf34-49c0-ae72-d70e3599de52.jpg?1783945965"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/mmq/82/gush?utm_source=api",
+  "oracle_text": "You may return two Islands you control to their owner's hand rather than pay this spell's mana cost.\nDraw two cards.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
+  "layout": "normal",
+  "prints": [
+   "mc",
+   "mu",
+   "pc",
+   "pr"
+  ]
+ },
  "gust of wind": {
   "name": "Gust of Wind",
   "wanted": "Gust of Wind",
@@ -31526,6 +32454,44 @@
    "au",
    "mu",
    "pu"
+  ]
+ },
+ "hieroglyphic illumination": {
+  "name": "Hieroglyphic Illumination",
+  "wanted": "Hieroglyphic Illumination",
+  "set": "akh",
+  "set_name": "Amonkhet",
+  "collector_number": "57",
+  "released": "2017-04-28",
+  "rarity": "common",
+  "mana_cost": "{3}{U}",
+  "cmc": 4.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/c/6/c60a0e75-53bb-43e4-890f-0e1972a7e0b9.jpg?1783936520",
+   "large": "https://cards.scryfall.io/large/front/c/6/c60a0e75-53bb-43e4-890f-0e1972a7e0b9.jpg?1783936520",
+   "small": "https://cards.scryfall.io/small/front/c/6/c60a0e75-53bb-43e4-890f-0e1972a7e0b9.jpg?1783936520"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/akh/57/hieroglyphic-illumination?utm_source=api",
+  "oracle_text": "Draw two cards.\nCycling {U} ({U}, Discard this card: Draw a card.)",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [
+   "Cycling"
+  ],
+  "layout": "normal",
+  "prints": [
+   "ac",
+   "mc",
+   "pc"
   ]
  },
  "high alert": {
@@ -33810,6 +34776,45 @@
    "au",
    "mu",
    "pu"
+  ]
+ },
+ "impulse": {
+  "name": "Impulse",
+  "wanted": "Impulse",
+  "set": "vis",
+  "set_name": "Visions",
+  "collector_number": "34",
+  "released": "1997-02-03",
+  "rarity": "common",
+  "mana_cost": "{1}{U}",
+  "cmc": 2.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/9/d/9d710a97-062f-4773-b6c6-8aeddeb3b6e8.jpg?1783947000",
+   "large": "https://cards.scryfall.io/large/front/9/d/9d710a97-062f-4773-b6c6-8aeddeb3b6e8.jpg?1783947000",
+   "small": "https://cards.scryfall.io/small/front/9/d/9d710a97-062f-4773-b6c6-8aeddeb3b6e8.jpg?1783947000"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/vis/34/impulse?utm_source=api",
+  "oracle_text": "Look at the top four cards of your library. Put one of them into your hand and the rest on the bottom of your library in any order.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
+  "layout": "normal",
+  "prints": [
+   "ac",
+   "mc",
+   "mm",
+   "pc",
+   "pm",
+   "pr"
   ]
  },
  "in the pale moonlight": {
@@ -36497,6 +37502,46 @@
    "Flying"
   ],
   "layout": "normal",
+  "prints": [
+   "au",
+   "mu",
+   "pu"
+  ]
+ },
+ "jwari disruption // jwari ruins": {
+  "name": "Jwari Disruption // Jwari Ruins",
+  "wanted": "Jwari Disruption // Jwari Ruins",
+  "set": "znr",
+  "set_name": "Zendikar Rising",
+  "collector_number": "64",
+  "released": "2020-09-25",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{U}",
+  "cmc": 2.0,
+  "type_line": "Instant // Land",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/3/0/301750a7-d1fd-435e-bfa8-9d2fb22ad627.jpg?1783929400",
+   "large": "https://cards.scryfall.io/large/front/3/0/301750a7-d1fd-435e-bfa8-9d2fb22ad627.jpg?1783929400",
+   "small": "https://cards.scryfall.io/small/front/3/0/301750a7-d1fd-435e-bfa8-9d2fb22ad627.jpg?1783929400"
+  },
+  "back_image": {
+   "normal": "https://cards.scryfall.io/normal/back/3/0/301750a7-d1fd-435e-bfa8-9d2fb22ad627.jpg?1783929400",
+   "large": "https://cards.scryfall.io/large/back/3/0/301750a7-d1fd-435e-bfa8-9d2fb22ad627.jpg?1783929400",
+   "small": "https://cards.scryfall.io/small/back/3/0/301750a7-d1fd-435e-bfa8-9d2fb22ad627.jpg?1783929400"
+  },
+  "scryfall_uri": "https://scryfall.com/card/znr/64/jwari-disruption-jwari-ruins?utm_source=api",
+  "oracle_text": "Counter target spell unless its controller pays {1}.\n//\nThis land enters tapped.\n{T}: Add {U}.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
+  "layout": "modal_dfc",
   "prints": [
    "au",
    "mu",
@@ -40591,6 +41636,47 @@
    "au",
    "mu",
    "pu"
+  ]
+ },
+ "lorien revealed": {
+  "name": "Lórien Revealed",
+  "wanted": "Lórien Revealed",
+  "set": "ltr",
+  "set_name": "The Lord of the Rings: Tales of Middle-earth",
+  "collector_number": "60",
+  "released": "2023-06-23",
+  "rarity": "common",
+  "mana_cost": "{3}{U}{U}",
+  "cmc": 5.0,
+  "type_line": "Sorcery",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/0/c/0ce44270-a684-4489-9077-521456e6dfaa.jpg?1783916314",
+   "large": "https://cards.scryfall.io/large/front/0/c/0ce44270-a684-4489-9077-521456e6dfaa.jpg?1783916314",
+   "small": "https://cards.scryfall.io/small/front/0/c/0ce44270-a684-4489-9077-521456e6dfaa.jpg?1783916314"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/ltr/60/l%C3%B3rien-revealed?utm_source=api",
+  "oracle_text": "Draw three cards.\nIslandcycling {1} ({1}, Discard this card: Search your library for an Island card, reveal it, put it into your hand, then shuffle.)",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [
+   "Islandcycling",
+   "Landcycling",
+   "Typecycling",
+   "Cycling"
+  ],
+  "layout": "normal",
+  "prints": [
+   "ac",
+   "mc",
+   "pc"
   ]
  },
  "lose focus": {
@@ -45817,6 +46903,47 @@
    "pu"
   ]
  },
+ "mystical tutor": {
+  "name": "Mystical Tutor",
+  "wanted": "Mystical Tutor",
+  "set": "mir",
+  "set_name": "Mirage",
+  "collector_number": "80",
+  "released": "1996-10-08",
+  "rarity": "uncommon",
+  "mana_cost": "{U}",
+  "cmc": 1.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/5/d/5d98101f-e32a-4a4a-a649-faa920d111ee.jpg?1783947105",
+   "large": "https://cards.scryfall.io/large/front/5/d/5d98101f-e32a-4a4a-a649-faa920d111ee.jpg?1783947105",
+   "small": "https://cards.scryfall.io/small/front/5/d/5d98101f-e32a-4a4a-a649-faa920d111ee.jpg?1783947105"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/mir/80/mystical-tutor?utm_source=api",
+  "oracle_text": "Search your library for an instant or sorcery card, reveal it, then shuffle and put that card on top.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
+  "layout": "normal",
+  "prints": [
+   "ar",
+   "au",
+   "mm",
+   "mr",
+   "mu",
+   "pm",
+   "pr",
+   "pu"
+  ]
+ },
  "nahiri, storm of stone": {
   "name": "Nahiri, Storm of Stone",
   "wanted": "Nahiri, Storm of Stone",
@@ -47466,6 +48593,42 @@
    "pu"
   ]
  },
+ "octopus form": {
+  "name": "Octopus Form",
+  "wanted": "Octopus Form",
+  "set": "tla",
+  "set_name": "Avatar: The Last Airbender",
+  "collector_number": "66",
+  "released": "2025-11-21",
+  "rarity": "common",
+  "mana_cost": "{U}",
+  "cmc": 1.0,
+  "type_line": "Instant — Lesson",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/c/e/ce96a826-53a0-4029-bf34-46779d133b13.jpg?1783904984",
+   "large": "https://cards.scryfall.io/large/front/c/e/ce96a826-53a0-4029-bf34-46779d133b13.jpg?1783904984",
+   "small": "https://cards.scryfall.io/small/front/c/e/ce96a826-53a0-4029-bf34-46779d133b13.jpg?1783904984"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/tla/66/octopus-form?utm_source=api",
+  "oracle_text": "Target creature you control gets +1/+1 and gains hexproof until end of turn. Untap it. (It can't be the target of spells or abilities your opponents control.)",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
+  "layout": "normal",
+  "prints": [
+   "ac",
+   "mc",
+   "pc"
+  ]
+ },
  "oin the brave": {
   "name": "Óin the Brave",
   "wanted": "Óin the Brave",
@@ -48258,6 +49421,85 @@
   "prints": [
    "au",
    "mu",
+   "pu"
+  ]
+ },
+ "opportunity": {
+  "name": "Opportunity",
+  "wanted": "Opportunity",
+  "set": "ulg",
+  "set_name": "Urza's Legacy",
+  "collector_number": "37",
+  "released": "1999-02-15",
+  "rarity": "uncommon",
+  "mana_cost": "{4}{U}{U}",
+  "cmc": 6.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/6/3/63a09767-a15d-42b0-aaa3-794a4e11037a.jpg?1783946246",
+   "large": "https://cards.scryfall.io/large/front/6/3/63a09767-a15d-42b0-aaa3-794a4e11037a.jpg?1783946246",
+   "small": "https://cards.scryfall.io/small/front/6/3/63a09767-a15d-42b0-aaa3-794a4e11037a.jpg?1783946246"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/ulg/37/opportunity?utm_source=api",
+  "oracle_text": "Target player draws four cards.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
+  "layout": "normal",
+  "prints": [
+   "au",
+   "mu",
+   "pu"
+  ]
+ },
+ "opt": {
+  "name": "Opt",
+  "wanted": "Opt",
+  "set": "inv",
+  "set_name": "Invasion",
+  "collector_number": "64",
+  "released": "2000-10-02",
+  "rarity": "common",
+  "mana_cost": "{U}",
+  "cmc": 1.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/9/5/958262ec-8e52-40cf-a9fd-a60e42643e15.jpg?1783945706",
+   "large": "https://cards.scryfall.io/large/front/9/5/958262ec-8e52-40cf-a9fd-a60e42643e15.jpg?1783945706",
+   "small": "https://cards.scryfall.io/small/front/9/5/958262ec-8e52-40cf-a9fd-a60e42643e15.jpg?1783945706"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/inv/64/opt?utm_source=api",
+  "oracle_text": "Scry 1. (Look at the top card of your library. You may put that card on the bottom.)\nDraw a card.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [
+   "Scry"
+  ],
+  "layout": "normal",
+  "prints": [
+   "ac",
+   "au",
+   "mc",
+   "mr",
+   "mu",
+   "pc",
+   "pr",
    "pu"
   ]
  },
@@ -51017,6 +52259,49 @@
    "pu"
   ]
  },
+ "ponder": {
+  "name": "Ponder",
+  "wanted": "Ponder",
+  "set": "lrw",
+  "set_name": "Lorwyn",
+  "collector_number": "79",
+  "released": "2007-10-12",
+  "rarity": "common",
+  "mana_cost": "{U}",
+  "cmc": 1.0,
+  "type_line": "Sorcery",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/b/a/ba6b6fc5-5077-4812-b8e9-906783dbaf67.jpg?1783942899",
+   "large": "https://cards.scryfall.io/large/front/b/a/ba6b6fc5-5077-4812-b8e9-906783dbaf67.jpg?1783942899",
+   "small": "https://cards.scryfall.io/small/front/b/a/ba6b6fc5-5077-4812-b8e9-906783dbaf67.jpg?1783942899"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/lrw/79/ponder?utm_source=api",
+  "oracle_text": "Look at the top three cards of your library, then put them back in any order. You may shuffle.\nDraw a card.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
+  "layout": "normal",
+  "prints": [
+   "ac",
+   "am",
+   "mc",
+   "mm",
+   "mr",
+   "ms",
+   "pc",
+   "pm",
+   "pr",
+   "ps"
+  ]
+ },
  "pondering mage": {
   "name": "Pondering Mage",
   "wanted": "Pondering Mage",
@@ -51354,6 +52639,47 @@
    "ac",
    "mc",
    "pc"
+  ]
+ },
+ "preordain": {
+  "name": "Preordain",
+  "wanted": "Preordain",
+  "set": "m11",
+  "set_name": "Magic 2011",
+  "collector_number": "70",
+  "released": "2010-07-16",
+  "rarity": "common",
+  "mana_cost": "{U}",
+  "cmc": 1.0,
+  "type_line": "Sorcery",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/e/3/e3868c3d-4fcd-444b-866f-0f8e50ce7b67.jpg?1783941822",
+   "large": "https://cards.scryfall.io/large/front/e/3/e3868c3d-4fcd-444b-866f-0f8e50ce7b67.jpg?1783941822",
+   "small": "https://cards.scryfall.io/small/front/e/3/e3868c3d-4fcd-444b-866f-0f8e50ce7b67.jpg?1783941822"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/m11/70/preordain?utm_source=api",
+  "oracle_text": "Scry 2, then draw a card. (To scry 2, look at the top two cards of your library, then put any number of them on the bottom and the rest on top in any order.)",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [
+   "Scry"
+  ],
+  "layout": "normal",
+  "prints": [
+   "ac",
+   "ar",
+   "mc",
+   "mr",
+   "pc",
+   "pr"
   ]
  },
  "prickly pair": {
@@ -52655,6 +53981,42 @@
    "pc"
   ]
  },
+ "pym particles": {
+  "name": "Pym Particles",
+  "wanted": "Pym Particles",
+  "set": "msh",
+  "set_name": "Marvel Super Heroes",
+  "collector_number": "70",
+  "released": "2026-06-26",
+  "rarity": "uncommon",
+  "mana_cost": "{U}",
+  "cmc": 1.0,
+  "type_line": "Sorcery",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/9/2/928dfa54-1ead-4eff-a538-36cb94f05b78.jpg?1783902952",
+   "large": "https://cards.scryfall.io/large/front/9/2/928dfa54-1ead-4eff-a538-36cb94f05b78.jpg?1783902952",
+   "small": "https://cards.scryfall.io/small/front/9/2/928dfa54-1ead-4eff-a538-36cb94f05b78.jpg?1783902952"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/msh/70/pym-particles?utm_source=api",
+  "oracle_text": "Target creature gains vigilance until end of turn and can't be blocked this turn.\nDraw a card.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
+  "layout": "normal",
+  "prints": [
+   "au",
+   "mu",
+   "pu"
+  ]
+ },
  "pyretic rebirth": {
   "name": "Pyretic Rebirth",
   "wanted": "Pyretic Rebirth",
@@ -53497,6 +54859,44 @@
   "prints": [
    "au",
    "mu",
+   "pu"
+  ]
+ },
+ "rain of revelation": {
+  "name": "Rain of Revelation",
+  "wanted": "Rain of Revelation",
+  "set": "mh1",
+  "set_name": "Modern Horizons",
+  "collector_number": "65",
+  "released": "2019-06-14",
+  "rarity": "common",
+  "mana_cost": "{3}{U}",
+  "cmc": 4.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/4/2/42230b38-c81a-4d76-ad17-1166f5f62312.jpg?1783933138",
+   "large": "https://cards.scryfall.io/large/front/4/2/42230b38-c81a-4d76-ad17-1166f5f62312.jpg?1783933138",
+   "small": "https://cards.scryfall.io/small/front/4/2/42230b38-c81a-4d76-ad17-1166f5f62312.jpg?1783933138"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/mh1/65/rain-of-revelation?utm_source=api",
+  "oracle_text": "Draw three cards, then discard a card.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
+  "layout": "normal",
+  "prints": [
+   "au",
+   "mc",
+   "mu",
+   "pc",
    "pu"
   ]
  },
@@ -55064,6 +56464,42 @@
    "mc",
    "mu",
    "pc",
+   "pu"
+  ]
+ },
+ "relm's sketching": {
+  "name": "Relm's Sketching",
+  "wanted": "Relm's Sketching",
+  "set": "fin",
+  "set_name": "Final Fantasy",
+  "collector_number": "67",
+  "released": "2025-06-13",
+  "rarity": "uncommon",
+  "mana_cost": "{2}{U}{U}",
+  "cmc": 4.0,
+  "type_line": "Sorcery",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/6/a/6aedac12-3714-4a81-bd4d-1d2555c66f78.jpg?1783906632",
+   "large": "https://cards.scryfall.io/large/front/6/a/6aedac12-3714-4a81-bd4d-1d2555c66f78.jpg?1783906632",
+   "small": "https://cards.scryfall.io/small/front/6/a/6aedac12-3714-4a81-bd4d-1d2555c66f78.jpg?1783906632"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/fin/67/relms-sketching?utm_source=api",
+  "oracle_text": "Create a token that's a copy of target artifact, creature, or land.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
+  "layout": "normal",
+  "prints": [
+   "au",
+   "mu",
    "pu"
   ]
  },
@@ -59818,6 +61254,47 @@
    "pc"
   ]
  },
+ "serum visions": {
+  "name": "Serum Visions",
+  "wanted": "Serum Visions",
+  "set": "5dn",
+  "set_name": "Fifth Dawn",
+  "collector_number": "36",
+  "released": "2004-06-04",
+  "rarity": "common",
+  "mana_cost": "{U}",
+  "cmc": 1.0,
+  "type_line": "Sorcery",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/4/b/4bc61952-88ba-447a-835a-f1e9643fcd0d.jpg?1783944402",
+   "large": "https://cards.scryfall.io/large/front/4/b/4bc61952-88ba-447a-835a-f1e9643fcd0d.jpg?1783944402",
+   "small": "https://cards.scryfall.io/small/front/4/b/4bc61952-88ba-447a-835a-f1e9643fcd0d.jpg?1783944402"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/5dn/36/serum-visions?utm_source=api",
+  "oracle_text": "Draw a card. Scry 2.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [
+   "Scry"
+  ],
+  "layout": "normal",
+  "prints": [
+   "mc",
+   "mr",
+   "mu",
+   "pc",
+   "pr",
+   "pu"
+  ]
+ },
  "servant of the stinger": {
   "name": "Servant of the Stinger",
   "wanted": "Servant of the Stinger",
@@ -61180,6 +62657,47 @@
    "pc"
   ]
  },
+ "silundi vision // silundi isle": {
+  "name": "Silundi Vision // Silundi Isle",
+  "wanted": "Silundi Vision // Silundi Isle",
+  "set": "znr",
+  "set_name": "Zendikar Rising",
+  "collector_number": "80",
+  "released": "2020-09-25",
+  "rarity": "uncommon",
+  "mana_cost": "{2}{U}",
+  "cmc": 3.0,
+  "type_line": "Instant // Land",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/1/1/11568cdf-6148-494c-8b98-f5ca5797d775.jpg?1783929393",
+   "large": "https://cards.scryfall.io/large/front/1/1/11568cdf-6148-494c-8b98-f5ca5797d775.jpg?1783929393",
+   "small": "https://cards.scryfall.io/small/front/1/1/11568cdf-6148-494c-8b98-f5ca5797d775.jpg?1783929393"
+  },
+  "back_image": {
+   "normal": "https://cards.scryfall.io/normal/back/1/1/11568cdf-6148-494c-8b98-f5ca5797d775.jpg?1783929393",
+   "large": "https://cards.scryfall.io/large/back/1/1/11568cdf-6148-494c-8b98-f5ca5797d775.jpg?1783929393",
+   "small": "https://cards.scryfall.io/small/back/1/1/11568cdf-6148-494c-8b98-f5ca5797d775.jpg?1783929393"
+  },
+  "scryfall_uri": "https://scryfall.com/card/znr/80/silundi-vision-silundi-isle?utm_source=api",
+  "oracle_text": "Look at the top six cards of your library. You may reveal an instant or sorcery card from among them and put it into your hand. Put the rest on the bottom of your library in a random order.\n//\nThis land enters tapped.\n{T}: Add {U}.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
+  "layout": "modal_dfc",
+  "prints": [
+   "ac",
+   "au",
+   "mu",
+   "pu"
+  ]
+ },
  "silvan reveler": {
   "name": "Silvan Reveler",
   "wanted": "Silvan Reveler",
@@ -61445,6 +62963,46 @@
    "au",
    "mu",
    "pr",
+   "pu"
+  ]
+ },
+ "sink into stupor // soporific springs": {
+  "name": "Sink into Stupor // Soporific Springs",
+  "wanted": "Sink into Stupor // Soporific Springs",
+  "set": "mh3",
+  "set_name": "Modern Horizons 3",
+  "collector_number": "241",
+  "released": "2024-06-14",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{U}{U}",
+  "cmc": 3.0,
+  "type_line": "Instant // Land",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/5/3/5358b87a-1a29-426d-b165-40c97da2c14d.jpg?1783911236",
+   "large": "https://cards.scryfall.io/large/front/5/3/5358b87a-1a29-426d-b165-40c97da2c14d.jpg?1783911236",
+   "small": "https://cards.scryfall.io/small/front/5/3/5358b87a-1a29-426d-b165-40c97da2c14d.jpg?1783911236"
+  },
+  "back_image": {
+   "normal": "https://cards.scryfall.io/normal/back/5/3/5358b87a-1a29-426d-b165-40c97da2c14d.jpg?1783911236",
+   "large": "https://cards.scryfall.io/large/back/5/3/5358b87a-1a29-426d-b165-40c97da2c14d.jpg?1783911236",
+   "small": "https://cards.scryfall.io/small/back/5/3/5358b87a-1a29-426d-b165-40c97da2c14d.jpg?1783911236"
+  },
+  "scryfall_uri": "https://scryfall.com/card/mh3/241/sink-into-stupor-soporific-springs?utm_source=api",
+  "oracle_text": "Return target spell or nonland permanent an opponent controls to its owner's hand.\n//\nAs this land enters, you may pay 3 life. If you don't, it enters tapped.\n{T}: Add {U}.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
+  "layout": "modal_dfc",
+  "prints": [
+   "au",
+   "mu",
    "pu"
   ]
  },
@@ -62405,6 +63963,46 @@
    "pu"
   ]
  },
+ "sleight of hand": {
+  "name": "Sleight of Hand",
+  "wanted": "Sleight of Hand",
+  "set": "p02",
+  "set_name": "Portal Second Age",
+  "collector_number": "46",
+  "released": "1998-06-24",
+  "rarity": "common",
+  "mana_cost": "{U}",
+  "cmc": 1.0,
+  "type_line": "Sorcery",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/f/3/f3405184-dcda-4bb6-ade6-c2a87bc3296d.jpg?1783946484",
+   "large": "https://cards.scryfall.io/large/front/f/3/f3405184-dcda-4bb6-ade6-c2a87bc3296d.jpg?1783946484",
+   "small": "https://cards.scryfall.io/small/front/f/3/f3405184-dcda-4bb6-ade6-c2a87bc3296d.jpg?1783946484"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/p02/46/sleight-of-hand?utm_source=api",
+  "oracle_text": "Look at the top two cards of your library. Put one of them into your hand and the other on the bottom of your library.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
+  "layout": "normal",
+  "prints": [
+   "ac",
+   "au",
+   "mc",
+   "mu",
+   "pc",
+   "pr",
+   "pu"
+  ]
+ },
  "slick sequence": {
   "name": "Slick Sequence",
   "wanted": "Slick Sequence",
@@ -62519,6 +64117,43 @@
    "mu",
    "pr",
    "ps",
+   "pu"
+  ]
+ },
+ "slip out the back": {
+  "name": "Slip Out the Back",
+  "wanted": "Slip Out the Back",
+  "set": "snc",
+  "set_name": "Streets of New Capenna",
+  "collector_number": "62",
+  "released": "2022-04-29",
+  "rarity": "uncommon",
+  "mana_cost": "{U}",
+  "cmc": 1.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/8/7/8725f4c4-fad7-460e-b86c-ff81674f0980.jpg?1783923138",
+   "large": "https://cards.scryfall.io/large/front/8/7/8725f4c4-fad7-460e-b86c-ff81674f0980.jpg?1783923138",
+   "small": "https://cards.scryfall.io/small/front/8/7/8725f4c4-fad7-460e-b86c-ff81674f0980.jpg?1783923138"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/snc/62/slip-out-the-back?utm_source=api",
+  "oracle_text": "Put a +1/+1 counter on target creature. It phases out. (Treat it and anything attached to it as though they don't exist until its controller's next turn.)",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
+  "layout": "normal",
+  "prints": [
+   "au",
+   "mu",
+   "pr",
    "pu"
   ]
  },
@@ -63718,6 +65353,44 @@
   "toughness": null,
   "loyalty": null,
   "keywords": [],
+  "layout": "normal",
+  "prints": [
+   "au",
+   "mu",
+   "pu"
+  ]
+ },
+ "spellgyre": {
+  "name": "Spellgyre",
+  "wanted": "Spellgyre",
+  "set": "blb",
+  "set_name": "Bloomburrow",
+  "collector_number": "72",
+  "released": "2024-08-02",
+  "rarity": "uncommon",
+  "mana_cost": "{2}{U}{U}",
+  "cmc": 4.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/f/6/f6f6620a-1d40-429d-9a0c-aaeb62adaa71.jpg?1783910843",
+   "large": "https://cards.scryfall.io/large/front/f/6/f6f6620a-1d40-429d-9a0c-aaeb62adaa71.jpg?1783910843",
+   "small": "https://cards.scryfall.io/small/front/f/6/f6f6620a-1d40-429d-9a0c-aaeb62adaa71.jpg?1783910843"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/blb/72/spellgyre?utm_source=api",
+  "oracle_text": "Choose one —\n• Counter target spell.\n• Surveil 2, then draw two cards. (To surveil 2, look at the top two cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [
+   "Surveil"
+  ],
   "layout": "normal",
   "prints": [
    "au",
@@ -65651,6 +67324,42 @@
    "au",
    "mu",
    "pr",
+   "pu"
+  ]
+ },
+ "stock up": {
+  "name": "Stock Up",
+  "wanted": "Stock Up",
+  "set": "dft",
+  "set_name": "Aetherdrift",
+  "collector_number": "67",
+  "released": "2025-02-14",
+  "rarity": "uncommon",
+  "mana_cost": "{2}{U}",
+  "cmc": 3.0,
+  "type_line": "Sorcery",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/0/a/0a786855-6eb4-42c0-a528-4842db46809d.jpg?1783907902",
+   "large": "https://cards.scryfall.io/large/front/0/a/0a786855-6eb4-42c0-a528-4842db46809d.jpg?1783907902",
+   "small": "https://cards.scryfall.io/small/front/0/a/0a786855-6eb4-42c0-a528-4842db46809d.jpg?1783907902"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/dft/67/stock-up?utm_source=api",
+  "oracle_text": "Look at the top five cards of your library. Put two of them into your hand and the rest on the bottom of your library in any order.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
+  "layout": "normal",
+  "prints": [
+   "au",
+   "mu",
    "pu"
   ]
  },
@@ -68590,6 +70299,42 @@
    "pu"
   ]
  },
+ "teferi's time twist": {
+  "name": "Teferi's Time Twist",
+  "wanted": "Teferi's Time Twist",
+  "set": "war",
+  "set_name": "War of the Spark",
+  "collector_number": "72",
+  "released": "2019-05-03",
+  "rarity": "common",
+  "mana_cost": "{1}{U}",
+  "cmc": 2.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/c/8/c878bdc0-d697-4a2f-bba5-758b27f4247a.jpg?1783933453",
+   "large": "https://cards.scryfall.io/large/front/c/8/c878bdc0-d697-4a2f-bba5-758b27f4247a.jpg?1783933453",
+   "small": "https://cards.scryfall.io/small/front/c/8/c878bdc0-d697-4a2f-bba5-758b27f4247a.jpg?1783933453"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/war/72/teferis-time-twist?utm_source=api",
+  "oracle_text": "Exile target permanent you control. Return that card to the battlefield under its owner's control at the beginning of the next end step. If it enters as a creature, it enters with an additional +1/+1 counter on it.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
+  "layout": "normal",
+  "prints": [
+   "ac",
+   "mc",
+   "pc"
+  ]
+ },
  "teferi's tutelage": {
   "name": "Teferi's Tutelage",
   "wanted": "Teferi's Tutelage",
@@ -69093,6 +70838,46 @@
    "pu"
   ]
  },
+ "test of priorities": {
+  "name": "Test of Priorities",
+  "wanted": "Test of Priorities",
+  "set": "trk",
+  "set_name": "Star Trek",
+  "collector_number": "85",
+  "released": "2026-11-13",
+  "rarity": "uncommon",
+  "mana_cost": "{1}{U}",
+  "cmc": 2.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/8/9/89e3ec23-e4dc-4d58-aeda-9f73ed4504a5.jpg?1793013095",
+   "large": "https://cards.scryfall.io/large/front/8/9/89e3ec23-e4dc-4d58-aeda-9f73ed4504a5.jpg?1793013095",
+   "small": "https://cards.scryfall.io/small/front/8/9/89e3ec23-e4dc-4d58-aeda-9f73ed4504a5.jpg?1793013095"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/trk/85/test-of-priorities?utm_source=api",
+  "oracle_text": "Choose one —\n• Power to Engines — Surveil 2, then draw a card.\n• Power to Life Support — Exile target creature you control. Return that card to the battlefield under its owner's control at the beginning of the next end step.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [
+   "Surveil",
+   "Power to Engines",
+   "Power to Life Support"
+  ],
+  "layout": "normal",
+  "prints": [
+   "au",
+   "mu",
+   "pu"
+  ]
+ },
  "tethmos high priest": {
   "name": "Tethmos High Priest",
   "wanted": "Tethmos High Priest",
@@ -69168,6 +70953,46 @@
   "prints": [
    "au",
    "mu",
+   "pu"
+  ]
+ },
+ "tezzeret's gambit": {
+  "name": "Tezzeret's Gambit",
+  "wanted": "Tezzeret's Gambit",
+  "set": "nph",
+  "set_name": "New Phyrexia",
+  "collector_number": "47",
+  "released": "2011-05-13",
+  "rarity": "uncommon",
+  "mana_cost": "{3}{U/P}",
+  "cmc": 4.0,
+  "type_line": "Sorcery",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/f/f/fff5a09e-9276-44b8-b374-4b84aebd47cc.jpg?1783941318",
+   "large": "https://cards.scryfall.io/large/front/f/f/fff5a09e-9276-44b8-b374-4b84aebd47cc.jpg?1783941318",
+   "small": "https://cards.scryfall.io/small/front/f/f/fff5a09e-9276-44b8-b374-4b84aebd47cc.jpg?1783941318"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/nph/47/tezzerets-gambit?utm_source=api",
+  "oracle_text": "({U/P} can be paid with either {U} or 2 life.)\nDraw two cards, then proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [
+   "Proliferate"
+  ],
+  "layout": "normal",
+  "prints": [
+   "ar",
+   "mr",
+   "mu",
+   "pr",
    "pu"
   ]
  },
@@ -69977,6 +71802,46 @@
    "pu"
   ]
  },
+ "think twice": {
+  "name": "Think Twice",
+  "wanted": "Think Twice",
+  "set": "tsp",
+  "set_name": "Time Spiral",
+  "collector_number": "86",
+  "released": "2006-10-06",
+  "rarity": "common",
+  "mana_cost": "{1}{U}",
+  "cmc": 2.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/3/5/352d99db-de6d-4405-90ec-b144abbaa5a4.jpg?1783943238",
+   "large": "https://cards.scryfall.io/large/front/3/5/352d99db-de6d-4405-90ec-b144abbaa5a4.jpg?1783943238",
+   "small": "https://cards.scryfall.io/small/front/3/5/352d99db-de6d-4405-90ec-b144abbaa5a4.jpg?1783943238"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/tsp/86/think-twice?utm_source=api",
+  "oracle_text": "Draw a card.\nFlashback {2}{U} (You may cast this card from your graveyard for its flashback cost. Then exile it.)",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [
+   "Flashback"
+  ],
+  "layout": "normal",
+  "prints": [
+   "ac",
+   "mc",
+   "mm",
+   "pc",
+   "pm"
+  ]
+ },
  "third path iconoclast": {
   "name": "Third Path Iconoclast",
   "wanted": "Third Path Iconoclast",
@@ -70006,6 +71871,78 @@
   ],
   "power": "2",
   "toughness": "1",
+  "loyalty": null,
+  "keywords": [],
+  "layout": "normal",
+  "prints": [
+   "au",
+   "mu",
+   "pu"
+  ]
+ },
+ "thirst for discovery": {
+  "name": "Thirst for Discovery",
+  "wanted": "Thirst for Discovery",
+  "set": "vow",
+  "set_name": "Innistrad: Crimson Vow",
+  "collector_number": "85",
+  "released": "2021-11-19",
+  "rarity": "uncommon",
+  "mana_cost": "{2}{U}",
+  "cmc": 3.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/1/e/1ea179e9-9c0d-46c1-9ee8-60be68e1f79c.jpg?1783924880",
+   "large": "https://cards.scryfall.io/large/front/1/e/1ea179e9-9c0d-46c1-9ee8-60be68e1f79c.jpg?1783924880",
+   "small": "https://cards.scryfall.io/small/front/1/e/1ea179e9-9c0d-46c1-9ee8-60be68e1f79c.jpg?1783924880"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/vow/85/thirst-for-discovery?utm_source=api",
+  "oracle_text": "Draw three cards. Then discard two cards unless you discard a basic land card.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
+  "layout": "normal",
+  "prints": [
+   "au",
+   "mu",
+   "pu"
+  ]
+ },
+ "thirst for identity": {
+  "name": "Thirst for Identity",
+  "wanted": "Thirst for Identity",
+  "set": "ecl",
+  "set_name": "Lorwyn Eclipsed",
+  "collector_number": "79",
+  "released": "2026-01-23",
+  "rarity": "uncommon",
+  "mana_cost": "{2}{U}",
+  "cmc": 3.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/c/3/c3949f8c-d1c5-45c2-80ed-a57f4f9af86e.jpg?1783904479",
+   "large": "https://cards.scryfall.io/large/front/c/3/c3949f8c-d1c5-45c2-80ed-a57f4f9af86e.jpg?1783904479",
+   "small": "https://cards.scryfall.io/small/front/c/3/c3949f8c-d1c5-45c2-80ed-a57f4f9af86e.jpg?1783904479"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/ecl/79/thirst-for-identity?utm_source=api",
+  "oracle_text": "Draw three cards. Then discard two cards unless you discard a creature card.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
   "loyalty": null,
   "keywords": [],
   "layout": "normal",
@@ -70202,6 +72139,45 @@
    "au",
    "mu",
    "pu"
+  ]
+ },
+ "thought scour": {
+  "name": "Thought Scour",
+  "wanted": "Thought Scour",
+  "set": "dka",
+  "set_name": "Dark Ascension",
+  "collector_number": "52",
+  "released": "2012-02-03",
+  "rarity": "common",
+  "mana_cost": "{U}",
+  "cmc": 1.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/8/8/88bf1ebb-9d85-4b9b-a614-c7f965c0893d.jpg?1783940835",
+   "large": "https://cards.scryfall.io/large/front/8/8/88bf1ebb-9d85-4b9b-a614-c7f965c0893d.jpg?1783940835",
+   "small": "https://cards.scryfall.io/small/front/8/8/88bf1ebb-9d85-4b9b-a614-c7f965c0893d.jpg?1783940835"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/dka/52/thought-scour?utm_source=api",
+  "oracle_text": "Target player mills two cards.\nDraw a card.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [
+   "Mill"
+  ],
+  "layout": "normal",
+  "prints": [
+   "ac",
+   "mc",
+   "pc",
+   "pr"
   ]
  },
  "thought-stalker warlock": {
@@ -71204,6 +73180,43 @@
   "prints": [
    "au",
    "mu",
+   "pu"
+  ]
+ },
+ "tinker": {
+  "name": "Tinker",
+  "wanted": "Tinker",
+  "set": "ulg",
+  "set_name": "Urza's Legacy",
+  "collector_number": "45",
+  "released": "1999-02-15",
+  "rarity": "uncommon",
+  "mana_cost": "{2}{U}",
+  "cmc": 3.0,
+  "type_line": "Sorcery",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/7/d/7da23b15-dfb8-4267-9b33-d7a4c035c434.jpg?1783946244",
+   "large": "https://cards.scryfall.io/large/front/7/d/7da23b15-dfb8-4267-9b33-d7a4c035c434.jpg?1783946244",
+   "small": "https://cards.scryfall.io/small/front/7/d/7da23b15-dfb8-4267-9b33-d7a4c035c434.jpg?1783946244"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/ulg/45/tinker?utm_source=api",
+  "oracle_text": "As an additional cost to cast this spell, sacrifice an artifact.\nSearch your library for an artifact card, put that card onto the battlefield, then shuffle.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
+  "layout": "normal",
+  "prints": [
+   "mm",
+   "mu",
+   "pm",
    "pu"
   ]
  },
@@ -72414,6 +74427,47 @@
    "au",
    "mu",
    "pu"
+  ]
+ },
+ "treasure cruise": {
+  "name": "Treasure Cruise",
+  "wanted": "Treasure Cruise",
+  "set": "ktk",
+  "set_name": "Khans of Tarkir",
+  "collector_number": "59",
+  "released": "2014-09-26",
+  "rarity": "common",
+  "mana_cost": "{7}{U}",
+  "cmc": 8.0,
+  "type_line": "Sorcery",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/7/a/7a59d4b1-6cf4-44ec-8a96-1bb7094fea21.jpg?1783939083",
+   "large": "https://cards.scryfall.io/large/front/7/a/7a59d4b1-6cf4-44ec-8a96-1bb7094fea21.jpg?1783939083",
+   "small": "https://cards.scryfall.io/small/front/7/a/7a59d4b1-6cf4-44ec-8a96-1bb7094fea21.jpg?1783939083"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/ktk/59/treasure-cruise?utm_source=api",
+  "oracle_text": "Delve (Each card you exile from your graveyard while casting this spell pays for {1}.)\nDraw three cards.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [
+   "Delve"
+  ],
+  "layout": "normal",
+  "prints": [
+   "ac",
+   "mc",
+   "ms",
+   "pc",
+   "pr",
+   "ps"
   ]
  },
  "treasure dredger": {
@@ -73958,6 +76012,44 @@
    "au",
    "mu",
    "pu"
+  ]
+ },
+ "unstable experiment": {
+  "name": "Unstable Experiment",
+  "wanted": "Unstable Experiment",
+  "set": "spm",
+  "set_name": "Marvel's Spider-Man",
+  "collector_number": "47",
+  "released": "2025-09-26",
+  "rarity": "common",
+  "mana_cost": "{1}{U}",
+  "cmc": 2.0,
+  "type_line": "Instant",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/b/e/be9d5985-0a39-4ee3-80de-30d17d08f404.jpg?1783905348",
+   "large": "https://cards.scryfall.io/large/front/b/e/be9d5985-0a39-4ee3-80de-30d17d08f404.jpg?1783905348",
+   "small": "https://cards.scryfall.io/small/front/b/e/be9d5985-0a39-4ee3-80de-30d17d08f404.jpg?1783905348"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/spm/47/unstable-experiment?utm_source=api",
+  "oracle_text": "Target player draws a card, then up to one target creature you control connives. (Draw a card, then discard a card. If you discarded a nonland card, put a +1/+1 counter on that creature.)",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [
+   "Connive"
+  ],
+  "layout": "normal",
+  "prints": [
+   "ac",
+   "mc",
+   "pc"
   ]
  },
  "unsubstantiate": {
@@ -77938,6 +80030,42 @@
    "au",
    "mu",
    "pu"
+  ]
+ },
+ "winged words": {
+  "name": "Winged Words",
+  "wanted": "Winged Words",
+  "set": "m20",
+  "set_name": "Core Set 2020",
+  "collector_number": "80",
+  "released": "2019-07-12",
+  "rarity": "common",
+  "mana_cost": "{2}{U}",
+  "cmc": 3.0,
+  "type_line": "Sorcery",
+  "color_identity": [
+   "U"
+  ],
+  "image": {
+   "normal": "https://cards.scryfall.io/normal/front/f/f/ff765065-b160-49b6-99ac-cd695bd0d903.jpg?1783933001",
+   "large": "https://cards.scryfall.io/large/front/f/f/ff765065-b160-49b6-99ac-cd695bd0d903.jpg?1783933001",
+   "small": "https://cards.scryfall.io/small/front/f/f/ff765065-b160-49b6-99ac-cd695bd0d903.jpg?1783933001"
+  },
+  "back_image": null,
+  "scryfall_uri": "https://scryfall.com/card/m20/80/winged-words?utm_source=api",
+  "oracle_text": "This spell costs {1} less to cast if you control a creature with flying.\nDraw two cards.",
+  "colors": [
+   "U"
+  ],
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "keywords": [],
+  "layout": "normal",
+  "prints": [
+   "ac",
+   "mc",
+   "pc"
   ]
  },
  "wingmantle chaplain": {

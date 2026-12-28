@@ -3,7 +3,7 @@
 Every Peasant tier list and set review video, oldest first, with what we have for it.
 `tools/video_status.py` makes this file from the repository. Do not edit it by hand.
 
-**50 videos. 43 on the site. 0 need the final tier list image. 0 need a transcript.**
+**51 videos. 44 on the site. 0 need the final tier list image. 0 need a transcript.**
 
 - **Tier list data:** *Export* is the file from the tier list tool. *From image* means the grades were rebuilt from the final tier list image.
 - **Final image:** a screenshot of the finished tier list, kept in `docs/tierlist-images/`.
@@ -62,3 +62,4 @@ Every Peasant tier list and set review video, oldest first, with what we have fo
 | 2026-11-30 | [Unbelievablue Noncreature Spells · Blue Peasant Cube Artifacts/Enchantments Tier List](https://youtu.be/ODLYj42FU20) | Export | — | [blue-noncreature-permanents.txt](../transcripts/blue-noncreature-permanents.txt) | [page](https://jankdivergaming.com/tierlists/blue-noncreature-permanents/) |  |
 | 2026-12-07 | [That's Why They Call It The Blues · Blue 4-Drop Creatures Peasant Cube Tier List](https://youtu.be/8z6gJ0rWaZg) | Export | — | [blue-4-drops.txt](../transcripts/blue-4-drops.txt) | [page](https://jankdivergaming.com/tierlists/blue-4-drops/) |  |
 | 2026-12-21 | [1,000 Ways To Say NO! · Blue Interaction Peasant Cube Tier List](https://youtu.be/qkwyfV1ehN8) | Export | — | [blue-interaction.txt](../transcripts/blue-interaction.txt) | [page](https://jankdivergaming.com/tierlists/blue-interaction/) |  |
+| 2026-12-28 | [Infinite Draw Power! · Blue Interaction Peasant Cube Tier List Pt. 2](https://youtu.be/_cFUXeMP4-E) | Export | — | [blue-draw-and-more.txt](../transcripts/blue-draw-and-more.txt) | [page](https://jankdivergaming.com/tierlists/blue-draw-and-more/) |  |

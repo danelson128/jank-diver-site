@@ -1,0 +1,588 @@
+{
+  "title": "Blue Draw & More",
+  "subtitle": "Jank Tank Tier Lists",
+  "exported": "2026-12-13T19:41:36.875Z",
+  "count": 58,
+  "cards": [
+    {
+      "name": "Fact or Fiction",
+      "cubes": 44,
+      "collector_number": "57",
+      "rarity": "uncommon",
+      "order": 0,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+"
+    },
+    {
+      "name": "Ghostly Flicker",
+      "cubes": 34,
+      "collector_number": "57",
+      "rarity": "common",
+      "order": 1,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C"
+    },
+    {
+      "name": "Gitaxian Probe",
+      "cubes": 28,
+      "collector_number": "35",
+      "rarity": "common",
+      "order": 2,
+      "tier": "S",
+      "mod": 0,
+      "grade": "S"
+    },
+    {
+      "name": "Serum Visions",
+      "cubes": 18,
+      "collector_number": "36",
+      "rarity": "common",
+      "order": 3,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−"
+    },
+    {
+      "name": "Tinker",
+      "cubes": 13,
+      "collector_number": "45",
+      "rarity": "uncommon",
+      "order": 4,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−"
+    },
+    {
+      "name": "Careful Study",
+      "cubes": 8,
+      "collector_number": "70",
+      "rarity": "common",
+      "order": 5,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−"
+    },
+    {
+      "name": "Tezzeret's Gambit",
+      "cubes": 7,
+      "collector_number": "47",
+      "rarity": "uncommon",
+      "order": 6,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−"
+    },
+    {
+      "name": "Dig Through Time",
+      "cubes": 6,
+      "collector_number": "36",
+      "rarity": "rare",
+      "order": 7,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−"
+    },
+    {
+      "name": "Gush",
+      "cubes": 6,
+      "collector_number": "82",
+      "rarity": "common",
+      "order": 8,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−"
+    },
+    {
+      "name": "Chart a Course",
+      "cubes": 48,
+      "collector_number": "48",
+      "rarity": "uncommon",
+      "order": 9,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C"
+    },
+    {
+      "name": "Stock Up",
+      "cubes": 48,
+      "collector_number": "67",
+      "rarity": "uncommon",
+      "order": 10,
+      "tier": "A",
+      "mod": -1,
+      "grade": "A−"
+    },
+    {
+      "name": "Lórien Revealed",
+      "cubes": 46,
+      "collector_number": "60",
+      "rarity": "common",
+      "order": 11,
+      "tier": "S",
+      "mod": 0,
+      "grade": "S"
+    },
+    {
+      "name": "Treasure Cruise",
+      "cubes": 43,
+      "collector_number": "59",
+      "rarity": "common",
+      "order": 12,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+"
+    },
+    {
+      "name": "Brainsurge",
+      "cubes": 31,
+      "collector_number": "53",
+      "rarity": "uncommon",
+      "order": 13,
+      "tier": "B",
+      "mod": 1,
+      "grade": "B+"
+    },
+    {
+      "name": "Deduce",
+      "cubes": 25,
+      "collector_number": "52",
+      "rarity": "common",
+      "order": 14,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+"
+    },
+    {
+      "name": "Frantic Search",
+      "cubes": 20,
+      "collector_number": "32",
+      "rarity": "common",
+      "order": 15,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−"
+    },
+    {
+      "name": "Thirst for Discovery",
+      "cubes": 12,
+      "collector_number": "85",
+      "rarity": "uncommon",
+      "order": 16,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C"
+    },
+    {
+      "name": "Deep Analysis",
+      "cubes": 11,
+      "collector_number": "36",
+      "rarity": "common",
+      "order": 17,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−"
+    },
+    {
+      "name": "Flow State",
+      "cubes": 10,
+      "collector_number": "49",
+      "rarity": "uncommon",
+      "order": 18,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C"
+    },
+    {
+      "name": "Boon of the Wish-Giver",
+      "cubes": 4,
+      "collector_number": "43",
+      "rarity": "uncommon",
+      "order": 19,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+"
+    },
+    {
+      "name": "Opportunity",
+      "cubes": 3,
+      "collector_number": "37",
+      "rarity": "uncommon",
+      "order": 20,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−"
+    },
+    {
+      "name": "Rain of Revelation",
+      "cubes": 2,
+      "collector_number": "65",
+      "rarity": "common",
+      "order": 21,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D"
+    },
+    {
+      "name": "Think Twice",
+      "cubes": 3,
+      "collector_number": "86",
+      "rarity": "common",
+      "order": 22,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D"
+    },
+    {
+      "name": "Hieroglyphic Illumination",
+      "cubes": 3,
+      "collector_number": "57",
+      "rarity": "common",
+      "order": 23,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D"
+    },
+    {
+      "name": "Chemister's Insight",
+      "cubes": 3,
+      "collector_number": "32",
+      "rarity": "uncommon",
+      "order": 24,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D"
+    },
+    {
+      "name": "Plunder the Trollshaws",
+      "cubes": 2,
+      "collector_number": "51",
+      "rarity": "common",
+      "order": 25,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C"
+    },
+    {
+      "name": "Behold the Multiverse",
+      "cubes": 5,
+      "collector_number": "46",
+      "rarity": "common",
+      "order": 26,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C"
+    },
+    {
+      "name": "Spellgyre",
+      "cubes": 5,
+      "collector_number": "72",
+      "rarity": "uncommon",
+      "order": 27,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D"
+    },
+    {
+      "name": "Combat Tutorial",
+      "cubes": 3,
+      "collector_number": "48",
+      "rarity": "common",
+      "order": 28,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−"
+    },
+    {
+      "name": "Winged Words",
+      "cubes": 2,
+      "collector_number": "80",
+      "rarity": "common",
+      "order": 29,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−"
+    },
+    {
+      "name": "Thirst for Identity",
+      "cubes": 3,
+      "collector_number": "79",
+      "rarity": "uncommon",
+      "order": 30,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+"
+    },
+    {
+      "name": "Artistic Refusal",
+      "cubes": 4,
+      "collector_number": "46",
+      "rarity": "uncommon",
+      "order": 31,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D"
+    },
+    {
+      "name": "Preordain",
+      "cubes": 59,
+      "collector_number": "70",
+      "rarity": "common",
+      "order": 32,
+      "tier": "B",
+      "mod": 0,
+      "grade": "B"
+    },
+    {
+      "name": "Ponder",
+      "cubes": 48,
+      "collector_number": "79",
+      "rarity": "common",
+      "order": 33,
+      "tier": "B",
+      "mod": -1,
+      "grade": "B−"
+    },
+    {
+      "name": "Consider",
+      "cubes": 40,
+      "collector_number": "44",
+      "rarity": "common",
+      "order": 34,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+"
+    },
+    {
+      "name": "Brainstorm",
+      "cubes": 45,
+      "collector_number": "61",
+      "rarity": "common",
+      "order": 35,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+"
+    },
+    {
+      "name": "Opt",
+      "cubes": 19,
+      "collector_number": "64",
+      "rarity": "common",
+      "order": 36,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D"
+    },
+    {
+      "name": "Thought Scour",
+      "cubes": 15,
+      "collector_number": "52",
+      "rarity": "common",
+      "order": 37,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−"
+    },
+    {
+      "name": "Sleight of Hand",
+      "cubes": 6,
+      "collector_number": "46",
+      "rarity": "common",
+      "order": 38,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−"
+    },
+    {
+      "name": "Pym Particles",
+      "cubes": 1,
+      "collector_number": "70",
+      "rarity": "uncommon",
+      "order": 39,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−"
+    },
+    {
+      "name": "Impulse",
+      "cubes": 8,
+      "collector_number": "34",
+      "rarity": "common",
+      "order": 40,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D"
+    },
+    {
+      "name": "Unstable Experiment",
+      "cubes": 3,
+      "collector_number": "47",
+      "rarity": "common",
+      "order": 41,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−"
+    },
+    {
+      "name": "Experimental Augury",
+      "cubes": 3,
+      "collector_number": "49",
+      "rarity": "common",
+      "order": 42,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D"
+    },
+    {
+      "name": "Teferi's Time Twist",
+      "cubes": 8,
+      "collector_number": "72",
+      "rarity": "common",
+      "order": 43,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−"
+    },
+    {
+      "name": "Test of Priorities",
+      "cubes": 3,
+      "collector_number": "85",
+      "rarity": "uncommon",
+      "order": 44,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D"
+    },
+    {
+      "name": "Octopus Form",
+      "cubes": 5,
+      "collector_number": "66",
+      "rarity": "common",
+      "order": 45,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C"
+    },
+    {
+      "name": "Slip Out the Back",
+      "cubes": 3,
+      "collector_number": "62",
+      "rarity": "uncommon",
+      "order": 46,
+      "tier": "C",
+      "mod": 1,
+      "grade": "C+"
+    },
+    {
+      "name": "Essence Flux",
+      "cubes": 2,
+      "collector_number": "61",
+      "rarity": "uncommon",
+      "order": 47,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D"
+    },
+    {
+      "name": "Dive Down",
+      "cubes": 2,
+      "collector_number": "53",
+      "rarity": "common",
+      "order": 48,
+      "tier": "D",
+      "mod": 1,
+      "grade": "D+"
+    },
+    {
+      "name": "Mystical Tutor",
+      "cubes": 8,
+      "collector_number": "80",
+      "rarity": "uncommon",
+      "order": 49,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D"
+    },
+    {
+      "name": "Dismiss",
+      "cubes": 7,
+      "collector_number": "58",
+      "rarity": "uncommon",
+      "order": 50,
+      "tier": "C",
+      "mod": -1,
+      "grade": "C−"
+    },
+    {
+      "name": "Brain Freeze",
+      "cubes": 4,
+      "collector_number": "29",
+      "rarity": "uncommon",
+      "order": 51,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D"
+    },
+    {
+      "name": "Divergent Equation",
+      "cubes": 4,
+      "collector_number": "43",
+      "rarity": "uncommon",
+      "order": 52,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C"
+    },
+    {
+      "name": "Relm's Sketching",
+      "cubes": 1,
+      "collector_number": "67",
+      "rarity": "uncommon",
+      "order": 53,
+      "tier": "D",
+      "mod": 0,
+      "grade": "D"
+    },
+    {
+      "name": "Sink into Stupor // Soporific Springs",
+      "cubes": 33,
+      "collector_number": "241",
+      "rarity": "uncommon",
+      "order": 54,
+      "tier": "A",
+      "mod": 0,
+      "grade": "A"
+    },
+    {
+      "name": "Jwari Disruption // Jwari Ruins",
+      "cubes": 5,
+      "collector_number": "64",
+      "rarity": "uncommon",
+      "order": 55,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−"
+    },
+    {
+      "name": "Silundi Vision // Silundi Isle",
+      "cubes": 4,
+      "collector_number": "80",
+      "rarity": "uncommon",
+      "order": 56,
+      "tier": "C",
+      "mod": 0,
+      "grade": "C"
+    },
+    {
+      "name": "Beyeen Veil // Beyeen Coast",
+      "cubes": 1,
+      "collector_number": "46",
+      "rarity": "uncommon",
+      "order": 57,
+      "tier": "D",
+      "mod": -1,
+      "grade": "D−"
+    }
+  ]
+}

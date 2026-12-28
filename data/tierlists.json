@@ -234,5 +234,10 @@
     "file": "blue-interaction.json",
     "youtube": "https://www.youtube.com/watch?v=qkwyfV1ehN8",
     "timestamps": true
+  },
+  {
+    "file": "blue-draw-and-more.json",
+    "youtube": "https://www.youtube.com/watch?v=_cFUXeMP4-E",
+    "timestamps": true
   }
 ]
